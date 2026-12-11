@@ -1,0 +1,14 @@
+{
+  "id": "flight-route-requests",
+  "title": "19. Flight Route Requests",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1699",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Contract strongly connected components of the request graph: a component of size s > 1 needs s flights arranged in a directed cycle.",
+    "Between components, keep only cover edges of the condensation DAG (edges not implied by a longer alternative path); reverse-topological bitsets decide which edges those are."
+  ]
+}

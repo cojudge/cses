@@ -1,0 +1,13 @@
+{
+  "id": "apartments",
+  "title": "2. Apartments",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1084",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort both lists and sweep them with two pointers, always trying to match the smallest unmatched applicant with the smallest usable apartment."
+  ]
+}

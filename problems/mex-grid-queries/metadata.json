@@ -1,0 +1,13 @@
+{
+  "id": "mex-grid-queries",
+  "title": "25. Mex Grid Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/1157",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Write the coordinates starting from 0. The grid has a simple closed form in terms of bitwise XOR of the zero-based coordinates."
+  ]
+}

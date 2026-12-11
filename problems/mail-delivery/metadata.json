@@ -1,0 +1,14 @@
+{
+  "id": "mail-delivery",
+  "title": "28. Mail Delivery",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1691",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "An Euler circuit exists iff every crossing has even degree and all streets are connected to crossing 1.",
+    "Build it with Hierholzer's algorithm using an explicit stack, then check that all m streets were used."
+  ]
+}

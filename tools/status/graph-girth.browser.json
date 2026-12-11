@@ -1,0 +1,11 @@
+{
+  "slug": "graph-girth",
+  "lang": "cpp",
+  "title": "8. Graph Girth",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1707",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

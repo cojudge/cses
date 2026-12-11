@@ -1,0 +1,11 @@
+{
+  "slug": "gcd-subsets",
+  "lang": "python",
+  "title": "22. GCD Subsets",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3161",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

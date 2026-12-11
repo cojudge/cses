@@ -1,0 +1,14 @@
+{
+  "id": "number-of-subset-xors",
+  "title": "4. Number of Subset Xors",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/3211",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The subset xors form a vector space over GF(2).",
+    "If a xor basis of the numbers has r vectors, the space has exactly 2^r elements."
+  ]
+}

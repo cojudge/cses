@@ -1,0 +1,13 @@
+{
+  "id": "tree-distances-i",
+  "title": "4. Tree Distances I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/1132",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Compute downward heights bottom-up, then reroot: for a child, the best path that leaves its subtree goes through its parent, avoiding that branch of the child."
+  ]
+}

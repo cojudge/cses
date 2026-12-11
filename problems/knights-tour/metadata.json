@@ -1,0 +1,14 @@
+{
+  "id": "knights-tour",
+  "title": "32. Knight's Tour",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1689",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Warnsdorff's rule: always move to the square with the fewest onward moves.",
+    "Add backtracking for the rare cases where the greedy choice gets stuck; it almost never has to undo anything."
+  ]
+}

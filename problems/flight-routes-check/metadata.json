@@ -1,0 +1,14 @@
+{
+  "id": "flight-routes-check",
+  "title": "24. Flight Routes Check",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1682",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "It is enough to check that city 1 reaches every city and every city reaches city 1.",
+    "The second check is a search from city 1 in the graph with all flights reversed."
+  ]
+}

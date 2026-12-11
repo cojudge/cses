@@ -1,0 +1,13 @@
+{
+  "id": "distinct-values-sum",
+  "title": "2. Distinct Values Sum",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3150",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Swap the summation: for each distinct value, count the subarrays that contain it at least once. Those are all subarrays minus the subarrays inside the gaps between consecutive occurrences."
+  ]
+}

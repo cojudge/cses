@@ -1,0 +1,13 @@
+{
+  "id": "josephus-problem-i",
+  "title": "18. Josephus Problem I",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/2162",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Keep the children in a queue: move the front child to the back (skipped), then remove the next one."
+  ]
+}

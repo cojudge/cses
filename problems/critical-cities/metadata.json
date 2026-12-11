@@ -1,0 +1,14 @@
+{
+  "id": "critical-cities",
+  "title": "20. Critical Cities",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1703",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A critical city dominates n in the flow graph rooted at 1 and postdominates 1 (it dominates 1 in the reversed graph rooted at n).",
+    "Immediate dominators are computed in linear time by the Lengauer-Tarjan algorithm; intersect the two ancestor chains."
+  ]
+}

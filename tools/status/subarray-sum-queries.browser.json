@@ -1,0 +1,11 @@
+{
+  "slug": "subarray-sum-queries",
+  "lang": "cpp",
+  "title": "15. Subarray Sum Queries",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1190",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

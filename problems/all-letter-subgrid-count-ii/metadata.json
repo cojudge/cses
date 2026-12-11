@@ -1,0 +1,13 @@
+{
+  "id": "all-letter-subgrid-count-ii",
+  "title": "4. All Letter Subgrid Count II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/3416",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Fix the top and bottom rows of the strip. Each column then has a bitmask of letters it contains in those rows; sweep the right side maintaining, per letter, its last column containing it — the minimum of those lasts bounds the left side."
+  ]
+}

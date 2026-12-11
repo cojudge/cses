@@ -1,0 +1,14 @@
+{
+  "id": "sliding-window-xor",
+  "title": "3. Sliding Window Xor",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sliding-window",
+  "link": "https://cses.fi/problemset/task/3426",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Xor is its own inverse: xor in the entering element and xor out the leaving one.",
+    "a·x can reach 10^18, so compute the generator in 64-bit arithmetic."
+  ]
+}

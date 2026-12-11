@@ -1,0 +1,13 @@
+{
+  "id": "mex-grid-construction",
+  "title": "19. Mex Grid Construction",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/3419",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Simulating directly is fast enough for n ≤ 100. Print a small grid and look for a pattern: (row XOR column), counting from 0."
+  ]
+}

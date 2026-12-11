@@ -1,0 +1,13 @@
+{
+  "id": "palindrome-reorder",
+  "title": "12. Palindrome Reorder",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1755",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Count the letters. At most one letter may occur an odd number of times; it goes in the middle, and every other letter is split evenly between the two halves."
+  ]
+}

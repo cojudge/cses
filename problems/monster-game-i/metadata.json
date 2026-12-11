@@ -1,0 +1,14 @@
+{
+  "id": "monster-game-i",
+  "title": "13. Monster Game I",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2084",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let best[i] be the minimum cost of a play whose last killed monster is i; the transition considers the previously killed monster (or none).",
+    "best[i] is a minimum of lines slope f[j], intercept best[j], evaluated at x = s[i]; slopes arrive nonincreasing and queries are nondecreasing, so a monotone convex hull trick works."
+  ]
+}

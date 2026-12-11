@@ -1,0 +1,11 @@
+{
+  "slug": "subarray-squares",
+  "lang": "cpp",
+  "title": "15. Subarray Squares",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2086",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

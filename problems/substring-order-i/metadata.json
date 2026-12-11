@@ -1,0 +1,14 @@
+{
+  "id": "substring-order-i",
+  "title": "19. Substring Order I",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2108",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "In suffix array order, suffix sa[i] contributes the new distinct substrings of lengths lcp[i]+1, ..., n − sa[i], and they come in lexicographic order.",
+    "Skip whole suffixes while k is larger than their number of new substrings; then the answer is a prefix of the current suffix. k needs 64 bits."
+  ]
+}

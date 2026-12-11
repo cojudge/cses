@@ -1,0 +1,14 @@
+{
+  "id": "distinct-routes-ii",
+  "title": "25. Distinct Routes II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2130",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "This is a minimum-cost flow of value k with capacity 1 and cost 1 on every teleporter.",
+    "After the flow is found, split it into k routes by walking from room 1 along teleporters that carry flow, removing each one as it is used."
+  ]
+}

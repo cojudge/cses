@@ -1,0 +1,31 @@
+{
+  "slug": "grid-coloring-i",
+  "when": "2026-12-09 22:42:43",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 8/8",
+    "timeMs": 615.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 8/8",
+    "timeMs": 1992.0,
+    "tle": false
+  },
+  "wrong": [],
+  "ok": true
+}

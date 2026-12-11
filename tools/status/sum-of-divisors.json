@@ -1,0 +1,37 @@
+{
+  "slug": "sum-of-divisors",
+  "when": "2026-12-09 13:22:31",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 1379.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 1671.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.py",
+      "rejected": true,
+      "summary": "Summary: 0/12"
+    }
+  ],
+  "ok": true
+}

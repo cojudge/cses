@@ -1,0 +1,13 @@
+{
+  "id": "coding-company",
+  "title": "29. Coding Company",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/1665",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort by skill and insert coders one by one. The state tracks how many already-open teams are still waiting for their best coder, and each new best coder closes a team paying the skill gap."
+  ]
+}

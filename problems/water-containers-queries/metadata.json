@@ -1,0 +1,13 @@
+{
+  "id": "water-containers-queries",
+  "title": "17. Water Containers Queries",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3214",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Every reachable amount is a multiple of gcd(a, b), and conversely Bézout's identity lets the extended Euclidean algorithm produce any such multiple. Also need x ≤ a."
+  ]
+}

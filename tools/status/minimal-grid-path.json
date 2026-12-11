@@ -1,0 +1,37 @@
+{
+  "slug": "minimal-grid-path",
+  "when": "2026-12-10 20:14:12",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 11/11",
+    "timeMs": 1291.0,
+    "tle": false
+  },
+  "editorial_lang": "cpp",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 11/11",
+    "timeMs": 1490.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.py",
+      "rejected": true,
+      "summary": "Summary: 5/11"
+    }
+  ],
+  "ok": true
+}

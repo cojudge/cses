@@ -1,0 +1,13 @@
+{
+  "id": "weird-algorithm",
+  "title": "1. Weird Algorithm",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1068",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Just simulate it. Intermediate values can exceed 2^31, so use a 64-bit integer type."
+  ]
+}

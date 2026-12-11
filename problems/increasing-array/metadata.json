@@ -1,0 +1,13 @@
+{
+  "id": "increasing-array",
+  "title": "4. Increasing Array",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1094",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Go left to right and raise each element to the running maximum. The total can reach about 2·10^14, so use 64-bit integers."
+  ]
+}

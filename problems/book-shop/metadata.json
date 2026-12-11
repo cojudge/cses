@@ -1,0 +1,13 @@
+{
+  "id": "book-shop",
+  "title": "7. Book Shop",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1158",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "This is 0/1 knapsack. Keep best[b] = most pages for budget b and iterate budgets downwards so each book is used once."
+  ]
+}

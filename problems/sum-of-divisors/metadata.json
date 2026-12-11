@@ -1,0 +1,13 @@
+{
+  "id": "sum-of-divisors",
+  "title": "6. Sum of Divisors",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1082",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Swap the summation order: divisor d contributes d * floor(n/d). The quotient floor(n/d) stays constant on long intervals, so group those intervals."
+  ]
+}

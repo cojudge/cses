@@ -1,0 +1,13 @@
+{
+  "id": "exponentiation",
+  "title": "2. Exponentiation",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1095",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Binary exponentiation evaluates a power in O(log b) multiplications; reduce modulo 10^9+7 after every multiplication."
+  ]
+}

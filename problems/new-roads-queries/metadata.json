@@ -1,0 +1,14 @@
+{
+  "id": "new-roads-queries",
+  "title": "21. New Roads Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2101",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Connectivity is monotone in time: once connected, always connected, so each query's answer can be binary searched.",
+    "Parallel binary search processes all queries together: group them by their midpoint day and sweep the roads once per round with a DSU."
+  ]
+}

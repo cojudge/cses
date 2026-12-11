@@ -1,0 +1,13 @@
+{
+  "id": "movie-festival-ii",
+  "title": "34. Movie Festival II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1632",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Process movies by end time. Give each movie to the member who became free as late as possible but not after the movie starts."
+  ]
+}

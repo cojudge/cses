@@ -1,0 +1,11 @@
+{
+  "slug": "sum-of-divisors",
+  "lang": "python",
+  "title": "6. Sum of Divisors",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1082",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

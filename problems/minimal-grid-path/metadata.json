@@ -1,0 +1,13 @@
+{
+  "id": "minimal-grid-path",
+  "title": "13. Minimal Grid Path",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/3359",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "All squares on one anti-diagonal are the same number of steps from the start. Keep the set of squares that can still lead to the best prefix, and extend it one diagonal at a time."
+  ]
+}

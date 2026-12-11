@@ -1,0 +1,11 @@
+{
+  "slug": "knight-moves-grid",
+  "lang": "python",
+  "title": "20. Knight Moves Grid",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3217",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

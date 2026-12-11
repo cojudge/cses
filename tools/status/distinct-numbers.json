@@ -1,0 +1,37 @@
+{
+  "slug": "distinct-numbers",
+  "when": "2026-12-10 18:05:11",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 7/7",
+    "timeMs": 1380.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 7/7",
+    "timeMs": 1238.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.py",
+      "rejected": true,
+      "summary": "Summary: 0/7"
+    }
+  ],
+  "ok": true
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "distinct-routes",
+  "when": "2026-12-09 14:24:29",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 10/10",
+    "timeMs": 1734.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 10/10",
+    "timeMs": 3184.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.py",
+      "rejected": true,
+      "summary": "Summary: 9/10"
+    }
+  ],
+  "ok": true
+}

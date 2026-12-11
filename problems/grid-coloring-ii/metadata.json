@@ -1,0 +1,13 @@
+{
+  "id": "grid-coloring-ii",
+  "title": "12. Grid Coloring II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3312",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "With 3 colors, cells at distance 2 in a row or column interact. Dimensions of size 1 need case analysis; grids of size at least 2×2 can be colored constructively except possibly 2×2 all-different corners; at least 3×3 always works."
+  ]
+}

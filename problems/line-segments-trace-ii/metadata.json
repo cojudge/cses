@@ -1,0 +1,14 @@
+{
+  "id": "line-segments-trace-ii",
+  "title": "12. Line Segments Trace II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/3428",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A Li Chao tree answers \"maximum of lines at point x\". To restrict a line to [x1, x2], insert it into the O(log m) tree nodes that cover that range.",
+    "Querying x then takes the maximum over the nodes on the path from the root to leaf x."
+  ]
+}

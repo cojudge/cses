@@ -1,0 +1,14 @@
+{
+  "id": "network-breakdown",
+  "title": "14. Network Breakdown",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1677",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Process the breakdowns backwards: start from the graph after all breakdowns and add connections back with a DSU.",
+    "Removing an edge can only be simulated in reverse as a union, which maintains the component count."
+  ]
+}

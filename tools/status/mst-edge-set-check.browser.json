@@ -1,0 +1,11 @@
+{
+  "slug": "mst-edge-set-check",
+  "lang": "cpp",
+  "title": "12. MST Edge Set Check",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3408",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

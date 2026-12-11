@@ -1,0 +1,13 @@
+{
+  "id": "towers",
+  "title": "14. Towers",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1073",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Put each cube on the tower whose top is the smallest value strictly larger than the cube; keep the tower tops in sorted order."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "maximum-building-i",
+  "title": "27. Maximum Building I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/1147",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For each row as the bottom of the building, heights are consecutive empty squares upward in each column. The problem becomes the largest rectangle in a histogram for every row."
+  ]
+}

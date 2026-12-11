@@ -1,0 +1,13 @@
+{
+  "id": "longest-common-subsequence",
+  "title": "11. Longest Common Subsequence",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/3403",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Let L[i][j] be the LCS length of the first i elements of a and the first j of b. To recover a subsequence, walk back from L[n][m]."
+  ]
+}

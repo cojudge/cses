@@ -1,0 +1,13 @@
+{
+  "id": "traffic-lights",
+  "title": "15. Traffic Lights",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1163",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Adding lights splits segments, which is awkward to track. Process the additions in reverse: removing a light merges two segments, and the maximum only grows."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "polygon-area",
+  "title": "3. Polygon Area",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/2191",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The shoelace formula sums x[i] * y[i+1] - x[i+1] * y[i] over all edges; its absolute value is exactly twice the area.",
+    "The sum can reach about 10^21, so exact big integers (or 128-bit integers) are needed."
+  ]
+}

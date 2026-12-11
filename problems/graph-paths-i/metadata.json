@@ -1,0 +1,14 @@
+{
+  "id": "graph-paths-i",
+  "title": "23. Graph Paths I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1723",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "If A is the adjacency matrix, entry (1, n) of A^k counts the walks of length k from 1 to n.",
+    "Compute A^k with fast exponentiation by repeated squaring; reduce every product modulo 10^9+7."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "grid-paths-ii",
+  "title": "12. Grid Paths II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/1078",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort the traps by coordinate sum. The number of paths to a trap avoiding earlier traps is the binomial path count from the start minus those routed through earlier traps."
+  ]
+}

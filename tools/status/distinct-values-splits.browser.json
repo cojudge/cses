@@ -1,0 +1,11 @@
+{
+  "slug": "distinct-values-splits",
+  "lang": "python",
+  "title": "3. Distinct Values Splits",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3190",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

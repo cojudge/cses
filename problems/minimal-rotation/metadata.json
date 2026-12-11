@@ -1,0 +1,14 @@
+{
+  "id": "minimal-rotation",
+  "title": "5. Minimal Rotation",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/1110",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Booth's algorithm races two candidate starting positions against each other and discards whole blocks of losing rotations at once.",
+    "Comparing all rotations directly is quadratic; the winner can be found in one linear pass over the doubled string."
+  ]
+}

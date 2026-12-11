@@ -1,0 +1,11 @@
+{
+  "slug": "stick-game",
+  "lang": "cpp",
+  "title": "32. Stick Game",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1729",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

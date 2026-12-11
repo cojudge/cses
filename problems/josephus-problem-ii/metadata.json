@@ -1,0 +1,13 @@
+{
+  "id": "josephus-problem-ii",
+  "title": "19. Josephus Problem II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/2163",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "If `m` children remain and the current start is index `i` (0-based among the remaining ones), the next removed index is `(i + k) mod m`. Find the j-th remaining child with a Fenwick or segment tree."
+  ]
+}

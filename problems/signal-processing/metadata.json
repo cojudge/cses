@@ -1,0 +1,14 @@
+{
+  "id": "signal-processing",
+  "title": "20. Signal Processing",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2113",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sliding-mask sums are a convolution of the signal with the reversed mask.",
+    "Coefficients can reach about 2 * 10^9, beyond one NTT modulus near 10^9, so combine convolutions under two NTT primes with CRT."
+  ]
+}

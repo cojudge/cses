@@ -1,0 +1,11 @@
+{
+  "slug": "counting-tilings",
+  "lang": "cpp",
+  "title": "21. Counting Tilings",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2181",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "sliding-window-inversions",
+  "lang": "python",
+  "title": "10. Sliding Window Inversions",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3223",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

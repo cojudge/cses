@@ -1,0 +1,14 @@
+{
+  "id": "inverse-suffix-array",
+  "title": "17. Inverse Suffix Array",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/3225",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Give the first suffix in the array the letter a and walk through the array, deciding for each neighbour pair whether the letter must increase.",
+    "Two adjacent suffixes p, q (p before q) may start with the same letter iff the suffix after p comes before the suffix after q (the empty suffix is smallest). Increase the letter only when forced; more than 26 letters means -1."
+  ]
+}

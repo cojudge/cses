@@ -1,0 +1,14 @@
+{
+  "id": "binary-subsequences",
+  "title": "9. Binary Subsequences",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2430",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Appending a character copies the subsequence count (every old subsequence plus the new one extended by it), except duplicates already created by earlier occurrences of the same character.",
+    "Building greedily from the most frequent-symbol side keeps each append maximally productive; stop when the count would reach or pass n and adjust the tail."
+  ]
+}

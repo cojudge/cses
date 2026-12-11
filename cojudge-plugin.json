@@ -1,0 +1,8 @@
+{
+  "id": "cses",
+  "name": "CSES Problem Set",
+  "version": "0.2.0",
+  "description": "The CSES Problem Set as stdin/stdout problems, with original test data, reference solutions, checkers and editorials.",
+  "homepage": "https://cses.fi/problemset/",
+  "minCojudge": "0.11.0"
+}

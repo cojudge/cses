@@ -1,0 +1,14 @@
+{
+  "id": "reachability-queries",
+  "title": "6. Reachability Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2143",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Contract strongly connected components; inside one component everything is reachable, and the condensation is a DAG.",
+    "Reachability sets as bitsets would need n² bits. Instead process the target components in blocks of 64: for each node keep one 64-bit mask, OR the masks of successors in reverse topological order, and answer the queries whose target lies in the current block."
+  ]
+}

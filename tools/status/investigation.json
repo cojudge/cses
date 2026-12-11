@@ -1,0 +1,37 @@
+{
+  "slug": "investigation",
+  "when": "2026-12-10 18:01:55",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 11/11",
+    "timeMs": 2701.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 11/11",
+    "timeMs": 1504.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.py",
+      "rejected": true,
+      "summary": "Summary: 0/11"
+    }
+  ],
+  "ok": true
+}

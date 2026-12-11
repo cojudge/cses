@@ -1,0 +1,13 @@
+{
+  "id": "beautiful-permutation-ii",
+  "title": "5. Beautiful Permutation II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3175",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Greedy works for most positions: take the smallest unused number that does not differ by 1 from the previous one. Only the last few positions ever need adjusting, depending on n modulo 5."
+  ]
+}

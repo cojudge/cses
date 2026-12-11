@@ -1,0 +1,13 @@
+{
+  "id": "two-sets-ii",
+  "title": "16. Two Sets II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1093",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "If n(n+1)/2 is odd the answer is 0. Otherwise count subsets of {1..n} with sum n(n+1)/4, and treat the two sets as unordered."
+  ]
+}

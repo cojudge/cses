@@ -1,0 +1,31 @@
+{
+  "slug": "increasing-array",
+  "when": "2026-12-10 12:04:32",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 8/8",
+    "timeMs": 306.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 8/8",
+    "timeMs": 975.0,
+    "tle": false
+  },
+  "wrong": [],
+  "ok": true
+}

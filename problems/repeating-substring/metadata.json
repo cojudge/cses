@@ -1,0 +1,14 @@
+{
+  "id": "repeating-substring",
+  "title": "15. Repeating Substring",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2106",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "A substring occurs twice iff it is a common prefix of two different suffixes.",
+    "The longest such prefix is the maximum value of the LCP array of the suffix array."
+  ]
+}

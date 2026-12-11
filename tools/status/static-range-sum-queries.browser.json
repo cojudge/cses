@@ -1,0 +1,11 @@
+{
+  "slug": "static-range-sum-queries",
+  "lang": "python",
+  "title": "1. Static Range Sum Queries",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1646",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

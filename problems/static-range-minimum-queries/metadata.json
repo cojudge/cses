@@ -1,0 +1,14 @@
+{
+  "id": "static-range-minimum-queries",
+  "title": "2. Static Range Minimum Queries",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1647",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A sparse table stores the minimum of every block of length 2^k, so any interval is covered by two overlapping blocks.",
+    "An iterative segment tree also answers each query in logarithmic time."
+  ]
+}

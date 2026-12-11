@@ -1,0 +1,11 @@
+{
+  "slug": "corner-subgrid-check",
+  "lang": "cpp",
+  "title": "3. Corner Subgrid Check",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3360",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

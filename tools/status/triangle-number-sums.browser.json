@@ -1,0 +1,11 @@
+{
+  "slug": "triangle-number-sums",
+  "lang": "python",
+  "title": "27. Triangle Number Sums",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3406",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

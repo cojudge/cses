@@ -1,0 +1,13 @@
+{
+  "id": "two-sets",
+  "title": "8. Two Sets",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1092",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "A split exists exactly when n(n+1)/2 is even. Then walk from n down to 1 and greedily put each number into the first set while it still fits."
+  ]
+}

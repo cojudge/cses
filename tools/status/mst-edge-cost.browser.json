@@ -1,0 +1,11 @@
+{
+  "slug": "mst-edge-cost",
+  "lang": "cpp",
+  "title": "13. MST Edge Cost",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3409",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

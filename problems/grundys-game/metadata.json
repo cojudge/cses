@@ -1,0 +1,13 @@
+{
+  "id": "grundys-game",
+  "title": "36. Grundy's Game",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2207",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A heap of size 1 or 2 cannot be split, so it is losing. This is an impartial splitting game, so heap sizes have Sprague-Grundy values."
+  ]
+}

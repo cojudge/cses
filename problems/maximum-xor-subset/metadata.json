@@ -1,0 +1,14 @@
+{
+  "id": "maximum-xor-subset",
+  "title": "3. Maximum Xor Subset",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/3191",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Build a xor basis (Gaussian elimination over GF(2)) of the numbers: at most 30 vectors.",
+    "Greedily go through the basis from the highest leading bit and take a vector if it increases the current value."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "forest-queries",
+  "title": "7. Forest Queries",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1652",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Build a 2D prefix sum pref where pref[i][j] counts trees in the rectangle from (1,1) to (i,j).",
+    "The rectangle answer is pref[y2][x2] - pref[y1-1][x2] - pref[y2][x1-1] + pref[y1-1][x1-1]."
+  ]
+}

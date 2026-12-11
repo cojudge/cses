@@ -1,0 +1,13 @@
+{
+  "id": "digit-queries",
+  "title": "22. Digit Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/2431",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "There are 9 one-digit numbers, 90 two-digit numbers, 900 three-digit numbers, and so on. Skip whole blocks until k falls inside one, then find the exact number and digit. Careful with overflow near 10^18."
+  ]
+}

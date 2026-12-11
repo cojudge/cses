@@ -1,0 +1,31 @@
+{
+  "slug": "two-knights",
+  "when": "2026-12-09 22:37:32",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 7/7",
+    "timeMs": 625.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 7/7",
+    "timeMs": 1606.0,
+    "tle": false
+  },
+  "wrong": [],
+  "ok": true
+}

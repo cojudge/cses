@@ -1,0 +1,13 @@
+{
+  "id": "border-subgrid-count-ii",
+  "title": "6. Border Subgrid Count II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/3418",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Fix the top and bottom rows. A column between them is usable on the border only if the whole column segment is one letter; then count left sides between the top/bottom horizontal runs ending at each right side."
+  ]
+}

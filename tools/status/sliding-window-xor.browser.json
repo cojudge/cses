@@ -1,0 +1,11 @@
+{
+  "slug": "sliding-window-xor",
+  "lang": "cpp",
+  "title": "3. Sliding Window Xor",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3426",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

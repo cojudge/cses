@@ -1,0 +1,11 @@
+{
+  "slug": "nim-game-i",
+  "lang": "python",
+  "title": "33. Nim Game I",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1730",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

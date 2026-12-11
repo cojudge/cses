@@ -1,0 +1,11 @@
+{
+  "slug": "point-location-test",
+  "lang": "python",
+  "title": "1. Point Location Test",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2189",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "labyrinth",
+  "title": "2. Labyrinth",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1193",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Run a BFS from A. Store for every cell the direction you entered it from, then walk back from B to A to rebuild the path."
+  ]
+}

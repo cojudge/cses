@@ -1,0 +1,14 @@
+{
+  "id": "corner-subgrid-check",
+  "title": "3. Corner Subgrid Check",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/3360",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For a fixed letter, a valid subgrid is exactly a pair of columns that both contain the letter in at least two different rows.",
+    "Remember, per column pair, whether a previous row contained both columns (bitsets over columns make this fast); a repeat in a later row is the answer."
+  ]
+}

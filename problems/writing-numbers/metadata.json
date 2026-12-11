@@ -1,0 +1,13 @@
+{
+  "id": "writing-numbers",
+  "title": "25. Writing Numbers",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/1086",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Binary search the last writable number m (at most 10n, since the units digit 1 alone appears at least once every ten numbers). Counting occurrences of a digit in 1..m is a per-position formula."
+  ]
+}

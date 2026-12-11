@@ -1,0 +1,14 @@
+{
+  "id": "subarray-sum-constraints",
+  "title": "15. Subarray Sum Constraints",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3294",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Introduce prefix sums p0=0, pi = x1+...+xi; each constraint becomes pr - p(l-1) = s, a difference constraint between two prefix variables.",
+    "Components linked by constraints are determined up to a constant per component (weighted DSU with potentials); check consistency and read off differences, shifting each component so all xi stay within bounds."
+  ]
+}

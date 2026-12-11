@@ -1,0 +1,14 @@
+{
+  "id": "counting-paths",
+  "title": "9. Counting Paths",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/1136",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Root the tree and use difference counts: mark the two endpoints of each path and subtract a correction at their lowest common ancestor, then accumulate subtree sums bottom-up.",
+    "Binary lifting finds lowest common ancestors quickly, even on a long chain-shaped tree."
+  ]
+}

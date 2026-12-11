@@ -1,0 +1,14 @@
+{
+  "id": "monotone-subsequences",
+  "title": "2. Monotone Subsequences",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "construction",
+  "link": "https://cses.fi/problemset/task/2215",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "By the Erdős–Szekeres theorem, every permutation of length n > k² has a monotone subsequence longer than k.",
+    "If n ≤ k², split the numbers into blocks of k consecutive values, write each block increasing, and order the blocks from the largest values to the smallest."
+  ]
+}

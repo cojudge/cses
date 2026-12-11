@@ -1,0 +1,13 @@
+{
+  "id": "static-range-sum-queries",
+  "title": "1. Static Range Sum Queries",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1646",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Build prefix sums where pref[i] is the sum of the first i elements; the answer for [a, b] is pref[b] - pref[a-1]."
+  ]
+}

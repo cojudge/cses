@@ -1,0 +1,11 @@
+{
+  "slug": "increasing-subsequence",
+  "lang": "python",
+  "title": "18. Increasing Subsequence",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1145",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

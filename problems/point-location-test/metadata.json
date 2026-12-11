@@ -1,0 +1,14 @@
+{
+  "id": "point-location-test",
+  "title": "1. Point Location Test",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/2189",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The sign of the cross product of (p2 - p1) and (p3 - p1) tells the side: positive is left, negative is right, zero is on the line.",
+    "Coordinates reach 10^9, so the cross product needs 128-bit (or arbitrary-precision) integer arithmetic, not 32-bit or floating point."
+  ]
+}

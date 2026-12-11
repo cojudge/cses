@@ -1,0 +1,11 @@
+{
+  "slug": "number-spiral",
+  "lang": "python",
+  "title": "6. Number Spiral",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1071",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

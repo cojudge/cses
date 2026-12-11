@@ -1,0 +1,14 @@
+{
+  "id": "network-renovation",
+  "title": "25. Network Renovation",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1704",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Every leaf edge must end up on a cycle, which needs an added connection incident to that leaf; this gives a lower bound of ceil(L / 2) for L leaves.",
+    "List the leaves in DFS order around the tree and pair leaf i with leaf i + L/2 (indices modulo L); the resulting leaf-to-leaf paths cover every tree edge."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "nearest-shops",
+  "title": "1. Nearest Shops",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3303",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A single multi-source BFS gives the nearest shop, but a city with a shop needs the nearest OTHER shop.",
+    "Run the BFS on (city, source shop) pairs and let every city be reached by at most two different shops; the second one answers cities that have their own shop."
+  ]
+}

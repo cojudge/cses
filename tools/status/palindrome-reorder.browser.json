@@ -1,0 +1,11 @@
+{
+  "slug": "palindrome-reorder",
+  "lang": "python",
+  "title": "12. Palindrome Reorder",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1755",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

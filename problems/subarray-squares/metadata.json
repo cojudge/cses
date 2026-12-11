@@ -1,0 +1,14 @@
+{
+  "id": "subarray-squares",
+  "title": "15. Subarray Squares",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2086",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "With prefix sums S, DP over the last cut expands as (S[i] - S[j])^2 = S[i]^2 + (DP[j] + S[j]^2 - 2·S[j]·S[i]).",
+    "For fixed i this is a minimum of lines in S[i] whose slopes (-2·S[j]) decrease and queries (S[i]) increase, so a monotone convex hull trick gives O(k·n)."
+  ]
+}

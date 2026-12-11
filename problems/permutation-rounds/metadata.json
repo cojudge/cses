@@ -1,0 +1,14 @@
+{
+  "id": "permutation-rounds",
+  "title": "16. Permutation Rounds",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/3398",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Each cycle of the permutation returns to its original state after (cycle length) rounds, so the answer is the least common multiple of all cycle lengths.",
+    "The LCM can be astronomically large: factorise every cycle length and keep the highest power of each prime, multiplying them modulo 10^9+7 at the end."
+  ]
+}

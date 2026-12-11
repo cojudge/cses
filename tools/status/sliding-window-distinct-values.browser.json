@@ -1,0 +1,11 @@
+{
+  "slug": "sliding-window-distinct-values",
+  "lang": "python",
+  "title": "5. Sliding Window Distinct Values",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3222",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

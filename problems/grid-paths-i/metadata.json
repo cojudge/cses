@@ -1,0 +1,13 @@
+{
+  "id": "grid-paths-i",
+  "title": "6. Grid Paths I",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1638",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "paths[r][c] = paths[r-1][c] + paths[r][c-1] for a free square, and 0 for a trap."
+  ]
+}

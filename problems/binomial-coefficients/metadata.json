@@ -1,0 +1,13 @@
+{
+  "id": "binomial-coefficients",
+  "title": "11. Binomial Coefficients",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1079",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Precompute factorials and inverse factorials modulo the prime 10^9+7 up to the largest a; each query is then three array lookups and two multiplications."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "exponentiation-ii",
+  "title": "3. Exponentiation II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1712",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "By Fermat's little theorem the outer exponent only matters modulo 10^9+6 when a is not divisible by the prime modulus; handle a divisible by the modulus separately."
+  ]
+}

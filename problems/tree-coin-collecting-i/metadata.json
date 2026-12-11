@@ -1,0 +1,14 @@
+{
+  "id": "tree-coin-collecting-i",
+  "title": "15. Tree Coin Collecting I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3114",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A detour to the nearest coin off the a-b path costs twice its distance from the path; or the path may pass through a coin on the a-b route itself.",
+    "Precompute nearest-coin distances down (in subtree) and up (outside), plus binary lifting storing chain minima of detour values for LCA queries."
+  ]
+}

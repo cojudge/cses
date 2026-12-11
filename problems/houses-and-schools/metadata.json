@@ -1,0 +1,14 @@
+{
+  "id": "houses-and-schools",
+  "title": "16. Houses and Schools",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2087",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Schools serve contiguous blocks of houses, and each block's cost is minimized at a weighted median of its children counts.",
+    "Prefix sums of c and of c·i give any block's cost in O(1); the DP over blocks has monotone optima, so divide and conquer optimization applies."
+  ]
+}

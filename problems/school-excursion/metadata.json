@@ -1,0 +1,13 @@
+{
+  "id": "school-excursion",
+  "title": "10. School Excursion",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/1706",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Children linked by wishes form connected components, each assigned wholly to one attraction. The achievable totals are exactly the subset sums of the component sizes."
+  ]
+}

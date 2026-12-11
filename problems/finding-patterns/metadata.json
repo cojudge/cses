@@ -1,0 +1,14 @@
+{
+  "id": "finding-patterns",
+  "title": "10. Finding Patterns",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2102",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Build a suffix automaton (or suffix array) of the string once.",
+    "A pattern occurs iff it can be read along transitions of the suffix automaton from the start state (or iff a binary search over the suffix array finds a suffix starting with it)."
+  ]
+}

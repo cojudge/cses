@@ -1,0 +1,11 @@
+{
+  "slug": "next-prime",
+  "lang": "python",
+  "title": "10. Next Prime",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3396",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

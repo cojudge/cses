@@ -1,0 +1,14 @@
+{
+  "id": "shortest-routes-i",
+  "title": "8. Shortest Routes I",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1671",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "All lengths are positive: use Dijkstra with a priority queue.",
+    "Distances can reach about 10^14, so use 64-bit integers."
+  ]
+}

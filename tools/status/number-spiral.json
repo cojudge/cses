@@ -1,0 +1,31 @@
+{
+  "slug": "number-spiral",
+  "when": "2026-12-10 12:06:00",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 5/5",
+    "timeMs": 550.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 5/5",
+    "timeMs": 2197.0,
+    "tle": false
+  },
+  "wrong": [],
+  "ok": true
+}

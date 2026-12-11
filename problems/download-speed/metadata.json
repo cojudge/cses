@@ -1,0 +1,14 @@
+{
+  "id": "download-speed",
+  "title": "33. Download Speed",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1694",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "This is a maximum flow from computer 1 to computer n.",
+    "Use Edmonds–Karp or Dinic with 64-bit capacities; the answer can exceed 32 bits."
+  ]
+}

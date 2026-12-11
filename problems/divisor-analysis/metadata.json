@@ -1,0 +1,13 @@
+{
+  "id": "divisor-analysis",
+  "title": "7. Divisor Analysis",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2182",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For prod p^e the divisor count is prod(e+1) and the divisor sum is prod(1 + p + ... + p^e). For the product of all divisors, mind the parity of the divisor count: the exponent of p is e * D / 2, which must be reduced modulo 10^9+6 with care."
+  ]
+}

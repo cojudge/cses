@@ -1,0 +1,13 @@
+{
+  "id": "chess-tournament",
+  "title": "5. Chess Tournament",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "construction",
+  "link": "https://cses.fi/problemset/task/1697",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "This is the graphic-sequence problem: repeatedly take a player with the largest remaining wish and connect them to the players with the largest remaining wishes (Havel-Hakimi)."
+  ]
+}

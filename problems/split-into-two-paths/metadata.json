@@ -1,0 +1,14 @@
+{
+  "id": "split-into-two-paths",
+  "title": "24. Split into Two Paths",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3358",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "A path cover by k paths corresponds to a matching of size n - k in the bipartite graph with an edge u_left -> v_right for each DAG edge u -> v.",
+    "Two paths suffice exactly when a matching of size at least n - 2 exists (Hopcroft-Karp); follow matched edges to recover the paths."
+  ]
+}

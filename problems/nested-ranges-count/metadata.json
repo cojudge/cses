@@ -1,0 +1,13 @@
+{
+  "id": "nested-ranges-count",
+  "title": "21. Nested Ranges Count",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/2169",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort by start ascending and, for equal starts, by end descending. Then count earlier or later ranges with a suitable end using a Fenwick tree over compressed ends."
+  ]
+}

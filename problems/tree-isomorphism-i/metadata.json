@@ -1,0 +1,14 @@
+{
+  "id": "tree-isomorphism-i",
+  "title": "17. Tree Isomorphism I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1700",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Encode each rooted subtree bottom-up: a leaf gets a basic code, and an internal node's code is the sorted multiset of its children's codes (AHU algorithm).",
+    "Two rooted trees are isomorphic exactly when their roots receive the same code in a shared dictionary."
+  ]
+}

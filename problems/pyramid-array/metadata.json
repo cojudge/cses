@@ -1,0 +1,13 @@
+{
+  "id": "pyramid-array",
+  "title": "22. Pyramid Array",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/1747",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort elements by value. For the element of rank i, larger elements split into those already before it and those after it in the initial array; placing it on the left or right side of the pyramid costs one of those two counts, and the choices are independent."
+  ]
+}

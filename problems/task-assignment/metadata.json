@@ -1,0 +1,14 @@
+{
+  "id": "task-assignment",
+  "title": "24. Task Assignment",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2129",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "This is a minimum-weight perfect matching in a bipartite graph, solved by the Hungarian algorithm in O(n^3).",
+    "Maintain row and column potentials (dual variables) and repeatedly grow an alternating tree to find the cheapest augmenting assignment for the next employee."
+  ]
+}

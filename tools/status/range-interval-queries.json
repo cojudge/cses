@@ -1,0 +1,37 @@
+{
+  "slug": "range-interval-queries",
+  "when": "2026-12-10 18:56:22",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 8/8",
+    "timeMs": 1793.0,
+    "tle": false
+  },
+  "editorial_lang": "cpp",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 8/8",
+    "timeMs": 2266.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.cpp",
+      "rejected": true,
+      "summary": "Summary: 0/8"
+    }
+  ],
+  "ok": true
+}

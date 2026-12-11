@@ -1,0 +1,13 @@
+{
+  "id": "distinct-values-subarrays",
+  "title": "16. Distinct Values Subarrays",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/3420",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For each right end, find the smallest left end such that the window has distinct values; it never moves left. Add the window length to the answer."
+  ]
+}

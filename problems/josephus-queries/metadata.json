@@ -1,0 +1,14 @@
+{
+  "id": "josephus-queries",
+  "title": "1. Josephus Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2164",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "In the first pass around the circle the children 2, 4, 6, ... are removed, so for k ≤ ⌊n/2⌋ the answer is 2k.",
+    "Otherwise recurse on the ⌈n/2⌉ remaining children; relabel them (their order depends on whether n is even or odd)."
+  ]
+}

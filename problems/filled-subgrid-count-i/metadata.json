@@ -1,0 +1,13 @@
+{
+  "id": "filled-subgrid-count-i",
+  "title": "1. Filled Subgrid Count I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/3413",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let dp[i][j] be the side of the largest monochromatic square ending at (i, j). If the cells above, left and diagonally above-left share the letter, dp grows by one plus the minimum of the three neighbours."
+  ]
+}

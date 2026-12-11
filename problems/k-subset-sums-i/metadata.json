@@ -1,0 +1,13 @@
+{
+  "id": "k-subset-sums-i",
+  "title": "4. K Subset Sums I",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3108",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Separate negative and positive elements: a subset sum is a sum of chosen negatives plus the negatives total offset. For the positive part, generate subset sums in order with a heap: from a sum, the next ones add the next unused element or swap the last taken one."
+  ]
+}

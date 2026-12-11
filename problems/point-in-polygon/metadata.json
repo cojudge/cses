@@ -1,0 +1,14 @@
+{
+  "id": "point-in-polygon",
+  "title": "4. Point in Polygon",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/2192",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "First check whether the point lies on any edge segment (collinear cross product zero and within the coordinate ranges): that is the boundary case.",
+    "Otherwise cast a ray and count edge crossings with exact integer comparisons, using a half-open rule for vertices so they are not double-counted."
+  ]
+}

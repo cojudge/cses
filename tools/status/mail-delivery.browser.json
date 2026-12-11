@@ -1,0 +1,11 @@
+{
+  "slug": "mail-delivery",
+  "lang": "python",
+  "title": "28. Mail Delivery",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1691",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

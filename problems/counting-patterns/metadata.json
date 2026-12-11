@@ -1,0 +1,14 @@
+{
+  "id": "counting-patterns",
+  "title": "11. Counting Patterns",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2103",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "In a suffix array, the suffixes that start with a pattern form one contiguous block; find its ends with two binary searches.",
+    "Alternatively, a suffix automaton state stores the number of end positions of its substrings. Note that occurrences may overlap."
+  ]
+}

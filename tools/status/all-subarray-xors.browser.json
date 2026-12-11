@@ -1,0 +1,11 @@
+{
+  "slug": "all-subarray-xors",
+  "lang": "cpp",
+  "title": "6. All Subarray Xors",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3233",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

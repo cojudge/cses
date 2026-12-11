@@ -1,0 +1,37 @@
+{
+  "slug": "same-sum-subsets",
+  "when": "2026-12-09 22:00:27",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 8/8",
+    "timeMs": 1327.0,
+    "tle": false
+  },
+  "editorial_lang": "cpp",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 8/8",
+    "timeMs": 2950.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.py",
+      "rejected": true,
+      "summary": "Summary: 0/8"
+    }
+  ],
+  "ok": true
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "distinct-values-sum",
+  "lang": "python",
+  "title": "2. Distinct Values Sum",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3150",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

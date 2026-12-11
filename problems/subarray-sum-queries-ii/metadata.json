@@ -1,0 +1,14 @@
+{
+  "id": "subarray-sum-queries-ii",
+  "title": "16. Subarray Sum Queries II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/3226",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a segment tree with (sum, best prefix, best suffix, best subarray) in every node.",
+    "For a query, merge the O(log n) nodes covering [a, b] in left-to-right order."
+  ]
+}

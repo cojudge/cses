@@ -1,0 +1,14 @@
+{
+  "id": "one-bit-positions",
+  "title": "19. One Bit Positions",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2112",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The answer for distance k is a correlation sum over the string, which a single convolution computes for all k at once.",
+    "Convolve the string with its reversal under a suitable NTT prime; counts stay below the modulus so results are exact."
+  ]
+}

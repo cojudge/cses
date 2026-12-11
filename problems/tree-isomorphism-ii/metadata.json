@@ -1,0 +1,14 @@
+{
+  "id": "tree-isomorphism-ii",
+  "title": "18. Tree Isomorphism II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1701",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Find each tree's center(s) by repeatedly stripping leaves; isomorphic trees have the same center structure.",
+    "Root each tree at its center (with a virtual root joining the two centers of a bicentral tree) and compare AHU codes."
+  ]
+}

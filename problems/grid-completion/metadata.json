@@ -1,0 +1,14 @@
+{
+  "id": "grid-completion",
+  "title": "14. Grid Completion",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/2429",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The A squares form a permutation and so do the B squares; ignoring the rule that a square holds one letter, the two permutations can be completed independently.",
+    "Use inclusion–exclusion over the set of squares that would receive both letters. Classify candidate squares: empty squares whose row and column contain no letter at all, squares holding an A whose row and column have no B, and vice versa."
+  ]
+}

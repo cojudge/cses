@@ -1,0 +1,13 @@
+{
+  "id": "grid-path-description",
+  "title": "24. Grid Path Description",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1625",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Plain backtracking is far too slow; you need pruning. If the path reaches the bottom-left corner early, stop. If the square ahead is blocked (wall or visited) while the squares to both sides are free, the unvisited area splits in two, so stop."
+  ]
+}

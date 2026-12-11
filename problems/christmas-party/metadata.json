@@ -1,0 +1,13 @@
+{
+  "id": "christmas-party",
+  "title": "14. Christmas Party",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1717",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "These are derangements. With D[0]=1 and D[1]=0, use D[k] = (k-1) * (D[k-1] + D[k-2])."
+  ]
+}

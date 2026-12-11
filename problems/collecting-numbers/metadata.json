@@ -1,0 +1,13 @@
+{
+  "id": "collecting-numbers",
+  "title": "11. Collecting Numbers",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/2216",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A new round is needed exactly when number k+1 appears to the left of number k. Look at the positions of consecutive values."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "substring-distribution",
+  "title": "21. Substring Distribution",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2110",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "In suffix array order, suffix sa[i] contributes one new distinct substring of every length from lcp[i] + 1 to n − sa[i].",
+    "Add +1 on these length ranges with a difference array and take prefix sums."
+  ]
+}

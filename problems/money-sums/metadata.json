@@ -1,0 +1,13 @@
+{
+  "id": "money-sums",
+  "title": "14. Money Sums",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1745",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Maintain a boolean table reachable[s]. For each coin, every currently reachable sum s makes s + coin reachable (process sums downwards or use a copy)."
+  ]
+}

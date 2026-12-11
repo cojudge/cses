@@ -1,0 +1,14 @@
+{
+  "id": "movie-festival-queries",
+  "title": "20. Movie Festival Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1664",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For a single query the greedy \"always take the movie that ends first among those starting no earlier than now\" is optimal.",
+    "Precompute where one greedy step leads from every time point and use binary lifting to take many steps at once."
+  ]
+}

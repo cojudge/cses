@@ -1,0 +1,13 @@
+{
+  "id": "counting-bishops",
+  "title": "10. Counting Bishops",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/2176",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Bishops on black squares never attack bishops on white squares, and within one colour the anti-diagonal rows are nested intervals after rotating the board by 45 degrees. Process those rows in increasing width."
+  ]
+}

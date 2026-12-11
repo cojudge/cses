@@ -1,0 +1,14 @@
+{
+  "id": "road-reparation",
+  "title": "22. Road Reparation",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1675",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "This is a minimum spanning tree. Sort the roads by cost and add each one that joins two different components (Kruskal).",
+    "The total can exceed 32-bit integers."
+  ]
+}

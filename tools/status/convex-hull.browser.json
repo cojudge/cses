@@ -1,0 +1,11 @@
+{
+  "slug": "convex-hull",
+  "lang": "python",
+  "title": "7. Convex Hull",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2195",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "intersection-points",
+  "title": "10. Intersection Points",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/1740",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sweep a vertical line from left to right. Keep the y-coordinates of the horizontal segments that the sweep line currently crosses.",
+    "At a vertical segment, count the active y-coordinates inside [y1, y2] with a Fenwick tree. The answer can exceed 32 bits."
+  ]
+}

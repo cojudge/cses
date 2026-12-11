@@ -1,0 +1,13 @@
+{
+  "id": "collecting-numbers-ii",
+  "title": "12. Collecting Numbers II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/2217",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The number of rounds is one plus the number of values k with pos[k+1] < pos[k]. A swap changes only a few such pairs, so update just those."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "bouncing-ball-cycle",
+  "title": "2. Bouncing Ball Cycle",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3216",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Both coordinates return to the start together after lcm(2(n−1), 2(m−1)) steps. Writing A = n−1, B = m−1 and g = gcd(A, B), the visited cells satisfy a congruence along the diagonal in the unfolded grid."
+  ]
+}

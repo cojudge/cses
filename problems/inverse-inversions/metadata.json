@@ -1,0 +1,14 @@
+{
+  "id": "inverse-inversions",
+  "title": "1. Inverse Inversions",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "construction",
+  "link": "https://cses.fi/problemset/task/2214",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Placing the largest remaining number first creates one inversion with every number placed after it.",
+    "Go position by position: if k is at least (remaining count − 1), put the largest remaining number; otherwise put the smallest."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "bubble-sort-rounds-i",
+  "title": "7. Bubble Sort Rounds I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3151",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "In one round an element moves left at most one position, so for each element count how many greater elements stand before it: the maximum of those counts is the answer."
+  ]
+}

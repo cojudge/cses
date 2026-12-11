@@ -1,0 +1,13 @@
+{
+  "id": "third-permutation",
+  "title": "3. Third Permutation",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "construction",
+  "link": "https://cses.fi/problemset/task/3422",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Relabel positions by their `a` value so `a` becomes the identity and `b` becomes a derangement d. A predecessor shift along the cycles of d works, except for 2-cycles, which need a small fix."
+  ]
+}

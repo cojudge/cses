@@ -1,0 +1,14 @@
+{
+  "id": "de-bruijn-sequence",
+  "title": "29. De Bruijn Sequence",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1692",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "The optimal length is 2^n + n − 1: every new character must create a new substring.",
+    "Take the (n−1)-bit strings as nodes and each n-bit string as an edge; an Euler circuit of this graph spells the answer."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "letter-pair-move-game",
+  "lang": "cpp",
+  "title": "26. Letter Pair Move Game",
+  "examples": 2,
+  "link": "https://cses.fi/problemset/task/2427",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "chess-tournament",
+  "lang": "python",
+  "title": "5. Chess Tournament",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1697",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "array-description",
+  "title": "8. Array Description",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1746",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let ways[i][v] be the number of ways for the first i positions with value v at position i. It is the sum of ways[i-1][v-1], ways[i-1][v], ways[i-1][v+1]."
+  ]
+}

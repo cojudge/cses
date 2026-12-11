@@ -1,0 +1,13 @@
+{
+  "id": "distinct-values-subsequences",
+  "title": "17. Distinct Values Subsequences",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/3421",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Order does not matter for distinctness. Group equal values: a value occurring c times can be skipped or taken from any of c positions."
+  ]
+}

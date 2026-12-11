@@ -1,0 +1,14 @@
+{
+  "id": "planets-cycles",
+  "title": "21. Planets Cycles",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1751",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The answer for a planet is the number of distinct planets you visit: its distance to the cycle plus the cycle length.",
+    "Walk from each unprocessed planet until you hit a processed planet or close a new cycle, then fill in the answers backwards."
+  ]
+}

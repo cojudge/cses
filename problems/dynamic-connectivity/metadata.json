@@ -1,0 +1,14 @@
+{
+  "id": "dynamic-connectivity",
+  "title": "22. Dynamic Connectivity",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2133",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Work offline: each edge is present during some time intervals. Insert every interval into a segment tree over time, covering O(log k) nodes.",
+    "Traverse the segment tree with a union-find that supports undo (union by size, no path compression): apply a node's edges on entry and roll them back on exit; a leaf gives the answer for that moment."
+  ]
+}

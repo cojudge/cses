@@ -1,0 +1,13 @@
+{
+  "id": "tasks-and-deadlines",
+  "title": "24. Tasks and Deadlines",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1630",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The sum of deadlines is fixed, so you only need to minimise the sum of finishing times. Do the shortest tasks first."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "missing-number",
+  "title": "2. Missing Number",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1083",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Compare the sum of 1..n with the sum of the given numbers (watch out for overflow), or use XOR."
+  ]
+}

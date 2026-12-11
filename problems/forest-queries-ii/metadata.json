@@ -1,0 +1,14 @@
+{
+  "id": "forest-queries-ii",
+  "title": "21. Forest Queries II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1739",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a two-dimensional Fenwick tree: both a toggle and a prefix-rectangle count take O(log² n).",
+    "A rectangle count is four prefix counts combined by inclusion–exclusion."
+  ]
+}

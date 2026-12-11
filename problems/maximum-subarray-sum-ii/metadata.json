@@ -1,0 +1,13 @@
+{
+  "id": "maximum-subarray-sum-ii",
+  "title": "35. Maximum Subarray Sum II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1644",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "With prefix sums P, you want max over i of P[i] - min(P[j]) for j in [i - b, i - a]. The window of j slides, so a monotonic deque gives the minimum."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "subarray-sum-queries",
+  "title": "15. Subarray Sum Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1190",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Store in each segment tree node: total sum, best prefix, best suffix and best subarray of its range.",
+    "Best of a merged range = max(best of left, best of right, suffix of left + prefix of right)."
+  ]
+}

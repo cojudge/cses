@@ -1,0 +1,11 @@
+{
+  "slug": "sliding-window-sum",
+  "lang": "cpp",
+  "title": "1. Sliding Window Sum",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3220",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

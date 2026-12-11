@@ -1,0 +1,31 @@
+{
+  "slug": "chessboard-and-queens",
+  "when": "2026-12-09 22:40:51",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 14/14",
+    "timeMs": 3047.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 14/14",
+    "timeMs": 2770.0,
+    "tle": false
+  },
+  "wrong": [],
+  "ok": true
+}

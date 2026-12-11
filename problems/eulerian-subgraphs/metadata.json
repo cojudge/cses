@@ -1,0 +1,14 @@
+{
+  "id": "eulerian-subgraphs",
+  "title": "12. Eulerian Subgraphs",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2078",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Choosing edges with all even degrees is the cycle space of the graph.",
+    "Its dimension is m - n + (number of connected components), so the count is a power of two."
+  ]
+}

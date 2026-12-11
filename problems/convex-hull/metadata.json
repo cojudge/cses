@@ -1,0 +1,14 @@
+{
+  "id": "convex-hull",
+  "title": "7. Convex Hull",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/2195",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Sort the points and build lower and upper chains (monotone chain), discarding only strict right turns so collinear points on hull edges are kept.",
+    "Cross products need exact integer arithmetic (products reach about 4 * 10^18)."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "subarray-sums-ii",
+  "title": "30. Subarray Sums II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1661",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Negative values break the two-pointer idea. Use prefix sums and a hash map counting how often each prefix sum occurred."
+  ]
+}

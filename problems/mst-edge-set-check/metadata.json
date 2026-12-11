@@ -1,0 +1,14 @@
+{
+  "id": "mst-edge-set-check",
+  "title": "12. MST Edge Set Check",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3408",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Fix any MST (Kruskal). A set is feasible only if it is acyclic and every non-tree edge in it has weight equal to the maximum edge weight on its tree path.",
+    "Simultaneously, those non-tree edges must be matched injectively to distinct droppable tree edges of equal weight on their paths, none of which may belong to the set."
+  ]
+}

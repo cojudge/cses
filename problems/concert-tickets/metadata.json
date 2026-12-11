@@ -1,0 +1,13 @@
+{
+  "id": "concert-tickets",
+  "title": "4. Concert Tickets",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1091",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Keep the remaining prices in a sorted multiset. For each customer find the largest price ≤ t and remove it."
+  ]
+}

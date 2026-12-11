@@ -1,0 +1,14 @@
+{
+  "id": "counting-grids",
+  "title": "20. Counting Grids",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2210",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use Burnside's lemma over the four rotations: count the colourings each rotation leaves unchanged and average them.",
+    "The identity fixes 2^(n²) grids, the 180° rotation 2^⌈n²/2⌉, and each quarter turn 2^⌈n²/4⌉. Exponents reach 10^18."
+  ]
+}

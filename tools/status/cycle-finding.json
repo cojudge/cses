@@ -1,0 +1,37 @@
+{
+  "slug": "cycle-finding",
+  "when": "2026-12-09 13:56:41",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 11/11",
+    "timeMs": 2289.0,
+    "tle": false
+  },
+  "editorial_lang": "cpp",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 11/11",
+    "timeMs": 1803.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.cpp",
+      "rejected": true,
+      "summary": "Summary: 6/11"
+    }
+  ],
+  "ok": true
+}

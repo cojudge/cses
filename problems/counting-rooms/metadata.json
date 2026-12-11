@@ -1,0 +1,13 @@
+{
+  "id": "counting-rooms",
+  "title": "1. Counting Rooms",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1192",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Each room is a connected component of floor cells. Start a BFS/DFS from every floor cell that has not been visited yet and count how many times you start one."
+  ]
+}

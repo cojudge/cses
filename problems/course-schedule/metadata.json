@@ -1,0 +1,14 @@
+{
+  "id": "course-schedule",
+  "title": "15. Course Schedule",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1679",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "This is a topological sort. Repeatedly take a course with no remaining prerequisites (Kahn's algorithm).",
+    "If some courses are never freed, the requirements contain a cycle."
+  ]
+}

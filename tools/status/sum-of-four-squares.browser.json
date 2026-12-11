@@ -1,0 +1,11 @@
+{
+  "slug": "sum-of-four-squares",
+  "lang": "cpp",
+  "title": "26. Sum of Four Squares",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3355",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

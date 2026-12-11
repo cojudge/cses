@@ -1,0 +1,14 @@
+{
+  "id": "flight-routes",
+  "title": "13. Flight Routes",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1196",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Modify Dijkstra so that each city may be popped from the priority queue up to k times.",
+    "The j-th time a city is popped, its key is the price of its j-th cheapest route."
+  ]
+}

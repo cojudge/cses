@@ -1,0 +1,13 @@
+{
+  "id": "dice-probability",
+  "title": "28. Dice Probability",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1725",
+  "timeLimitMs": 2000,
+  "compare": "float:1e-6",
+  "hints": [
+    "Count outcomes by their sum with a DP over throws: dp[s] accumulates counts shifting by 1..6 each throw. Divide by 6^n at the end."
+  ]
+}

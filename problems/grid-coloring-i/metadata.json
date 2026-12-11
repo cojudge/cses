@@ -1,0 +1,13 @@
+{
+  "id": "grid-coloring-i",
+  "title": "21. Grid Coloring I",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/3311",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Colour like a chessboard: cells with even row + column use letters from {A, B}, odd cells use {C, D}. Neighbours then never clash, and each cell still has a second option if its original letter is taken."
+  ]
+}

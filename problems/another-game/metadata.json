@@ -1,0 +1,13 @@
+{
+  "id": "another-game",
+  "title": "37. Another Game",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2208",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Look at positions where every heap size is even: what parity pattern must any move create there, and what move restores it?"
+  ]
+}

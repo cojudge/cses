@@ -1,0 +1,14 @@
+{
+  "id": "corner-subgrid-count",
+  "title": "4. Corner Subgrid Count",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2137",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Fix the top and bottom rows of the subgrid: any two columns that are black in both rows form a beautiful subgrid.",
+    "Represent each row as a bitset; AND-ing a row pair and counting set bits c contributes c choose 2 subgrids."
+  ]
+}

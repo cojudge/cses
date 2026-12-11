@@ -1,0 +1,14 @@
+{
+  "id": "string-functions",
+  "title": "16. String Functions",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2107",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Z-algorithm: keep the rightmost segment [l, r) known to match a prefix; inside it, z(i) starts from min(r − i, z(i − l)) and is extended by direct comparison.",
+    "Prefix function: π(i) is obtained from π(i−1) by falling back along π values until the next character matches."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "number-spiral",
+  "title": "6. Number Spiral",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1071",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The layer of a cell is z = max(y, x); the layer ends at z² and starts at (z−1)²+1. Whether z is even or odd tells you the direction. Answers reach 10^18."
+  ]
+}

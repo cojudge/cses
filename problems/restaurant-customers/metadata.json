@@ -1,0 +1,13 @@
+{
+  "id": "restaurant-customers",
+  "title": "5. Restaurant Customers",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1619",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Turn every customer into two events (arrival +1, leaving -1), sort the events by time and track the running total."
+  ]
+}

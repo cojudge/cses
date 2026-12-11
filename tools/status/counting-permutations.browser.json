@@ -1,0 +1,11 @@
+{
+  "slug": "counting-permutations",
+  "lang": "python",
+  "title": "13. Counting Permutations",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1075",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

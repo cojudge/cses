@@ -1,0 +1,13 @@
+{
+  "id": "bouncing-ball-steps",
+  "title": "1. Bouncing Ball Steps",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3215",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The row and column move independently with periods 2(n−1) and 2(m−1). A direction change happens exactly when the ball is at a row or column border; a corner step counts once, so subtract the corner steps (CRT over the four border-phase combinations)."
+  ]
+}

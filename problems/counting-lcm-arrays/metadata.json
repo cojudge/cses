@@ -1,0 +1,13 @@
+{
+  "id": "counting-lcm-arrays",
+  "title": "13. Counting LCM Arrays",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3169",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Every a[i] must divide k. Factor k: for a prime power p^e consider the exponents in the array — each adjacent pair must reach exponent e at least once. Such sequences are counted by a 2x2 matrix power, independently per prime."
+  ]
+}

@@ -1,0 +1,53 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    long long k;
+    if (!(cin >> n >> k)) return 0;
+    vector<long long> x(n);
+    for (int i = 0; i < n; ++i) cin >> x[i];
+
+    int nn = 2 * n;
+    vector<long long> pref(nn + 1, 0);
+    for (int i = 0; i < nn; ++i) pref[i + 1] = pref[i] + x[i % n];
+
+    // nxt[i] = farthest exclusive end reachable from i within sum k
+    // (two pointers; all values are positive).
+    vector<int> nxt(nn + 1, nn);
+    int r = 0;
+    for (int i = 0; i < nn; ++i) {
+        if (r < i) r = i;
+        while (r < nn && pref[r + 1] - pref[i] <= k) ++r;
+        nxt[i] = r;
+    }
+
+    const int LOG = 20;
+    vector<vector<int>> up(LOG, vector<int>(nn + 1));
+    for (int i = 0; i <= nn; ++i) up[0][i] = nxt[i];
+    for (int j = 1; j < LOG; ++j)
+        for (int i = 0; i <= nn; ++i) up[j][i] = up[j - 1][up[j - 1][i]];
+
+    // From each start s, jump greedily (longest segments first,
+    // optimal for a fixed start since all values are positive)
+    // until covering n elements; take the minimum over starts.
+    int answer = n;
+    for (int s = 0; s < n; ++s) {
+        int position = s;
+        int target = s + n;
+        int cnt = 0;
+        for (int j = LOG - 1; j >= 0; --j) {
+            if (up[j][position] < target) {
+                position = up[j][position];
+                cnt += 1 << j;
+            }
+        }
+        if (position < target) ++cnt;
+        answer = min(answer, cnt);
+    }
+    cout << answer << '\n';
+    return 0;
+}

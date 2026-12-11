@@ -1,0 +1,14 @@
+{
+  "id": "hotel-queries",
+  "title": "8. Hotel Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1143",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A segment tree storing the maximum free rooms in each segment can find the leftmost hotel with at least r free rooms.",
+    "After assigning, decrease that leaf and refresh the O(log n) ancestors."
+  ]
+}

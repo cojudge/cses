@@ -1,0 +1,13 @@
+{
+  "id": "permutations",
+  "title": "5. Permutations",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1070",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Try listing all even numbers first and then all odd numbers. Check the small cases n = 1, 2, 3 by hand."
+  ]
+}

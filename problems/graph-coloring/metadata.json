@@ -1,0 +1,14 @@
+{
+  "id": "graph-coloring",
+  "title": "22. Graph Coloring",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3308",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Each colour class is an independent set, so we need the fewest independent sets covering all nodes.",
+    "Dynamic programming over subsets: best[S] = 1 + min best[S \\ I] over independent sets I ⊆ S that contain the lowest node of S. Enumerating submasks costs O(3^n)."
+  ]
+}

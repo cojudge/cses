@@ -1,0 +1,13 @@
+{
+  "id": "ferris-wheel",
+  "title": "3. Ferris Wheel",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1090",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort the weights. The heaviest child either rides alone or pairs with the lightest child; try the lightest one."
+  ]
+}

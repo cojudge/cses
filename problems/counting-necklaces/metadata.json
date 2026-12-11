@@ -1,0 +1,14 @@
+{
+  "id": "counting-necklaces",
+  "title": "19. Counting Necklaces",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2209",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Burnside's lemma: the number of necklaces is the average, over the n rotations, of the number of colourings that the rotation leaves unchanged.",
+    "Rotation by i positions fixes m^gcd(i, n) colourings. Divide by n with a modular inverse."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "factory-machines",
+  "title": "23. Factory Machines",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1620",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Binary search the answer T: in T seconds machine i makes floor(T / k[i]) products. Find the smallest T with total at least t."
+  ]
+}

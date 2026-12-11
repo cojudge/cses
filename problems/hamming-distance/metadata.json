@@ -1,0 +1,14 @@
+{
+  "id": "hamming-distance",
+  "title": "2. Hamming Distance",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2136",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Encode each string as a 30-bit integer; the distance is the popcount of the xor.",
+    "Rule out distance 0 by sorting, and distance 1 by flipping each bit in turn and looking the result up in a hash set."
+  ]
+}

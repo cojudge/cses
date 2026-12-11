@@ -1,0 +1,13 @@
+{
+  "id": "removing-digits-ii",
+  "title": "14. Removing Digits II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2174",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Subtracting the largest digit present is always optimal. To count those steps fast for huge n, process the number by digit blocks: a recursive helper reduces a block while a floor digit from higher places is given, memoising on (remaining suffix, digits left, floor)."
+  ]
+}

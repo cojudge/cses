@@ -1,0 +1,13 @@
+{
+  "id": "bit-inversions",
+  "title": "24. Bit Inversions",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/1188",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A segment tree node stores, for 0-runs and 1-runs separately, the longest prefix, suffix and internal run lengths of its segment, plus a lazy flip flag swapping the two colours."
+  ]
+}

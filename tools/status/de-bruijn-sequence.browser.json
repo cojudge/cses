@@ -1,0 +1,11 @@
+{
+  "slug": "de-bruijn-sequence",
+  "lang": "python",
+  "title": "29. De Bruijn Sequence",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1692",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "prefix-sum-queries",
+  "title": "11. Prefix Sum Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/2166",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Build a segment tree where each node stores the sum of its range and the best prefix sum of its range.",
+    "Combining a left part L and right part R: sum = L.sum + R.sum, prefix = max(L.prefix, L.sum + R.prefix)."
+  ]
+}

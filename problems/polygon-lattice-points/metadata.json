@@ -1,0 +1,14 @@
+{
+  "id": "polygon-lattice-points",
+  "title": "5. Polygon Lattice Points",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/2193",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Pick's theorem: area = I + B/2 - 1, where I and B are the interior and boundary counts.",
+    "On each edge, gcd(|dx|, |dy|) lattice steps lie on the boundary; sum them and combine with the doubled area from the shoelace formula."
+  ]
+}

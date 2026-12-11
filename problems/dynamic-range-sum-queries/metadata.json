@@ -1,0 +1,14 @@
+{
+  "id": "dynamic-range-sum-queries",
+  "title": "3. Dynamic Range Sum Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1648",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A Fenwick (binary indexed) tree supports point updates and prefix sums in logarithmic time; a range sum is a difference of two prefixes.",
+    "An iterative segment tree storing interval sums works too."
+  ]
+}

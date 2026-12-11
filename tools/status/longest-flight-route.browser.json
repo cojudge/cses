@@ -1,0 +1,11 @@
+{
+  "slug": "longest-flight-route",
+  "lang": "python",
+  "title": "16. Longest Flight Route",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1680",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

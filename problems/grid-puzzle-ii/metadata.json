@@ -1,0 +1,13 @@
+{
+  "id": "grid-puzzle-ii",
+  "title": "18. Grid Puzzle II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2131",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Model as min-cost flow on the same bipartite network as the unweighted version, with row-to-column edges at cost −c[i][j]. Successive shortest augmenting paths find the optimum."
+  ]
+}

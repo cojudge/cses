@@ -1,0 +1,11 @@
+{
+  "slug": "even-outdegree-edges",
+  "lang": "cpp",
+  "title": "7. Even Outdegree Edges",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2179",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

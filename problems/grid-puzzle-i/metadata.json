@@ -1,0 +1,13 @@
+{
+  "id": "grid-puzzle-i",
+  "title": "17. Grid Puzzle I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2432",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Model as a flow network: source to rows with capacity a[i], rows to columns with capacity 1, columns to sink with capacity b[j]. A flow saturating all demand gives the grid."
+  ]
+}

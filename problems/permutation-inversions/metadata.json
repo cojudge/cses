@@ -1,0 +1,13 @@
+{
+  "id": "permutation-inversions",
+  "title": "9. Permutation Inversions",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/2229",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Insert the numbers one by one in increasing order: the new largest number can be placed to create any number from 0 to i-1 new inversions. Use prefix sums for the sliding-window transition."
+  ]
+}

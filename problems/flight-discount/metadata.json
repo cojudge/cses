@@ -1,0 +1,14 @@
+{
+  "id": "flight-discount",
+  "title": "11. Flight Discount",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1195",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Run Dijkstra on states (city, coupon used or not): each flight gives a full-price move and, from an unused state, a half-price move to the used state.",
+    "Alternatively combine distances from city 1 and distances to city n in the reversed graph for every flight."
+  ]
+}

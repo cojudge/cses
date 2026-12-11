@@ -1,0 +1,11 @@
+{
+  "slug": "permutation-inversions",
+  "lang": "cpp",
+  "title": "9. Permutation Inversions",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2229",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "counting-bits",
+  "lang": "python",
+  "title": "1. Counting Bits",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1146",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

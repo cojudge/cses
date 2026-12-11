@@ -1,0 +1,11 @@
+{
+  "slug": "fibonacci-numbers",
+  "lang": "python",
+  "title": "21. Fibonacci Numbers",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1722",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

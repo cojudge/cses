@@ -1,0 +1,14 @@
+{
+  "id": "visible-buildings-queries",
+  "title": "13. Visible Buildings Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/3304",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The visible buildings of [a, b] form a chain: a, then the next strictly taller building after a, and so on, as long as it is at most b.",
+    "Jump along \"next strictly taller\" links with binary lifting, or process the queries by decreasing a with a monotonic stack."
+  ]
+}

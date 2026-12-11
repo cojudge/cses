@@ -1,0 +1,37 @@
+{
+  "slug": "distinct-sums-grid",
+  "when": "2026-12-09 19:07:45",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 3150.0,
+    "tle": false
+  },
+  "editorial_lang": "cpp",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 1510.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.py",
+      "rejected": true,
+      "summary": "Summary: 0/12"
+    }
+  ],
+  "ok": true
+}

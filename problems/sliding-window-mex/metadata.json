@@ -1,0 +1,14 @@
+{
+  "id": "sliding-window-mex",
+  "title": "7. Sliding Window Mex",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sliding-window",
+  "link": "https://cses.fi/problemset/task/3219",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The mex of a window of k elements is at most k, so larger values can be ignored.",
+    "Keep counts of the values 0..k and a structure of the missing ones (a heap with lazy deletion or a sorted set); the answer is the smallest missing value."
+  ]
+}

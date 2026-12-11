@@ -1,0 +1,14 @@
+{
+  "id": "permutation-order",
+  "title": "15. Permutation Order",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/3397",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The first element of p(n, k) is determined by which block of (n−1)! permutations k falls into.",
+    "Use 0-based ranks: rank = Σ (number of smaller unused values) · (remaining length − 1)!. Note that 20! fits in a signed 64-bit integer."
+  ]
+}

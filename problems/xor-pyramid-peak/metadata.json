@@ -1,0 +1,14 @@
+{
+  "id": "xor-pyramid-peak",
+  "title": "7. Xor Pyramid Peak",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/2419",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The top equals the xor of the a[i] whose binomial coefficient C(n-1, i-1) is odd.",
+    "By Lucas's theorem, C(m, k) is odd exactly when k & m == k."
+  ]
+}

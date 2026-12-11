@@ -1,0 +1,13 @@
+{
+  "id": "rectangle-cutting",
+  "title": "12. Rectangle Cutting",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1744",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let f[a][b] be the answer for an a × b rectangle; f = 0 for squares. Try every first cut, horizontal or vertical."
+  ]
+}

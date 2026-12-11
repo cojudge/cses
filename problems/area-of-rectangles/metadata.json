@@ -1,0 +1,14 @@
+{
+  "id": "area-of-rectangles",
+  "title": "15. Area of Rectangles",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/1741",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sweep a vertical line over the x-coordinates of the rectangle sides. Between two consecutive event coordinates, the covered area is (covered length on the sweep line) × (width).",
+    "Maintain the covered length with a segment tree over the y-coordinates that stores, for each node, how many rectangles cover it completely and the covered length below it."
+  ]
+}

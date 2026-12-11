@@ -1,0 +1,14 @@
+{
+  "id": "system-of-linear-equations",
+  "title": "25. System of Linear Equations",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/3154",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Gaussian elimination works over any field, and arithmetic modulo a prime is a field: divide by multiplying with the modular inverse (Fermat).",
+    "After elimination, a row with all-zero coefficients but non-zero right side means no solution; free variables can be set to 0."
+  ]
+}

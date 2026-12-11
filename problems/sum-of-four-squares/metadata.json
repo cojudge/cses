@@ -1,0 +1,13 @@
+{
+  "id": "sum-of-four-squares",
+  "title": "26. Sum of Four Squares",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/3355",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Precompute every integer up to the maximum `n` that is a sum of two squares, storing a witnessing pair. Then search for `a, b` so that the remainder is in the table."
+  ]
+}

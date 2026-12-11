@@ -1,0 +1,14 @@
+{
+  "id": "longest-palindrome",
+  "title": "6. Longest Palindrome",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/1111",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Manacher's algorithm reuses palindrome radii inside already-covered ranges, giving every radius in linear time instead of expanding from scratch.",
+    "Handle odd- and even-length palindromes separately (centres at characters and between characters)."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "replace-with-difference",
+  "title": "16. Replace with Difference",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3159",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "The final value has the same parity as the total sum, and 0 is attainable exactly when the numbers can be signed (+/-) to sum to zero (subset-sum condition).",
+    "Assign signs from a subset summing to half the total, then repeatedly merge piles of opposite signs (their signed sum) or equal signs (their signed difference), simulating the multiset."
+  ]
+}

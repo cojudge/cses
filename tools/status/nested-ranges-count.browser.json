@@ -1,0 +1,11 @@
+{
+  "slug": "nested-ranges-count",
+  "lang": "cpp",
+  "title": "21. Nested Ranges Count",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2169",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

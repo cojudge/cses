@@ -1,0 +1,14 @@
+{
+  "id": "bus-companies",
+  "title": "23. Bus Companies",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3158",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Model the companies as extra nodes in a bipartite graph: city -> company edges cost the ticket price, company -> city edges cost 0.",
+    "Dijkstra from city 1 in that graph (total size linear in the sum of company sizes) gives all cheapest costs."
+  ]
+}

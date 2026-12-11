@@ -1,0 +1,13 @@
+{
+  "id": "bubble-sort-rounds-ii",
+  "title": "8. Bubble Sort Rounds II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3152",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "In k rounds an element can move left at most k positions. Process elements in increasing value order (stable for ties) and assign each the earliest still-free position at least initial_position - k."
+  ]
+}

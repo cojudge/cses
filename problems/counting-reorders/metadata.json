@@ -1,0 +1,13 @@
+{
+  "id": "counting-reorders",
+  "title": "15. Counting Reorders",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/2421",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Inclusion-exclusion over merges of equal letters: gluing j of the c copies of a letter into c-j blocks can be done in C(c-1, j) ways. DP over the total number of merges across letters."
+  ]
+}

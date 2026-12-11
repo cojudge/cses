@@ -1,0 +1,13 @@
+{
+  "id": "nearest-smaller-values",
+  "title": "28. Nearest Smaller Values",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1645",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Keep a stack of candidates with increasing values. Pop every element that is not smaller than the current one; the top is the answer."
+  ]
+}

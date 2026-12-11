@@ -1,0 +1,14 @@
+{
+  "id": "projects",
+  "title": "19. Projects",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1140",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort the projects by their last day. Let best[i] be the maximum reward using only the first i projects in this order.",
+    "For project i, binary search for the projects that end strictly before a[i]; either skip project i or take it on top of that prefix."
+  ]
+}

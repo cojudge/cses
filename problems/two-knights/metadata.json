@@ -1,0 +1,13 @@
+{
+  "id": "two-knights",
+  "title": "7. Two Knights",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1072",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Count all pairs of squares, then subtract the attacking pairs. Each attacking pair fits inside a 2×3 or 3×2 rectangle, and each such rectangle contains exactly two of them."
+  ]
+}

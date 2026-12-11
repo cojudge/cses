@@ -1,0 +1,14 @@
+{
+  "id": "monsters",
+  "title": "7. Monsters",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1194",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Run a multi-source BFS from all monsters to get the earliest time a monster can be in each cell.",
+    "Then BFS from A, only entering a cell if you arrive strictly before any monster could."
+  ]
+}

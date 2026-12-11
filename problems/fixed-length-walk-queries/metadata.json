@@ -1,0 +1,14 @@
+{
+  "id": "fixed-length-walk-queries",
+  "title": "9. Fixed Length Walk Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3357",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A walk of length L from a to b can be extended to length L + 2 by stepping back and forth along any edge.",
+    "So only the shortest walk of each parity matters. Find them with a BFS over states (node, parity of the number of steps), once per distinct query source."
+  ]
+}

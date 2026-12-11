@@ -1,0 +1,14 @@
+{
+  "id": "stick-difference",
+  "title": "28. Stick Difference",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3401",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For pieces confined to a window [L, R], stick a can be cut into any number of pieces between ceil(a/R) and floor(a/L) (when that interval is nonempty), so achievable cut totals form one interval.",
+    "Sweep candidate windows by increasing width R - L (with L from the values of floor(a/t)) and record every k first covered by a window of that width using the interval endpoints."
+  ]
+}

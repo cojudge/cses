@@ -1,0 +1,11 @@
+{
+  "slug": "common-divisors",
+  "lang": "cpp",
+  "title": "5. Common Divisors",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1081",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

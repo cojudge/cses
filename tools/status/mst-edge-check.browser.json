@@ -1,0 +1,11 @@
+{
+  "slug": "mst-edge-check",
+  "lang": "cpp",
+  "title": "11. MST Edge Check",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3407",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

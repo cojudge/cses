@@ -1,0 +1,13 @@
+{
+  "id": "coin-piles",
+  "title": "11. Coin Piles",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1754",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Every move removes 3 coins, so a + b must be divisible by 3. Also neither pile may be more than twice the other."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "permutation-subsequence",
+  "title": "23. Permutation Subsequence",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3404",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Record the position of every value in b. Reading the common values in the order they appear in a gives a sequence of positions in b, and a common subsequence is exactly an increasing subsequence of that sequence."
+  ]
+}

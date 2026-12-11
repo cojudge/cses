@@ -1,0 +1,37 @@
+{
+  "slug": "subarray-sum-queries",
+  "when": "2026-12-10 18:34:36",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 9/9",
+    "timeMs": 2318.0,
+    "tle": false
+  },
+  "editorial_lang": "cpp",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 9/9",
+    "timeMs": 1299.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.cpp",
+      "rejected": true,
+      "summary": "Summary: 1/9"
+    }
+  ],
+  "ok": true
+}

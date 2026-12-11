@@ -1,0 +1,14 @@
+{
+  "id": "tree-coin-collecting-ii",
+  "title": "16. Tree Coin Collecting II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3149",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A walk from a to b that must visit a set of nodes uses every edge of their smallest connecting subtree T' twice, except the edges on the a–b path, which are used once: the answer is 2·|edges of T'| − dist(a, b).",
+    "Let T be the subtree spanned by the coins. a and b join T at their nearest T-nodes; T' is T plus these two branches, which overlap only when both attach at the same node."
+  ]
+}

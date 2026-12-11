@@ -1,0 +1,14 @@
+{
+  "id": "pizzeria-queries",
+  "title": "12. Pizzeria Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/2206",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For a pizzeria a ≤ k the price is (p[a] − a) + k; for a ≥ k it is (p[a] + a) − k.",
+    "Keep two segment trees with minimums of p[a] − a and p[a] + a; a query takes a prefix minimum and a suffix minimum."
+  ]
+}

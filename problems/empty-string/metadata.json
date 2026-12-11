@@ -1,0 +1,13 @@
+{
+  "id": "empty-string",
+  "title": "8. Empty String",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/1080",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The first character is deleted together with some later equal character; everything between them must be deleted before that deletion, while the part after them can be interleaved freely. Fill the DP over intervals by increasing length."
+  ]
+}

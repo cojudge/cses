@@ -1,0 +1,14 @@
+{
+  "id": "road-construction",
+  "title": "23. Road Construction",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1676",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Maintain the components with union-find, storing the size of each component at its root.",
+    "A road inside an existing component changes nothing."
+  ]
+}

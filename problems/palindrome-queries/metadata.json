@@ -1,0 +1,14 @@
+{
+  "id": "palindrome-queries",
+  "title": "9. Palindrome Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2420",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Give every position a polynomial hash weight: a substring is a palindrome exactly when its forward hash equals its reversed hash.",
+    "Fenwick trees over the forward and inverse weights support point changes and range hash queries in logarithmic time; two mod primes make collisions negligible."
+  ]
+}

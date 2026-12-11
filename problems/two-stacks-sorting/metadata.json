@@ -1,0 +1,13 @@
+{
+  "id": "two-stacks-sorting",
+  "title": "30. Two Stacks Sorting",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2402",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Think about pairs (x, y) that cannot share a stack: if x comes before y, y is larger than x, and y is pushed before the last smaller-than-x element is popped, they must differ. This yields a graph whose bipartiteness decides feasibility."
+  ]
+}

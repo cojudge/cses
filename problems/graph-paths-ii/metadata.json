@@ -1,0 +1,14 @@
+{
+  "id": "graph-paths-ii",
+  "title": "24. Graph Paths II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1724",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Replace (+, ×) by (min, +) in matrix multiplication: the (min,+) product of two distance matrices gives shortest walks with the combined number of edges.",
+    "Raise the weight matrix to the k-th power by repeated squaring. Weights reach 10^18, so use 64-bit integers and a separate \"no path\" marker."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "line-segments-trace-i",
+  "title": "11. Line Segments Trace I",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/3427",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Every segment spans the whole range, so this is the upper envelope of n lines y = y1 + s·x evaluated at m + 1 integer points.",
+    "Sort the lines by slope and build the upper hull (convex hull trick), or insert them into a Li Chao tree."
+  ]
+}

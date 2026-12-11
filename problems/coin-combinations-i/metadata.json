@@ -1,0 +1,13 @@
+{
+  "id": "coin-combinations-i",
+  "title": "3. Coin Combinations I",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1635",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Count sequences by their last coin: ways[s] = sum of ways[s - c] over all coins c. The sum loop is the outer loop."
+  ]
+}

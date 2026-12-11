@@ -1,0 +1,11 @@
+{
+  "slug": "tower-of-hanoi",
+  "lang": "python",
+  "title": "14. Tower of Hanoi",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2165",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "graph-girth",
+  "title": "8. Graph Girth",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1707",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For each edge (u, v), the shortest cycle using it is the shortest u-v path avoiding that edge, plus one.",
+    "Run a BFS from u without the edge for every edge; n and m are small enough for this O(m·(n+m)) approach, and prune once BFS depth reaches the best answer so far."
+  ]
+}

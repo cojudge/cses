@@ -1,0 +1,401 @@
+section	section_name	cses_id	slug	title
+introductory	Introductory Problems	1068	weird-algorithm	Weird Algorithm
+introductory	Introductory Problems	1083	missing-number	Missing Number
+introductory	Introductory Problems	1069	repetitions	Repetitions
+introductory	Introductory Problems	1094	increasing-array	Increasing Array
+introductory	Introductory Problems	1070	permutations	Permutations
+introductory	Introductory Problems	1071	number-spiral	Number Spiral
+introductory	Introductory Problems	1072	two-knights	Two Knights
+introductory	Introductory Problems	1092	two-sets	Two Sets
+introductory	Introductory Problems	1617	bit-strings	Bit Strings
+introductory	Introductory Problems	1618	trailing-zeros	Trailing Zeros
+introductory	Introductory Problems	1754	coin-piles	Coin Piles
+introductory	Introductory Problems	1755	palindrome-reorder	Palindrome Reorder
+introductory	Introductory Problems	2205	gray-code	Gray Code
+introductory	Introductory Problems	2165	tower-of-hanoi	Tower of Hanoi
+introductory	Introductory Problems	1622	creating-strings	Creating Strings
+introductory	Introductory Problems	1623	apple-division	Apple Division
+introductory	Introductory Problems	1624	chessboard-and-queens	Chessboard and Queens
+introductory	Introductory Problems	3399	raab-game-i	Raab Game I
+introductory	Introductory Problems	3419	mex-grid-construction	Mex Grid Construction
+introductory	Introductory Problems	3217	knight-moves-grid	Knight Moves Grid
+introductory	Introductory Problems	3311	grid-coloring-i	Grid Coloring I
+introductory	Introductory Problems	2431	digit-queries	Digit Queries
+introductory	Introductory Problems	1743	string-reorder	String Reorder
+introductory	Introductory Problems	1625	grid-path-description	Grid Path Description
+sorting-and-searching	Sorting and Searching	1621	distinct-numbers	Distinct Numbers
+sorting-and-searching	Sorting and Searching	1084	apartments	Apartments
+sorting-and-searching	Sorting and Searching	1090	ferris-wheel	Ferris Wheel
+sorting-and-searching	Sorting and Searching	1091	concert-tickets	Concert Tickets
+sorting-and-searching	Sorting and Searching	1619	restaurant-customers	Restaurant Customers
+sorting-and-searching	Sorting and Searching	1629	movie-festival	Movie Festival
+sorting-and-searching	Sorting and Searching	1640	sum-of-two-values	Sum of Two Values
+sorting-and-searching	Sorting and Searching	1643	maximum-subarray-sum	Maximum Subarray Sum
+sorting-and-searching	Sorting and Searching	1074	stick-lengths	Stick Lengths
+sorting-and-searching	Sorting and Searching	2183	missing-coin-sum	Missing Coin Sum
+sorting-and-searching	Sorting and Searching	2216	collecting-numbers	Collecting Numbers
+sorting-and-searching	Sorting and Searching	2217	collecting-numbers-ii	Collecting Numbers II
+sorting-and-searching	Sorting and Searching	1141	playlist	Playlist
+sorting-and-searching	Sorting and Searching	1073	towers	Towers
+sorting-and-searching	Sorting and Searching	1163	traffic-lights	Traffic Lights
+sorting-and-searching	Sorting and Searching	3420	distinct-values-subarrays	Distinct Values Subarrays
+sorting-and-searching	Sorting and Searching	3421	distinct-values-subsequences	Distinct Values Subsequences
+sorting-and-searching	Sorting and Searching	2162	josephus-problem-i	Josephus Problem I
+sorting-and-searching	Sorting and Searching	2163	josephus-problem-ii	Josephus Problem II
+sorting-and-searching	Sorting and Searching	2168	nested-ranges-check	Nested Ranges Check
+sorting-and-searching	Sorting and Searching	2169	nested-ranges-count	Nested Ranges Count
+sorting-and-searching	Sorting and Searching	1164	room-allocation	Room Allocation
+sorting-and-searching	Sorting and Searching	1620	factory-machines	Factory Machines
+sorting-and-searching	Sorting and Searching	1630	tasks-and-deadlines	Tasks and Deadlines
+sorting-and-searching	Sorting and Searching	1631	reading-books	Reading Books
+sorting-and-searching	Sorting and Searching	1641	sum-of-three-values	Sum of Three Values
+sorting-and-searching	Sorting and Searching	1642	sum-of-four-values	Sum of Four Values
+sorting-and-searching	Sorting and Searching	1645	nearest-smaller-values	Nearest Smaller Values
+sorting-and-searching	Sorting and Searching	1660	subarray-sums-i	Subarray Sums I
+sorting-and-searching	Sorting and Searching	1661	subarray-sums-ii	Subarray Sums II
+sorting-and-searching	Sorting and Searching	1662	subarray-divisibility	Subarray Divisibility
+sorting-and-searching	Sorting and Searching	2428	distinct-values-subarrays-ii	Distinct Values Subarrays II
+sorting-and-searching	Sorting and Searching	1085	array-division	Array Division
+sorting-and-searching	Sorting and Searching	1632	movie-festival-ii	Movie Festival II
+sorting-and-searching	Sorting and Searching	1644	maximum-subarray-sum-ii	Maximum Subarray Sum II
+dynamic-programming	Dynamic Programming	1633	dice-combinations	Dice Combinations
+dynamic-programming	Dynamic Programming	1634	minimizing-coins	Minimizing Coins
+dynamic-programming	Dynamic Programming	1635	coin-combinations-i	Coin Combinations I
+dynamic-programming	Dynamic Programming	1636	coin-combinations-ii	Coin Combinations II
+dynamic-programming	Dynamic Programming	1637	removing-digits	Removing Digits
+dynamic-programming	Dynamic Programming	1638	grid-paths-i	Grid Paths I
+dynamic-programming	Dynamic Programming	1158	book-shop	Book Shop
+dynamic-programming	Dynamic Programming	1746	array-description	Array Description
+dynamic-programming	Dynamic Programming	2413	counting-towers	Counting Towers
+dynamic-programming	Dynamic Programming	1639	edit-distance	Edit Distance
+dynamic-programming	Dynamic Programming	3403	longest-common-subsequence	Longest Common Subsequence
+dynamic-programming	Dynamic Programming	1744	rectangle-cutting	Rectangle Cutting
+dynamic-programming	Dynamic Programming	3359	minimal-grid-path	Minimal Grid Path
+dynamic-programming	Dynamic Programming	1745	money-sums	Money Sums
+dynamic-programming	Dynamic Programming	1097	removal-game	Removal Game
+dynamic-programming	Dynamic Programming	1093	two-sets-ii	Two Sets II
+dynamic-programming	Dynamic Programming	3314	mountain-range	Mountain Range
+dynamic-programming	Dynamic Programming	1145	increasing-subsequence	Increasing Subsequence
+dynamic-programming	Dynamic Programming	1140	projects	Projects
+dynamic-programming	Dynamic Programming	1653	elevator-rides	Elevator Rides
+dynamic-programming	Dynamic Programming	2181	counting-tilings	Counting Tilings
+dynamic-programming	Dynamic Programming	2220	counting-numbers	Counting Numbers
+dynamic-programming	Dynamic Programming	1748	increasing-subsequence-ii	Increasing Subsequence II
+graph-algorithms	Graph Algorithms	1192	counting-rooms	Counting Rooms
+graph-algorithms	Graph Algorithms	1193	labyrinth	Labyrinth
+graph-algorithms	Graph Algorithms	1666	building-roads	Building Roads
+graph-algorithms	Graph Algorithms	1667	message-route	Message Route
+graph-algorithms	Graph Algorithms	1668	building-teams	Building Teams
+graph-algorithms	Graph Algorithms	1669	round-trip	Round Trip
+graph-algorithms	Graph Algorithms	1194	monsters	Monsters
+graph-algorithms	Graph Algorithms	1671	shortest-routes-i	Shortest Routes I
+graph-algorithms	Graph Algorithms	1672	shortest-routes-ii	Shortest Routes II
+graph-algorithms	Graph Algorithms	1673	high-score	High Score
+graph-algorithms	Graph Algorithms	1195	flight-discount	Flight Discount
+graph-algorithms	Graph Algorithms	1197	cycle-finding	Cycle Finding
+graph-algorithms	Graph Algorithms	1196	flight-routes	Flight Routes
+graph-algorithms	Graph Algorithms	1678	round-trip-ii	Round Trip II
+graph-algorithms	Graph Algorithms	1679	course-schedule	Course Schedule
+graph-algorithms	Graph Algorithms	1680	longest-flight-route	Longest Flight Route
+graph-algorithms	Graph Algorithms	1681	game-routes	Game Routes
+graph-algorithms	Graph Algorithms	1202	investigation	Investigation
+graph-algorithms	Graph Algorithms	1750	planets-queries-i	Planets Queries I
+graph-algorithms	Graph Algorithms	1160	planets-queries-ii	Planets Queries II
+graph-algorithms	Graph Algorithms	1751	planets-cycles	Planets Cycles
+graph-algorithms	Graph Algorithms	1675	road-reparation	Road Reparation
+graph-algorithms	Graph Algorithms	1676	road-construction	Road Construction
+graph-algorithms	Graph Algorithms	1682	flight-routes-check	Flight Routes Check
+graph-algorithms	Graph Algorithms	1683	planets-and-kingdoms	Planets and Kingdoms
+graph-algorithms	Graph Algorithms	1684	giant-pizza	Giant Pizza
+graph-algorithms	Graph Algorithms	1686	coin-collector	Coin Collector
+graph-algorithms	Graph Algorithms	1691	mail-delivery	Mail Delivery
+graph-algorithms	Graph Algorithms	1692	de-bruijn-sequence	De Bruijn Sequence
+graph-algorithms	Graph Algorithms	1693	teleporters-path	Teleporters Path
+graph-algorithms	Graph Algorithms	1690	hamiltonian-flights	Hamiltonian Flights
+graph-algorithms	Graph Algorithms	1689	knights-tour	Knight's Tour
+graph-algorithms	Graph Algorithms	1694	download-speed	Download Speed
+graph-algorithms	Graph Algorithms	1695	police-chase	Police Chase
+graph-algorithms	Graph Algorithms	1696	school-dance	School Dance
+graph-algorithms	Graph Algorithms	1711	distinct-routes	Distinct Routes
+range-queries	Range Queries	1646	static-range-sum-queries	Static Range Sum Queries
+range-queries	Range Queries	1647	static-range-minimum-queries	Static Range Minimum Queries
+range-queries	Range Queries	1648	dynamic-range-sum-queries	Dynamic Range Sum Queries
+range-queries	Range Queries	1649	dynamic-range-minimum-queries	Dynamic Range Minimum Queries
+range-queries	Range Queries	1650	range-xor-queries	Range Xor Queries
+range-queries	Range Queries	1651	range-update-queries	Range Update Queries
+range-queries	Range Queries	1652	forest-queries	Forest Queries
+range-queries	Range Queries	1143	hotel-queries	Hotel Queries
+range-queries	Range Queries	1749	list-removals	List Removals
+range-queries	Range Queries	1144	salary-queries	Salary Queries
+range-queries	Range Queries	2166	prefix-sum-queries	Prefix Sum Queries
+range-queries	Range Queries	2206	pizzeria-queries	Pizzeria Queries
+range-queries	Range Queries	3304	visible-buildings-queries	Visible Buildings Queries
+range-queries	Range Queries	3163	range-interval-queries	Range Interval Queries
+range-queries	Range Queries	1190	subarray-sum-queries	Subarray Sum Queries
+range-queries	Range Queries	3226	subarray-sum-queries-ii	Subarray Sum Queries II
+range-queries	Range Queries	1734	distinct-values-queries	Distinct Values Queries
+range-queries	Range Queries	3356	distinct-values-queries-ii	Distinct Values Queries II
+range-queries	Range Queries	2416	increasing-array-queries	Increasing Array Queries
+range-queries	Range Queries	1664	movie-festival-queries	Movie Festival Queries
+range-queries	Range Queries	1739	forest-queries-ii	Forest Queries II
+range-queries	Range Queries	1735	range-updates-and-sums	Range Updates and Sums
+range-queries	Range Queries	1736	polynomial-queries	Polynomial Queries
+range-queries	Range Queries	1737	range-queries-and-copies	Range Queries and Copies
+range-queries	Range Queries	2184	missing-coin-sum-queries	Missing Coin Sum Queries
+tree-algorithms	Tree Algorithms	1674	subordinates	Subordinates
+tree-algorithms	Tree Algorithms	1130	tree-matching	Tree Matching
+tree-algorithms	Tree Algorithms	1131	tree-diameter	Tree Diameter
+tree-algorithms	Tree Algorithms	1132	tree-distances-i	Tree Distances I
+tree-algorithms	Tree Algorithms	1133	tree-distances-ii	Tree Distances II
+tree-algorithms	Tree Algorithms	1687	company-queries-i	Company Queries I
+tree-algorithms	Tree Algorithms	1688	company-queries-ii	Company Queries II
+tree-algorithms	Tree Algorithms	1135	distance-queries	Distance Queries
+tree-algorithms	Tree Algorithms	1136	counting-paths	Counting Paths
+tree-algorithms	Tree Algorithms	1137	subtree-queries	Subtree Queries
+tree-algorithms	Tree Algorithms	1138	path-queries	Path Queries
+tree-algorithms	Tree Algorithms	2134	path-queries-ii	Path Queries II
+tree-algorithms	Tree Algorithms	1139	distinct-colors	Distinct Colors
+tree-algorithms	Tree Algorithms	2079	finding-a-centroid	Finding a Centroid
+tree-algorithms	Tree Algorithms	2080	fixed-length-paths-i	Fixed-Length Paths I
+tree-algorithms	Tree Algorithms	2081	fixed-length-paths-ii	Fixed-Length Paths II
+mathematics	Mathematics	2164	josephus-queries	Josephus Queries
+mathematics	Mathematics	1095	exponentiation	Exponentiation
+mathematics	Mathematics	1712	exponentiation-ii	Exponentiation II
+mathematics	Mathematics	1713	counting-divisors	Counting Divisors
+mathematics	Mathematics	1081	common-divisors	Common Divisors
+mathematics	Mathematics	1082	sum-of-divisors	Sum of Divisors
+mathematics	Mathematics	2182	divisor-analysis	Divisor Analysis
+mathematics	Mathematics	2185	prime-multiples	Prime Multiples
+mathematics	Mathematics	2417	counting-coprime-pairs	Counting Coprime Pairs
+mathematics	Mathematics	3396	next-prime	Next Prime
+mathematics	Mathematics	1079	binomial-coefficients	Binomial Coefficients
+mathematics	Mathematics	1715	creating-strings-ii	Creating Strings II
+mathematics	Mathematics	1716	distributing-apples	Distributing Apples
+mathematics	Mathematics	1717	christmas-party	Christmas Party
+mathematics	Mathematics	3397	permutation-order	Permutation Order
+mathematics	Mathematics	3398	permutation-rounds	Permutation Rounds
+mathematics	Mathematics	2064	bracket-sequences-i	Bracket Sequences I
+mathematics	Mathematics	2187	bracket-sequences-ii	Bracket Sequences II
+mathematics	Mathematics	2209	counting-necklaces	Counting Necklaces
+mathematics	Mathematics	2210	counting-grids	Counting Grids
+mathematics	Mathematics	1722	fibonacci-numbers	Fibonacci Numbers
+mathematics	Mathematics	1096	throwing-dice	Throwing Dice
+mathematics	Mathematics	1723	graph-paths-i	Graph Paths I
+mathematics	Mathematics	1724	graph-paths-ii	Graph Paths II
+mathematics	Mathematics	3154	system-of-linear-equations	System of Linear Equations
+mathematics	Mathematics	3355	sum-of-four-squares	Sum of Four Squares
+mathematics	Mathematics	3406	triangle-number-sums	Triangle Number Sums
+mathematics	Mathematics	1725	dice-probability	Dice Probability
+mathematics	Mathematics	1726	moving-robots	Moving Robots
+mathematics	Mathematics	1727	candy-lottery	Candy Lottery
+mathematics	Mathematics	1728	inversion-probability	Inversion Probability
+mathematics	Mathematics	1729	stick-game	Stick Game
+mathematics	Mathematics	1730	nim-game-i	Nim Game I
+mathematics	Mathematics	1098	nim-game-ii	Nim Game II
+mathematics	Mathematics	1099	stair-game	Stair Game
+mathematics	Mathematics	2207	grundys-game	Grundy's Game
+mathematics	Mathematics	2208	another-game	Another Game
+string-algorithms	String Algorithms	1731	word-combinations	Word Combinations
+string-algorithms	String Algorithms	1753	string-matching	String Matching
+string-algorithms	String Algorithms	1732	finding-borders	Finding Borders
+string-algorithms	String Algorithms	1733	finding-periods	Finding Periods
+string-algorithms	String Algorithms	1110	minimal-rotation	Minimal Rotation
+string-algorithms	String Algorithms	1111	longest-palindrome	Longest Palindrome
+string-algorithms	String Algorithms	3138	all-palindromes	All Palindromes
+string-algorithms	String Algorithms	1112	required-substring	Required Substring
+string-algorithms	String Algorithms	2420	palindrome-queries	Palindrome Queries
+string-algorithms	String Algorithms	2102	finding-patterns	Finding Patterns
+string-algorithms	String Algorithms	2103	counting-patterns	Counting Patterns
+string-algorithms	String Algorithms	2104	pattern-positions	Pattern Positions
+string-algorithms	String Algorithms	2105	distinct-substrings	Distinct Substrings
+string-algorithms	String Algorithms	1149	distinct-subsequences	Distinct Subsequences
+string-algorithms	String Algorithms	2106	repeating-substring	Repeating Substring
+string-algorithms	String Algorithms	2107	string-functions	String Functions
+string-algorithms	String Algorithms	3225	inverse-suffix-array	Inverse Suffix Array
+string-algorithms	String Algorithms	1113	string-transform	String Transform
+string-algorithms	String Algorithms	2108	substring-order-i	Substring Order I
+string-algorithms	String Algorithms	2109	substring-order-ii	Substring Order II
+string-algorithms	String Algorithms	2110	substring-distribution	Substring Distribution
+geometry	Geometry	2189	point-location-test	Point Location Test
+geometry	Geometry	2190	line-segment-intersection	Line Segment Intersection
+geometry	Geometry	2191	polygon-area	Polygon Area
+geometry	Geometry	2192	point-in-polygon	Point in Polygon
+geometry	Geometry	2193	polygon-lattice-points	Polygon Lattice Points
+geometry	Geometry	2194	minimum-euclidean-distance	Minimum Euclidean Distance
+geometry	Geometry	2195	convex-hull	Convex Hull
+geometry	Geometry	3410	maximum-manhattan-distances	Maximum Manhattan Distances
+geometry	Geometry	3411	all-manhattan-distances	All Manhattan Distances
+geometry	Geometry	1740	intersection-points	Intersection Points
+geometry	Geometry	3427	line-segments-trace-i	Line Segments Trace I
+geometry	Geometry	3428	line-segments-trace-ii	Line Segments Trace II
+geometry	Geometry	3429	lines-and-queries-i	Lines and Queries I
+geometry	Geometry	3430	lines-and-queries-ii	Lines and Queries II
+geometry	Geometry	1741	area-of-rectangles	Area of Rectangles
+geometry	Geometry	1742	robot-path	Robot Path
+advanced-techniques	Advanced Techniques	1628	meet-in-the-middle	Meet in the Middle
+advanced-techniques	Advanced Techniques	2136	hamming-distance	Hamming Distance
+advanced-techniques	Advanced Techniques	3360	corner-subgrid-check	Corner Subgrid Check
+advanced-techniques	Advanced Techniques	2137	corner-subgrid-count	Corner Subgrid Count
+advanced-techniques	Advanced Techniques	2138	reachable-nodes	Reachable Nodes
+advanced-techniques	Advanced Techniques	2143	reachability-queries	Reachability Queries
+advanced-techniques	Advanced Techniques	2072	cut-and-paste	Cut and Paste
+advanced-techniques	Advanced Techniques	2073	substring-reversals	Substring Reversals
+advanced-techniques	Advanced Techniques	2074	reversals-and-sums	Reversals and Sums
+advanced-techniques	Advanced Techniques	2076	necessary-roads	Necessary Roads
+advanced-techniques	Advanced Techniques	2077	necessary-cities	Necessary Cities
+advanced-techniques	Advanced Techniques	2078	eulerian-subgraphs	Eulerian Subgraphs
+advanced-techniques	Advanced Techniques	2084	monster-game-i	Monster Game I
+advanced-techniques	Advanced Techniques	2085	monster-game-ii	Monster Game II
+advanced-techniques	Advanced Techniques	2086	subarray-squares	Subarray Squares
+advanced-techniques	Advanced Techniques	2087	houses-and-schools	Houses and Schools
+advanced-techniques	Advanced Techniques	2088	knuth-division	Knuth Division
+advanced-techniques	Advanced Techniques	2111	apples-and-bananas	Apples and Bananas
+advanced-techniques	Advanced Techniques	2112	one-bit-positions	One Bit Positions
+advanced-techniques	Advanced Techniques	2113	signal-processing	Signal Processing
+advanced-techniques	Advanced Techniques	2101	new-roads-queries	New Roads Queries
+advanced-techniques	Advanced Techniques	2133	dynamic-connectivity	Dynamic Connectivity
+advanced-techniques	Advanced Techniques	2121	parcel-delivery	Parcel Delivery
+advanced-techniques	Advanced Techniques	2129	task-assignment	Task Assignment
+advanced-techniques	Advanced Techniques	2130	distinct-routes-ii	Distinct Routes II
+sliding-window	Sliding Window Problems	3220	sliding-window-sum	Sliding Window Sum
+sliding-window	Sliding Window Problems	3221	sliding-window-minimum	Sliding Window Minimum
+sliding-window	Sliding Window Problems	3426	sliding-window-xor	Sliding Window Xor
+sliding-window	Sliding Window Problems	3405	sliding-window-or	Sliding Window Or
+sliding-window	Sliding Window Problems	3222	sliding-window-distinct-values	Sliding Window Distinct Values
+sliding-window	Sliding Window Problems	3224	sliding-window-mode	Sliding Window Mode
+sliding-window	Sliding Window Problems	3219	sliding-window-mex	Sliding Window Mex
+sliding-window	Sliding Window Problems	1076	sliding-window-median	Sliding Window Median
+sliding-window	Sliding Window Problems	1077	sliding-window-cost	Sliding Window Cost
+sliding-window	Sliding Window Problems	3223	sliding-window-inversions	Sliding Window Inversions
+sliding-window	Sliding Window Problems	3227	sliding-window-advertisement	Sliding Window Advertisement
+interactive	Interactive Problems	3112	hidden-integer	Hidden Integer
+interactive	Interactive Problems	3139	hidden-permutation	Hidden Permutation
+interactive	Interactive Problems	3305	k-th-highest-score	K-th Highest Score
+interactive	Interactive Problems	3228	permuted-binary-strings	Permuted Binary Strings
+interactive	Interactive Problems	3273	colored-chairs	Colored Chairs
+interactive	Interactive Problems	3140	inversion-sorting	Inversion Sorting
+bitwise-operations	Bitwise Operations	1146	counting-bits	Counting Bits
+bitwise-operations	Bitwise Operations	1655	maximum-xor-subarray	Maximum Xor Subarray
+bitwise-operations	Bitwise Operations	3191	maximum-xor-subset	Maximum Xor Subset
+bitwise-operations	Bitwise Operations	3211	number-of-subset-xors	Number of Subset Xors
+bitwise-operations	Bitwise Operations	3192	k-subset-xors	K Subset Xors
+bitwise-operations	Bitwise Operations	3233	all-subarray-xors	All Subarray Xors
+bitwise-operations	Bitwise Operations	2419	xor-pyramid-peak	Xor Pyramid Peak
+bitwise-operations	Bitwise Operations	3194	xor-pyramid-diagonal	Xor Pyramid Diagonal
+bitwise-operations	Bitwise Operations	3195	xor-pyramid-row	Xor Pyramid Row
+bitwise-operations	Bitwise Operations	1654	sos-bit-problem	SOS Bit Problem
+bitwise-operations	Bitwise Operations	3141	and-subset-count	And Subset Count
+construction	Construction Problems	2214	inverse-inversions	Inverse Inversions
+construction	Construction Problems	2215	monotone-subsequences	Monotone Subsequences
+construction	Construction Problems	3422	third-permutation	Third Permutation
+construction	Construction Problems	3423	permutation-prime-sums	Permutation Prime Sums
+construction	Construction Problems	1697	chess-tournament	Chess Tournament
+construction	Construction Problems	3424	distinct-sums-grid	Distinct Sums Grid
+construction	Construction Problems	2423	filling-trominos	Filling Trominos
+construction	Construction Problems	2418	grid-path-construction	Grid Path Construction
+advanced-graph	Advanced Graph Problems	3303	nearest-shops	Nearest Shops
+advanced-graph	Advanced Graph Problems	1134	prufer-code	Prüfer Code
+advanced-graph	Advanced Graph Problems	1702	tree-traversals	Tree Traversals
+advanced-graph	Advanced Graph Problems	1757	course-schedule-ii	Course Schedule II
+advanced-graph	Advanced Graph Problems	1756	acyclic-graph-edges	Acyclic Graph Edges
+advanced-graph	Advanced Graph Problems	2177	strongly-connected-edges	Strongly Connected Edges
+advanced-graph	Advanced Graph Problems	2179	even-outdegree-edges	Even Outdegree Edges
+advanced-graph	Advanced Graph Problems	1707	graph-girth	Graph Girth
+advanced-graph	Advanced Graph Problems	3357	fixed-length-walk-queries	Fixed Length Walk Queries
+advanced-graph	Advanced Graph Problems	3111	transfer-speeds-sum	Transfer Speeds Sum
+advanced-graph	Advanced Graph Problems	3407	mst-edge-check	MST Edge Check
+advanced-graph	Advanced Graph Problems	3408	mst-edge-set-check	MST Edge Set Check
+advanced-graph	Advanced Graph Problems	3409	mst-edge-cost	MST Edge Cost
+advanced-graph	Advanced Graph Problems	1677	network-breakdown	Network Breakdown
+advanced-graph	Advanced Graph Problems	3114	tree-coin-collecting-i	Tree Coin Collecting I
+advanced-graph	Advanced Graph Problems	3149	tree-coin-collecting-ii	Tree Coin Collecting II
+advanced-graph	Advanced Graph Problems	1700	tree-isomorphism-i	Tree Isomorphism I
+advanced-graph	Advanced Graph Problems	1701	tree-isomorphism-ii	Tree Isomorphism II
+advanced-graph	Advanced Graph Problems	1699	flight-route-requests	Flight Route Requests
+advanced-graph	Advanced Graph Problems	1703	critical-cities	Critical Cities
+advanced-graph	Advanced Graph Problems	1203	visiting-cities	Visiting Cities
+advanced-graph	Advanced Graph Problems	3308	graph-coloring	Graph Coloring
+advanced-graph	Advanced Graph Problems	3158	bus-companies	Bus Companies
+advanced-graph	Advanced Graph Problems	3358	split-into-two-paths	Split into Two Paths
+advanced-graph	Advanced Graph Problems	1704	network-renovation	Network Renovation
+advanced-graph	Advanced Graph Problems	1705	forbidden-cities	Forbidden Cities
+advanced-graph	Advanced Graph Problems	1752	creating-offices	Creating Offices
+advanced-graph	Advanced Graph Problems	1685	new-flight-routes	New Flight Routes
+counting	Counting Problems	3413	filled-subgrid-count-i	Filled Subgrid Count I
+counting	Counting Problems	3414	filled-subgrid-count-ii	Filled Subgrid Count II
+counting	Counting Problems	3415	all-letter-subgrid-count-i	All Letter Subgrid Count I
+counting	Counting Problems	3416	all-letter-subgrid-count-ii	All Letter Subgrid Count II
+counting	Counting Problems	3417	border-subgrid-count-i	Border Subgrid Count I
+counting	Counting Problems	3418	border-subgrid-count-ii	Border Subgrid Count II
+counting	Counting Problems	3400	raab-game-ii	Raab Game II
+counting	Counting Problems	1080	empty-string	Empty String
+counting	Counting Problems	2229	permutation-inversions	Permutation Inversions
+counting	Counting Problems	2176	counting-bishops	Counting Bishops
+counting	Counting Problems	2228	counting-sequences	Counting Sequences
+counting	Counting Problems	1078	grid-paths-ii	Grid Paths II
+counting	Counting Problems	1075	counting-permutations	Counting Permutations
+counting	Counting Problems	2429	grid-completion	Grid Completion
+counting	Counting Problems	2421	counting-reorders	Counting Reorders
+counting	Counting Problems	3232	tournament-graph-distribution	Tournament Graph Distribution
+counting	Counting Problems	3157	collecting-numbers-distribution	Collecting Numbers Distribution
+counting	Counting Problems	2415	functional-graph-distribution	Functional Graph Distribution
+additional-i	Additional Problems I	1087	shortest-subsequence	Shortest Subsequence
+additional-i	Additional Problems I	3150	distinct-values-sum	Distinct Values Sum
+additional-i	Additional Problems I	3190	distinct-values-splits	Distinct Values Splits
+additional-i	Additional Problems I	1670	swap-game	Swap Game
+additional-i	Additional Problems I	3175	beautiful-permutation-ii	Beautiful Permutation II
+additional-i	Additional Problems I	2422	multiplication-table	Multiplication Table
+additional-i	Additional Problems I	3151	bubble-sort-rounds-i	Bubble Sort Rounds I
+additional-i	Additional Problems I	3152	bubble-sort-rounds-ii	Bubble Sort Rounds II
+additional-i	Additional Problems I	3306	nearest-campsites-i	Nearest Campsites I
+additional-i	Additional Problems I	3307	nearest-campsites-ii	Nearest Campsites II
+additional-i	Additional Problems I	1142	advertisement	Advertisement
+additional-i	Additional Problems I	2186	special-substrings	Special Substrings
+additional-i	Additional Problems I	3169	counting-lcm-arrays	Counting LCM Arrays
+additional-i	Additional Problems I	3193	square-subsets	Square Subsets
+additional-i	Additional Problems I	3294	subarray-sum-constraints	Subarray Sum Constraints
+additional-i	Additional Problems I	3213	water-containers-moves	Water Containers Moves
+additional-i	Additional Problems I	3214	water-containers-queries	Water Containers Queries
+additional-i	Additional Problems I	2425	stack-weights	Stack Weights
+additional-i	Additional Problems I	3301	maximum-average-subarrays	Maximum Average Subarrays
+additional-i	Additional Problems I	3302	subsets-with-fixed-average	Subsets with Fixed Average
+additional-i	Additional Problems I	3361	two-array-average	Two Array Average
+additional-i	Additional Problems I	1747	pyramid-array	Pyramid Array
+additional-i	Additional Problems I	3404	permutation-subsequence	Permutation Subsequence
+additional-i	Additional Problems I	1188	bit-inversions	Bit Inversions
+additional-i	Additional Problems I	1086	writing-numbers	Writing Numbers
+additional-i	Additional Problems I	2427	letter-pair-move-game	Letter Pair Move Game
+additional-i	Additional Problems I	1147	maximum-building-i	Maximum Building I
+additional-i	Additional Problems I	1162	sorting-methods	Sorting Methods
+additional-i	Additional Problems I	1191	cyclic-array	Cyclic Array
+additional-i	Additional Problems I	2414	list-of-sums	List of Sums
+additional-ii	Additional Problems II	3215	bouncing-ball-steps	Bouncing Ball Steps
+additional-ii	Additional Problems II	3216	bouncing-ball-cycle	Bouncing Ball Cycle
+additional-ii	Additional Problems II	3218	knight-moves-queries	Knight Moves Queries
+additional-ii	Additional Problems II	3108	k-subset-sums-i	K Subset Sums I
+additional-ii	Additional Problems II	3109	k-subset-sums-ii	K Subset Sums II
+additional-ii	Additional Problems II	2132	increasing-array-ii	Increasing Array II
+additional-ii	Additional Problems II	1189	food-division	Food Division
+additional-ii	Additional Problems II	1698	swap-round-sorting	Swap Round Sorting
+additional-ii	Additional Problems II	2430	binary-subsequences	Binary Subsequences
+additional-ii	Additional Problems II	1706	school-excursion	School Excursion
+additional-ii	Additional Problems II	1709	coin-grid	Coin Grid
+additional-ii	Additional Problems II	3312	grid-coloring-ii	Grid Coloring II
+additional-ii	Additional Problems II	2426	programmers-and-artists	Programmers and Artists
+additional-ii	Additional Problems II	2174	removing-digits-ii	Removing Digits II
+additional-ii	Additional Problems II	2180	coin-arrangement	Coin Arrangement
+additional-ii	Additional Problems II	3159	replace-with-difference	Replace with Difference
+additional-ii	Additional Problems II	2432	grid-puzzle-i	Grid Puzzle I
+additional-ii	Additional Problems II	2131	grid-puzzle-ii	Grid Puzzle II
+additional-ii	Additional Problems II	2115	bit-substrings	Bit Substrings
+additional-ii	Additional Problems II	2075	reversal-sorting	Reversal Sorting
+additional-ii	Additional Problems II	1159	book-shop-ii	Book Shop II
+additional-ii	Additional Problems II	3161	gcd-subsets	GCD Subsets
+additional-ii	Additional Problems II	3402	minimum-cost-pairs	Minimum Cost Pairs
+additional-ii	Additional Problems II	3425	same-sum-subsets	Same Sum Subsets
+additional-ii	Additional Problems II	1157	mex-grid-queries	Mex Grid Queries
+additional-ii	Additional Problems II	1148	maximum-building-ii	Maximum Building II
+additional-ii	Additional Problems II	1161	stick-divisions	Stick Divisions
+additional-ii	Additional Problems II	3401	stick-difference	Stick Difference
+additional-ii	Additional Problems II	1665	coding-company	Coding Company
+additional-ii	Additional Problems II	2402	two-stacks-sorting	Two Stacks Sorting

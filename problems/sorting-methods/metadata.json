@@ -1,0 +1,13 @@
+{
+  "id": "sorting-methods",
+  "title": "28. Sorting Methods",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/1162",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Method 1 is the inversion count. Method 2 is n minus the number of permutation cycles. Method 3 is n minus the longest increasing subsequence length. Method 4 keeps a suffix of the largest values that already appears in order."
+  ]
+}

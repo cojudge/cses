@@ -1,0 +1,37 @@
+{
+  "slug": "sliding-window-inversions",
+  "when": "2026-12-10 14:49:59",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 341.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 533.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.cpp",
+      "rejected": true,
+      "summary": "Summary: 10/12"
+    }
+  ],
+  "ok": true
+}

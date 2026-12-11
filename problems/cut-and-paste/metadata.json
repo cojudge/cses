@@ -1,0 +1,14 @@
+{
+  "id": "cut-and-paste",
+  "title": "7. Cut and Paste",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2072",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Rebuilding the string for every operation is quadratic; use a balanced binary tree keyed by position (implicit treap) with split and merge by size.",
+    "One operation is two splits (at a - 1 and at b) and two merges: prefix + suffix + cut segment."
+  ]
+}

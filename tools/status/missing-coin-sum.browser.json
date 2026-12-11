@@ -1,0 +1,11 @@
+{
+  "slug": "missing-coin-sum",
+  "lang": "python",
+  "title": "10. Missing Coin Sum",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2183",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

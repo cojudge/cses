@@ -1,0 +1,14 @@
+{
+  "id": "xor-pyramid-row",
+  "title": "9. Xor Pyramid Row",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/3195",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Going up d rows maps a[t] to the xor of a[t+i] over all i with C(d, i) odd.",
+    "Going up 2^b rows at once is simple: the new t-th value is a[t] xor a[t + 2^b]. Split the distance n - k into powers of two."
+  ]
+}

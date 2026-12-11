@@ -1,0 +1,14 @@
+{
+  "id": "monster-game-ii",
+  "title": "14. Monster Game II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2085",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let best[i] be the minimum cost of a play whose last killed monster is i; the transition considers the previously killed monster (or none).",
+    "best[i] is a minimum of lines slope f[j], intercept best[j], evaluated at s[i]; with arbitrary order use a Li Chao segment tree over the compressed strengths."
+  ]
+}

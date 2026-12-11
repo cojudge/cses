@@ -1,0 +1,14 @@
+{
+  "id": "sliding-window-sum",
+  "title": "1. Sliding Window Sum",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sliding-window",
+  "link": "https://cses.fi/problemset/task/3220",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Keep a running sum: add the element entering the window and subtract the one leaving it.",
+    "Window sums reach 10^16, so use 64-bit integers; no array is needed at all."
+  ]
+}

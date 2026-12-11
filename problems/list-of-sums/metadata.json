@@ -1,0 +1,13 @@
+{
+  "id": "list-of-sums",
+  "title": "30. List of Sums",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/2414",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Sort B. For the sorted A, the two smallest sums are a0+a1 and a0+a2, and a1+a2 is some element v of B; trying candidates for v determines a0, after which the smallest remaining sum minus a0 gives the next element."
+  ]
+}

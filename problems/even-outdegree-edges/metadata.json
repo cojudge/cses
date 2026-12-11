@@ -1,0 +1,14 @@
+{
+  "id": "even-outdegree-edges",
+  "title": "7. Even Outdegree Edges",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/2179",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "A component can work only when it has an even number of edges, since outdegrees in a component sum to its edge count.",
+    "Orient back edges up the DFS tree, then decide each tree edge at its child's finish so the child's outdegree parity becomes even."
+  ]
+}

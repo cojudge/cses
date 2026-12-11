@@ -1,0 +1,14 @@
+{
+  "id": "all-manhattan-distances",
+  "title": "9. All Manhattan Distances",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/3411",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The x- and y-parts of the distance are independent, so solve the one-dimensional problem twice.",
+    "After sorting, the i-th smallest value (0-indexed) is added i times and subtracted n−1−i times. The total can exceed 64-bit integers."
+  ]
+}

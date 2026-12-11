@@ -1,0 +1,14 @@
+{
+  "id": "k-subset-xors",
+  "title": "5. K Subset Xors",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/3192",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "If a xor basis has r vectors, each value of the span is produced by exactly 2^(n-r) subsets.",
+    "Fully reduce the basis (each leading bit appears in only one vector). Then the j-th smallest value of the span is the xor of the vectors selected by the binary digits of j."
+  ]
+}

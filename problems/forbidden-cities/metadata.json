@@ -1,0 +1,14 @@
+{
+  "id": "forbidden-cities",
+  "title": "26. Forbidden Cities",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1705",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "If c is a or b the answer is NO. Otherwise removing c can only disconnect a and b if c is an articulation point lying \"between\" them.",
+    "In a DFS tree, the child subtrees v of c with low[v] ≥ tin[c] become separate components when c is removed (everything else stays together). Find which such subtree, if any, contains a and b."
+  ]
+}

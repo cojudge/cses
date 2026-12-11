@@ -1,0 +1,14 @@
+{
+  "id": "fixed-length-paths-ii",
+  "title": "16. Fixed-Length Paths II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/2081",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Count paths of length at most K with a function F(K); the answer is F(k2) - F(k1 - 1).",
+    "With centroid decomposition, F counts pairs of nodes in different subtrees of the centroid whose depths sum to at most K; prefix sums over depth counts make this linear in the component size."
+  ]
+}

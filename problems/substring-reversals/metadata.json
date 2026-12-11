@@ -1,0 +1,14 @@
+{
+  "id": "substring-reversals",
+  "title": "8. Substring Reversals",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2073",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use an implicit treap with lazy reversal: split out the segment, toggle its lazy flag, and merge everything back.",
+    "Push the lazy flag before recursing in split/merge so children inherit the reversal."
+  ]
+}

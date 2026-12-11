@@ -1,0 +1,14 @@
+{
+  "id": "list-removals",
+  "title": "9. List Removals",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1749",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Keep a Fenwick tree with 1 for every element still present; find the position of the p[i]-th one and then mark it removed.",
+    "A linked list does not help because positions are given by rank, not by identity."
+  ]
+}

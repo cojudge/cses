@@ -1,0 +1,14 @@
+{
+  "id": "finding-periods",
+  "title": "4. Finding Periods",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/1733",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Length p is a period exactly when n-p is a border length (a prefix that is also a suffix), with border 0 giving p = n.",
+    "Compute the prefix function pi and follow pi links from pi[n-1] to collect all borders."
+  ]
+}

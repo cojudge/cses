@@ -1,0 +1,11 @@
+{
+  "slug": "point-in-polygon",
+  "lang": "cpp",
+  "title": "4. Point in Polygon",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2192",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

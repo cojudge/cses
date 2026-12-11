@@ -1,0 +1,13 @@
+{
+  "id": "subarray-divisibility",
+  "title": "31. Subarray Divisibility",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1662",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Two prefix sums with the same remainder modulo n bound a subarray whose sum is divisible by n. Be careful with negative remainders."
+  ]
+}

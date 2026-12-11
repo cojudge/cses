@@ -1,0 +1,14 @@
+{
+  "id": "range-interval-queries",
+  "title": "14. Range Interval Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/3163",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Write the answer as F(b) − F(a−1), where F(p) counts positions i ≤ p with c ≤ x[i] ≤ d.",
+    "Answer all F values offline: sweep p from left to right, inserting x[p] into a Fenwick tree over compressed values."
+  ]
+}

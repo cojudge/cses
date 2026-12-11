@@ -1,0 +1,13 @@
+{
+  "id": "shortest-subsequence",
+  "title": "1. Shortest Subsequence",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/1087",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Scan the sequence in rounds: each round ends when all four letters have appeared. Append the letter that completed the round; a missing letter in the final partial round finishes the answer."
+  ]
+}

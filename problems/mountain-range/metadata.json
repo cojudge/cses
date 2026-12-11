@@ -1,0 +1,13 @@
+{
+  "id": "mountain-range",
+  "title": "17. Mountain Range",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/3314",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Think about which taller mountains can glide directly to a given mountain: only the nearest taller-or-equal mountains on each side can, because any farther one has a mountain at least as tall as the destination in between."
+  ]
+}

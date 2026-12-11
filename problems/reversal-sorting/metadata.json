@@ -1,0 +1,13 @@
+{
+  "id": "reversal-sorting",
+  "title": "20. Reversal Sorting",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2075",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Place values 1, 2, ... in order: reverse the subarray from the current position to wherever the needed value sits. Maintain the sequence in an implicit treap with lazy reversal to find positions fast."
+  ]
+}

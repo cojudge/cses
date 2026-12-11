@@ -1,0 +1,14 @@
+{
+  "id": "message-route",
+  "title": "4. Message Route",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1667",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "All connections have the same cost, so BFS from computer 1 finds the shortest route.",
+    "Store the parent of every computer when it is discovered and follow parents back from n."
+  ]
+}

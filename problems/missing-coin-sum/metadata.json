@@ -1,0 +1,13 @@
+{
+  "id": "missing-coin-sum",
+  "title": "10. Missing Coin Sum",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/2183",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort the coins and keep `reach`, meaning every sum from 1 to `reach` is achievable. A coin larger than `reach + 1` leaves a gap."
+  ]
+}

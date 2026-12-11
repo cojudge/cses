@@ -1,0 +1,13 @@
+{
+  "id": "book-shop-ii",
+  "title": "21. Book Shop II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/1159",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Split each bounded multiplicity into bundles of 1, 2, 4, ... copies (binary splitting) and run a 0/1 knapsack over the bundles."
+  ]
+}

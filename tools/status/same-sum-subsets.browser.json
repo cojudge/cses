@@ -1,0 +1,11 @@
+{
+  "slug": "same-sum-subsets",
+  "lang": "cpp",
+  "title": "24. Same Sum Subsets",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3425",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "border-subgrid-count-i",
+  "title": "5. Border Subgrid Count I",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/3417",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Precompute, for each cell, how many equal letters extend left and up. A square ending at (i, j) needs both runs at least its side, and then only its top row and left column runs still have to be checked."
+  ]
+}

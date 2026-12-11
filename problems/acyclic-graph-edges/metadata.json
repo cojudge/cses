@@ -1,0 +1,14 @@
+{
+  "id": "acyclic-graph-edges",
+  "title": "5. Acyclic Graph Edges",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1756",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Fix any ordering of the vertices and orient every edge from the earlier vertex to the later one.",
+    "Along any directed path the ordering strictly increases, so a directed cycle is impossible."
+  ]
+}

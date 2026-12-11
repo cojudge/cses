@@ -1,0 +1,11 @@
+{
+  "slug": "string-transform",
+  "lang": "python",
+  "title": "18. String Transform",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1113",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

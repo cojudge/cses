@@ -1,0 +1,14 @@
+{
+  "id": "distinct-colors",
+  "title": "13. Distinct Colors",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/1139",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Flatten the tree with a depth-first order so every subtree is one contiguous range, then count distinct values in each range offline.",
+    "Sweeping the flattened order from left to right, keep a marker only at the latest occurrence of each color; a Fenwick tree counts the markers inside any range."
+  ]
+}

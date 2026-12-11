@@ -1,0 +1,13 @@
+{
+  "id": "candy-lottery",
+  "title": "30. Candy Lottery",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1727",
+  "timeLimitMs": 2000,
+  "compare": "float:1e-6",
+  "hints": [
+    "Use E[max] = sum over m of P(max ≥ m). The maximum is at most m-1 exactly when every child gets at most m-1 candies."
+  ]
+}

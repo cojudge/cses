@@ -1,0 +1,13 @@
+{
+  "id": "counting-numbers",
+  "title": "22. Counting Numbers",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/2220",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Count good numbers up to X with a digit DP over pos / previous digit / tight / started, then answer F(b) - F(a-1). Leading zeros are not digits yet."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "nim-game-ii",
+  "title": "34. Nim Game II",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1098",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For a single heap the Grundy numbers repeat 0, 1, 2, 3, so a heap of size x has Grundy number x mod 4. Xor those Grundy numbers."
+  ]
+}

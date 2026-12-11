@@ -1,0 +1,11 @@
+{
+  "slug": "weird-algorithm",
+  "lang": "python",
+  "title": "1. Weird Algorithm",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1068",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

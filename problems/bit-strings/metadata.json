@@ -1,0 +1,13 @@
+{
+  "id": "bit-strings",
+  "title": "9. Bit Strings",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1617",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The answer is 2^n. Multiply by 2 n times, taking the remainder each time, or use fast exponentiation."
+  ]
+}

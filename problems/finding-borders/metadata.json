@@ -1,0 +1,14 @@
+{
+  "id": "finding-borders",
+  "title": "3. Finding Borders",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/1732",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The prefix function pi[n - 1] is the longest border length; every shorter border is a border of that prefix.",
+    "Follow pi links from pi[n - 1] down to 0, collecting each length on the way."
+  ]
+}

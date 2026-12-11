@@ -1,0 +1,13 @@
+{
+  "id": "next-prime",
+  "title": "10. Next Prime",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/3396",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Test successive odd candidates above n. Deterministic Miller-Rabin with the first few prime bases is exact far beyond 10^12, and prime gaps there are only a few hundred."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "visiting-cities",
+  "title": "21. Visiting Cities",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1203",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Run Dijkstra from 1 and from n on the reversed graph; a vertex or edge lies on some shortest route exactly when the distance sums match the optimum.",
+    "In that shortest-path DAG, certainly-visited cities are the dominators of n that also postdominate 1."
+  ]
+}

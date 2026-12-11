@@ -1,0 +1,13 @@
+{
+  "id": "moving-robots",
+  "title": "29. Moving Robots",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1726",
+  "timeLimitMs": 2000,
+  "compare": "float:1e-6",
+  "hints": [
+    "By linearity of expectation the answer is the sum over squares of the probability that the square is empty. For a fixed target square that probability is a product over all starting squares."
+  ]
+}

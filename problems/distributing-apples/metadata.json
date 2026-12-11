@@ -1,0 +1,13 @@
+{
+  "id": "distributing-apples",
+  "title": "13. Distributing Apples",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1716",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Stars and bars: the answer is C(n+m-1, m) (equivalently C(n+m-1, n-1)). Precompute factorials up to n+m-1."
+  ]
+}

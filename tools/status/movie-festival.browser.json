@@ -1,0 +1,11 @@
+{
+  "slug": "movie-festival",
+  "lang": "python",
+  "title": "6. Movie Festival",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1629",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

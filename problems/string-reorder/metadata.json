@@ -1,0 +1,13 @@
+{
+  "id": "string-reorder",
+  "title": "23. String Reorder",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1743",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Build the answer greedily, one position at a time: try letters from A upward, skipping the previous letter, and keep the first one after which the rest can still be completed. The rest is completable when no letter needs more than about half of the remaining positions."
+  ]
+}

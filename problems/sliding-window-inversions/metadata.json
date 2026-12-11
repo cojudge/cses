@@ -1,0 +1,14 @@
+{
+  "id": "sliding-window-inversions",
+  "title": "10. Sliding Window Inversions",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "sliding-window",
+  "link": "https://cses.fi/problemset/task/3223",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Compress the values and keep the window in a Fenwick tree of counts.",
+    "Adding an element on the right creates one inversion per larger element in the window; removing the leftmost element removes one per smaller element. Counts reach about 2·10^10."
+  ]
+}

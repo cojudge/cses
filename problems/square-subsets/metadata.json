@@ -1,0 +1,13 @@
+{
+  "id": "square-subsets",
+  "title": "14. Square Subsets",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3193",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Replace each number by its square-free kernel (primes with odd exponent). A subset product is a square exactly when the xor of the kernels' parity vectors is zero; the number of such subsets is 2^(n - rank) over GF(2)."
+  ]
+}

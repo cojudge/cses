@@ -1,0 +1,13 @@
+{
+  "id": "all-palindromes",
+  "title": "7. All Palindromes",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/3138",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Manacher's algorithm gives, for every centre, the radius of the longest palindrome around it in linear time. Sweep the right end once, keeping the earliest centre whose palindrome still reaches it."
+  ]
+}

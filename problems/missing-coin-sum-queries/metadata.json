@@ -1,0 +1,14 @@
+{
+  "id": "missing-coin-sum-queries",
+  "title": "25. Missing Coin Sum Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/2184",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Recall the classic: process coins in increasing order; if all sums 0..s are reachable and the next coin is at most s + 1, then all sums 0..s + coin are reachable.",
+    "Group coin values by powers of two. If the smallest coin of the group [2^j, 2^(j+1)) in the range is at most s + 1, the whole group can be added at once. So 30 groups, each needing a range minimum and a range sum."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "string-matching",
+  "lang": "cpp",
+  "title": "2. String Matching",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1753",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

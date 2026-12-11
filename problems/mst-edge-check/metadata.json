@@ -1,0 +1,14 @@
+{
+  "id": "mst-edge-check",
+  "title": "11. MST Edge Check",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3407",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Compute any MST with Kruskal's algorithm; every MST edge trivially qualifies.",
+    "A non-tree edge qualifies exactly when its weight equals the maximum edge weight on the tree path between its endpoints (binary lifting answers path-maximum queries)."
+  ]
+}

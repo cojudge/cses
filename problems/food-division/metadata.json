@@ -1,0 +1,13 @@
+{
+  "id": "food-division",
+  "title": "7. Food Division",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/1189",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let d[i] = a[i] - b[i] and let C be the net flow across the last edge. Flows across the other edges are C plus prefix sums of d; minimise the sum of absolute flows by choosing C as minus a median of the prefix sums."
+  ]
+}

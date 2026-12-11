@@ -1,0 +1,13 @@
+{
+  "id": "dice-combinations",
+  "title": "1. Dice Combinations",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1633",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let ways[s] be the number of sequences summing to s. The last throw is one of 1..6, so ways[s] depends on the six previous values."
+  ]
+}

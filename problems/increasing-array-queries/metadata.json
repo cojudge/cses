@@ -1,0 +1,14 @@
+{
+  "id": "increasing-array-queries",
+  "title": "19. Increasing Array Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/2416",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Each element must be raised to the maximum of the elements before it in the range, so the answer is (sum of prefix maxima from a to b) − (sum of x[a..b]).",
+    "From a, the prefix maximum stays x[a] until the next strictly larger element. Sweep a from right to left with a monotonic stack of these blocks and keep cumulative block sums."
+  ]
+}

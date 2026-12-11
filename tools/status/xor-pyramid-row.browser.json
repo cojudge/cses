@@ -1,0 +1,11 @@
+{
+  "slug": "xor-pyramid-row",
+  "lang": "cpp",
+  "title": "9. Xor Pyramid Row",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3195",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

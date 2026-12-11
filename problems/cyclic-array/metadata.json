@@ -1,0 +1,13 @@
+{
+  "id": "cyclic-array",
+  "title": "29. Cyclic Array",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/1191",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Duplicate the array and, with prefix sums and two pointers, compute for each start the farthest reachable end within sum k. Binary lifting then counts greedy segments from every possible start fast."
+  ]
+}

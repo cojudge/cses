@@ -1,0 +1,14 @@
+{
+  "id": "string-transform",
+  "title": "18. String Transform",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/1113",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "This transformation is the Burrows-Wheeler transform; invert it with the LF-mapping built from character counts (the `#` row is the starting point).",
+    "Stable counting sort by character gives, for each row, the row whose rotation starts with the same character occurrence."
+  ]
+}

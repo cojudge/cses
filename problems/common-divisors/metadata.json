@@ -1,0 +1,13 @@
+{
+  "id": "common-divisors",
+  "title": "5. Common Divisors",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1081",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Count how many array values are multiples of each d, scanning d from large to small; the first d occurring at least twice is the answer."
+  ]
+}

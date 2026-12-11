@@ -1,0 +1,14 @@
+{
+  "id": "teleporters-path",
+  "title": "30. Teleporters Path",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1693",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "A directed Euler path from 1 to n needs out(1) = in(1) + 1, in(n) = out(n) + 1 and in = out everywhere else.",
+    "Run Hierholzer from level 1 and check that the result uses all m teleporters."
+  ]
+}

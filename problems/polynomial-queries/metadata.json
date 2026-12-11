@@ -1,0 +1,14 @@
+{
+  "id": "polynomial-queries",
+  "title": "23. Polynomial Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1736",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "An update adds an arithmetic progression. The sum of two progressions is again a progression, so a lazy tag (first term, common difference) can be composed by adding.",
+    "A progression with first term f and difference d over len elements sums to f·len + d·len·(len−1)/2; when pushing down, the right child starts at f + d·(length of the left child)."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "reachable-nodes",
+  "title": "5. Reachable Nodes",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2138",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Processing nodes in reverse topological order, the reachable set of a node is itself plus the union of its successors' reachable sets.",
+    "Store reachable sets as bitsets and free each one once its last predecessor has been processed."
+  ]
+}

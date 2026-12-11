@@ -1,0 +1,14 @@
+{
+  "id": "salary-queries",
+  "title": "10. Salary Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1144",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Compress all salaries that ever occur (initial values and update targets), then a Fenwick tree over salary values maintains how many employees have each salary.",
+    "For a query [a, b], count compressed values up to b minus those below a, using binary search on the sorted distinct values."
+  ]
+}

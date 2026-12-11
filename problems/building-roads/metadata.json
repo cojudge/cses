@@ -1,0 +1,14 @@
+{
+  "id": "building-roads",
+  "title": "3. Building Roads",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1666",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Find the connected components. With c components you need exactly c − 1 new roads.",
+    "Pick one city from each component and join consecutive representatives."
+  ]
+}

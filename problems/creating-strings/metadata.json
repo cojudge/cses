@@ -1,0 +1,13 @@
+{
+  "id": "creating-strings",
+  "title": "15. Creating Strings",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1622",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort the characters and repeatedly take the next permutation (std::next_permutation in C++), or backtrack using letter counts so duplicates never appear."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "subarray-sum-constraints",
+  "lang": "cpp",
+  "title": "15. Subarray Sum Constraints",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3294",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

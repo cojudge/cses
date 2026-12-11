@@ -1,0 +1,14 @@
+{
+  "id": "planets-queries-ii",
+  "title": "20. Planets Queries II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1160",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The graph is a set of cycles with trees hanging into them. For each planet compute its distance to its cycle, the cycle planet where it arrives, and positions along each cycle.",
+    "If b is on a cycle, a must reach the same cycle; otherwise b must lie on the path from a to its cycle (an ancestor in the tree)."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "sliding-window-median",
+  "lang": "python",
+  "title": "8. Sliding Window Median",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1076",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

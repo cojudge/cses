@@ -1,0 +1,14 @@
+{
+  "id": "longest-flight-route",
+  "title": "16. Longest Flight Route",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1680",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Process the cities in topological order and keep, for each city, the longest route from city 1 that ends there.",
+    "Cities not reachable from city 1 must not be used as starting points."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "substring-reversals",
+  "lang": "cpp",
+  "title": "8. Substring Reversals",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2073",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

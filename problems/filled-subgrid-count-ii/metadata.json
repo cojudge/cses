@@ -1,0 +1,13 @@
+{
+  "id": "filled-subgrid-count-ii",
+  "title": "2. Filled Subgrid Count II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/3414",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For a fixed bottom row, each column has a height: the number of consecutive equal letters upward. Within a maximal block of one letter in that row, count subrectangles ending at each column from those heights with a monotone stack."
+  ]
+}

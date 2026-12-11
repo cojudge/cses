@@ -1,0 +1,14 @@
+{
+  "id": "xor-pyramid-diagonal",
+  "title": "8. Xor Pyramid Diagonal",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/3194",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The leftmost number of row j (counting the bottom row as 0) is the xor of a[i] (0-indexed) over all i with C(j, i) odd.",
+    "C(j, i) is odd exactly when i is a bitwise subset of j, so you need a xor sum over subsets for every j: a sum-over-subsets transform."
+  ]
+}

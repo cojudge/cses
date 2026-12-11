@@ -1,0 +1,11 @@
+{
+  "slug": "third-permutation",
+  "lang": "python",
+  "title": "3. Third Permutation",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3422",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

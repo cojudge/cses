@@ -1,0 +1,31 @@
+{
+  "slug": "string-reorder",
+  "when": "2026-12-09 22:43:50",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 13/13",
+    "timeMs": 1554.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 13/13",
+    "timeMs": 1564.0,
+    "tle": false
+  },
+  "wrong": [],
+  "ok": true
+}

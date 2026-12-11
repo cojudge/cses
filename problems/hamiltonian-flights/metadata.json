@@ -1,0 +1,14 @@
+{
+  "id": "hamiltonian-flights",
+  "title": "31. Hamiltonian Flights",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1690",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Bitmask DP: ways[mask][v] = number of routes starting at city 1 that visit exactly the cities in mask and end at v.",
+    "Only masks containing city 1 matter, and city n may only be added last."
+  ]
+}

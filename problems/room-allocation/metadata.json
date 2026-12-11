@@ -1,0 +1,13 @@
+{
+  "id": "room-allocation",
+  "title": "22. Room Allocation",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1164",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Process customers by arrival day and keep a min-heap of (departure day, room). If the earliest departure is before the new arrival, reuse that room; otherwise open a new one."
+  ]
+}

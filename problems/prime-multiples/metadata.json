@@ -1,0 +1,13 @@
+{
+  "id": "prime-multiples",
+  "title": "8. Prime Multiples",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2185",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use inclusion-exclusion over subsets of the primes. Prune any subset whose product already exceeds n before multiplying further."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "planets-and-kingdoms",
+  "title": "25. Planets and Kingdoms",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1683",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Kingdoms are the strongly connected components.",
+    "Kosaraju: order planets by DFS finishing time, then search the reversed graph in reverse finishing order; each search finds one kingdom."
+  ]
+}

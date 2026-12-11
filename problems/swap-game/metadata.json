@@ -1,0 +1,13 @@
+{
+  "id": "swap-game",
+  "title": "4. Swap Game",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/1670",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "There are only 9! = 362880 states. Breadth-first search from the sorted grid over adjacent swaps, indexing permutations by their factorial rank, precomputes every answer."
+  ]
+}

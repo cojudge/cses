@@ -1,0 +1,14 @@
+{
+  "id": "substring-order-ii",
+  "title": "20. Substring Order II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2109",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Build the answer letter by letter. For a prefix P, the substrings equal to P come first (one per occurrence), followed by those that extend P with a, then with b, and so on.",
+    "The suffixes starting with P form a block of the suffix array; with prefix sums of the suffix lengths you can count the substrings that start with P + c in O(1) after locating its sub-block."
+  ]
+}

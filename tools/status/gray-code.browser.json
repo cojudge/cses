@@ -1,0 +1,11 @@
+{
+  "slug": "gray-code",
+  "lang": "python",
+  "title": "13. Gray Code",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2205",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

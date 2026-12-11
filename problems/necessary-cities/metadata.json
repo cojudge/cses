@@ -1,0 +1,14 @@
+{
+  "id": "necessary-cities",
+  "title": "11. Necessary Cities",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2077",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "In a depth-first tree, a non-root vertex u is a cut vertex when some child subtree has no back edge to a strict ancestor of u (lowlink of the child at least tin[u]).",
+    "The root is a cut vertex exactly when it has more than one child in the DFS tree; run the search iteratively for deep graphs."
+  ]
+}

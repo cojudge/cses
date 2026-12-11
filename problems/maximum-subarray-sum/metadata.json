@@ -1,0 +1,13 @@
+{
+  "id": "maximum-subarray-sum",
+  "title": "8. Maximum Subarray Sum",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1643",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Track the best sum of a subarray ending at the current position: either extend the previous one or start fresh. The subarray must be non-empty, so an all-negative array has a negative answer."
+  ]
+}

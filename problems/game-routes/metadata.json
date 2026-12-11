@@ -1,0 +1,13 @@
+{
+  "id": "game-routes",
+  "title": "17. Game Routes",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1681",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Process levels in topological order; the number of ways to reach a level is the sum over its incoming teleporters."
+  ]
+}

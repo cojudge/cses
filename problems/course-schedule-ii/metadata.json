@@ -1,0 +1,14 @@
+{
+  "id": "course-schedule-ii",
+  "title": "4. Course Schedule II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1757",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Build the order from the last position backwards: the course placed last can be any course with no remaining successors.",
+    "To keep small-numbered courses early, always place the largest-numbered available sink last (a max-heap in reverse Kahn)."
+  ]
+}

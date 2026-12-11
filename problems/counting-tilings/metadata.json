@@ -1,0 +1,14 @@
+{
+  "id": "counting-tilings",
+  "title": "21. Counting Tilings",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/2181",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Fill the grid column by column. A column boundary is described by a bitmask of the n cells that are already covered by horizontal dominoes sticking out of the previous column.",
+    "Process one cell at a time (\"broken profile\") so each step has only two or three transitions per mask."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "room-allocation",
+  "lang": "python",
+  "title": "22. Room Allocation",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1164",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

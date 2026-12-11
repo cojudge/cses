@@ -1,0 +1,14 @@
+{
+  "id": "prufer-code",
+  "title": "2. Prüfer Code",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1134",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "The degree of a node is 1 plus its number of occurrences in the code.",
+    "Repeatedly take the smallest current leaf, connect it to the next code value, and remove it; a heap maintains the leaves."
+  ]
+}

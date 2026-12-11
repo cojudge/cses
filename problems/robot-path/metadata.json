@@ -1,0 +1,14 @@
+{
+  "id": "robot-path",
+  "title": "16. Robot Path",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/1742",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Whether the robot has revisited a point within the first k commands is monotone in k, so binary search for the first command during which it happens.",
+    "Checking a prefix means detecting whether a set of axis-parallel segments has an intersection (sweep line with a Fenwick tree). Shorten each segment by half a unit at its end so that consecutive segments do not touch. Then find the first hit along the bad segment directly."
+  ]
+}

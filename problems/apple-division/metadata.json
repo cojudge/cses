@@ -1,0 +1,13 @@
+{
+  "id": "apple-division",
+  "title": "16. Apple Division",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1623",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "With n ≤ 20 you can try all 2^n ways to choose the first group, e.g. with a bitmask or recursion. Sums need 64-bit integers."
+  ]
+}

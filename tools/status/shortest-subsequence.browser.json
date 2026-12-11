@@ -1,0 +1,11 @@
+{
+  "slug": "shortest-subsequence",
+  "lang": "python",
+  "title": "1. Shortest Subsequence",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1087",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

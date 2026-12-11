@@ -1,0 +1,14 @@
+{
+  "id": "sliding-window-mode",
+  "title": "6. Sliding Window Mode",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sliding-window",
+  "link": "https://cses.fi/problemset/task/3224",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Keep the frequency of every value in the window.",
+    "Group values by frequency (for each frequency a sorted set of values), or use a segment tree over compressed values that returns the most frequent, smallest value."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "distinct-values-queries",
+  "lang": "cpp",
+  "title": "17. Distinct Values Queries",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1734",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

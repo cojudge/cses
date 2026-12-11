@@ -1,0 +1,14 @@
+{
+  "id": "triangle-number-sums",
+  "title": "27. Triangle Number Sums",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/3406",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "By Gauss (Eureka theorem) every positive integer is a sum of three triangle numbers, so the answer is 1, 2 or 3.",
+    "n is a sum of two triangle numbers T(a) + T(b) iff 4n + 1 = (a+b+1)² + (a−b)², i.e. iff 4n + 1 is a sum of two squares: every prime ≡ 3 (mod 4) divides it to an even power."
+  ]
+}

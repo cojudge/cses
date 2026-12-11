@@ -1,0 +1,14 @@
+{
+  "id": "transfer-speeds-sum",
+  "title": "10. Transfer Speeds Sum",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/3111",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Add the connections from the fastest to the slowest, merging components with union-find.",
+    "When a connection of speed x joins components of sizes p and q, exactly p·q pairs get x as their slowest connection. The total can reach about 2·10^16."
+  ]
+}

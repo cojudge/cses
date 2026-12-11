@@ -1,0 +1,14 @@
+{
+  "id": "range-updates-and-sums",
+  "title": "22. Range Updates and Sums",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1735",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a segment tree with lazy propagation that stores two pending operations per node: \"set to v\" and \"add d\".",
+    "An assignment overrides (and clears) any pending addition; an addition on top of a pending assignment just increases the assigned value."
+  ]
+}

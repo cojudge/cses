@@ -1,0 +1,14 @@
+{
+  "id": "two-array-average",
+  "title": "21. Two Array Average",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3361",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "For a candidate average λ, check feasibility by maximizing (prefixA[i] - λ·i) + (prefixB[j] - λ·j) over i, j independently; the maximum average is the largest λ with value at least 0.",
+    "Binary search λ and recover the argmax prefix sizes at the optimum."
+  ]
+}

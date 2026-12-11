@@ -1,0 +1,13 @@
+{
+  "id": "sliding-window-distinct-values",
+  "title": "5. Sliding Window Distinct Values",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sliding-window",
+  "link": "https://cses.fi/problemset/task/3222",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Keep a count for each value in the window; the answer changes only when a count goes from 0 to 1 or from 1 to 0."
+  ]
+}

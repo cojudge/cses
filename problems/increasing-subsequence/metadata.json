@@ -1,0 +1,13 @@
+{
+  "id": "increasing-subsequence",
+  "title": "18. Increasing Subsequence",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1145",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Maintain tails[l] = the smallest possible last element of an increasing subsequence of length l+1. Each x replaces the first tail that is at least x."
+  ]
+}

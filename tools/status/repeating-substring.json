@@ -1,0 +1,37 @@
+{
+  "slug": "repeating-substring",
+  "when": "2026-12-09 20:47:21",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 10/10",
+    "timeMs": 402.0,
+    "tle": false
+  },
+  "editorial_lang": "cpp",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 10/10",
+    "timeMs": 895.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.cpp",
+      "rejected": true,
+      "summary": "Summary: 0/10"
+    }
+  ],
+  "ok": true
+}

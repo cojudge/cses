@@ -1,0 +1,13 @@
+{
+  "id": "removing-digits",
+  "title": "5. Removing Digits",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1637",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let steps[v] be the answer for v. From v you may move to v - d for each non-zero digit d of v, so steps[v] = 1 + min over those d."
+  ]
+}

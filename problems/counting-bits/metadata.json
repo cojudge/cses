@@ -1,0 +1,14 @@
+{
+  "id": "counting-bits",
+  "title": "1. Counting Bits",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/1146",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Count the contribution of each bit position separately.",
+    "Bit b of the numbers 0, 1, 2, ... repeats a pattern of 2^b zeros followed by 2^b ones."
+  ]
+}

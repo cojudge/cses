@@ -1,0 +1,14 @@
+{
+  "id": "dynamic-range-minimum-queries",
+  "title": "4. Dynamic Range Minimum Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1649",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a segment tree storing interval minima; an update refreshes one leaf and its ancestors.",
+    "Note a Fenwick tree does not work here because the minimum has no inverse operation for range queries with point updates."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "bracket-sequences-ii",
+  "title": "18. Bracket Sequences II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2187",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Track the balance (opens minus closes) through the prefix; it must never go negative. The rest is a walk back to balance 0 that stays nonnegative, counted by reflection."
+  ]
+}

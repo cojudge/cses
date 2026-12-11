@@ -1,0 +1,14 @@
+{
+  "id": "high-score",
+  "title": "10. High Score",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1673",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Negate the scores and look for a shortest path with Bellman–Ford.",
+    "A positive cycle only matters if it is reachable from room 1 and can reach room n."
+  ]
+}

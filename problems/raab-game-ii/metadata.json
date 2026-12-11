@@ -1,0 +1,14 @@
+{
+  "id": "raab-game-ii",
+  "title": "7. Raab Game II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/3400",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A game is a matching between the two players' cards together with an ordering of the turns: n! times the number of permutations with a excedances, b deficiencies and n-a-b fixed points.",
+    "Count those permutations by inclusion-exclusion over fixed points from Eulerian numbers (by excedances), accumulated while building the Eulerian triangle row by row."
+  ]
+}

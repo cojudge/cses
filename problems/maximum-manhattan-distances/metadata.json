@@ -1,0 +1,14 @@
+{
+  "id": "maximum-manhattan-distances",
+  "title": "8. Maximum Manhattan Distances",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/3410",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Manhattan distance can be rewritten with the four sign combinations of x and y: |dx| + |dy| is the maximum of |(x+y) differences| and |(x-y) differences| over the achieving pair.",
+    "The diameter is therefore max(range of x+y, range of x-y) over the inserted points; keep the running minimum and maximum of both quantities."
+  ]
+}

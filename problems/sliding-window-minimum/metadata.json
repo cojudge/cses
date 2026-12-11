@@ -1,0 +1,14 @@
+{
+  "id": "sliding-window-minimum",
+  "title": "2. Sliding Window Minimum",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sliding-window",
+  "link": "https://cses.fi/problemset/task/3221",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a monotonic deque of candidates whose values increase from front to back.",
+    "Pop larger values from the back before pushing a new element, and drop the front when it leaves the window."
+  ]
+}

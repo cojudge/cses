@@ -1,0 +1,11 @@
+{
+  "slug": "josephus-problem-i",
+  "lang": "python",
+  "title": "18. Josephus Problem I",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2162",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

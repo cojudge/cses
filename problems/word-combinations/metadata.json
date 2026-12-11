@@ -1,0 +1,14 @@
+{
+  "id": "word-combinations",
+  "title": "1. Word Combinations",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/1731",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let ways[i] be the number of ways to build the prefix of length i; then ways[j] += ways[i] for every dictionary word equal to s[i..j).",
+    "Put the words into a trie and, from every position i, walk down the trie along s to find all words starting at i."
+  ]
+}

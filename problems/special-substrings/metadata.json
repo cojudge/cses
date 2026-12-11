@@ -1,0 +1,13 @@
+{
+  "id": "special-substrings",
+  "title": "12. Special Substrings",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/2186",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For prefixes, track differences between character counts and a fixed reference character. A substring is special exactly when its two endpoint difference vectors agree and its length is a multiple of the number of distinct characters."
+  ]
+}

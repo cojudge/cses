@@ -1,0 +1,14 @@
+{
+  "id": "pattern-positions",
+  "title": "12. Pattern Positions",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2104",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The suffixes starting with the pattern form a contiguous block of the suffix array; the answer is the smallest starting index inside that block.",
+    "Use a sparse table for range minimum over the suffix array, or a suffix automaton that stores the first end position of each state."
+  ]
+}

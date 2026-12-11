@@ -1,0 +1,14 @@
+{
+  "id": "creating-offices",
+  "title": "27. Creating Offices",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1752",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Root the tree and DP over the distance from each node to the nearest selected office in its subtree (capped at d).",
+    "Merge children keeping only compatible nearest-selected distances (their sum through the parent must reach d); reconstruct the choices afterwards."
+  ]
+}

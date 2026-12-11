@@ -1,0 +1,11 @@
+{
+  "slug": "sliding-window-minimum",
+  "lang": "cpp",
+  "title": "2. Sliding Window Minimum",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3221",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

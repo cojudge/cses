@@ -1,0 +1,14 @@
+{
+  "id": "line-segment-intersection",
+  "title": "2. Line Segment Intersection",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/2190",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Orientation signs from cross products decide the general case: each segment's endpoints must lie on opposite sides of the other segment's line.",
+    "Collinear cases (an endpoint exactly on the other line) need a separate within-the-endpoints-range check."
+  ]
+}

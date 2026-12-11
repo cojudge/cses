@@ -1,0 +1,14 @@
+{
+  "id": "round-trip-ii",
+  "title": "14. Round Trip II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1678",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Use a DFS that marks cities as \"on the current path\" and \"finished\".",
+    "An edge to a city that is still on the current path closes a directed cycle; edges to finished cities do not."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gcd-subsets",
+  "title": "22. GCD Subsets",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3161",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For each d let F(d) be the number of non-empty subsets whose elements are all divisible by d; this is 2^(count of such elements) − 1. Recover the exact counts by subtracting over multiples from large d to small."
+  ]
+}

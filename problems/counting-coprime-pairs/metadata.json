@@ -1,0 +1,13 @@
+{
+  "id": "counting-coprime-pairs",
+  "title": "9. Counting Coprime Pairs",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2417",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let cnt[d] be how many array values are divisible by d. The answer is the sum over d of mu(d) * C(cnt[d], 2), where mu is the Möbius function."
+  ]
+}

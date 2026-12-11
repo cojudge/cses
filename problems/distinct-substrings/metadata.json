@@ -1,0 +1,14 @@
+{
+  "id": "distinct-substrings",
+  "title": "13. Distinct Substrings",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/2105",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Every substring is a prefix of some suffix. In the suffix array, the prefixes of a suffix that are new are those longer than its LCP with the previous suffix.",
+    "Answer = n(n+1)/2 − Σ LCP. It exceeds 32 bits for large n."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "minimum-cost-pairs",
+  "title": "23. Minimum Cost Pairs",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3402",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort first: optimal pairs are neighbours in sorted order. The best-cost functions for intervals are concave in the number of pairs, so two halves combine by merging sorted marginal gains (plus the crossing pair option)."
+  ]
+}

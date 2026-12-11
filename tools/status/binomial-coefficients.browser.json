@@ -1,0 +1,11 @@
+{
+  "slug": "binomial-coefficients",
+  "lang": "python",
+  "title": "11. Binomial Coefficients",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1079",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "maximum-xor-subarray",
+  "lang": "cpp",
+  "title": "2. Maximum Xor Subarray",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1655",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "parcel-delivery",
+  "title": "23. Parcel Delivery",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2121",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "This is a minimum-cost flow of value k from city 1 to city n.",
+    "Repeatedly find a cheapest path in the residual graph (reverse arcs have negative cost, so use Bellman–Ford/SPFA) and push as much as possible along it, never more than the parcels still left."
+  ]
+}

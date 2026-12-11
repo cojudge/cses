@@ -1,0 +1,13 @@
+{
+  "id": "same-sum-subsets",
+  "title": "24. Same Sum Subsets",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3425",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Under the sum constraint two distinct subsets share a sum by pigeonhole. Build subset sums incrementally with a hash map and extract the disjoint parts from a collision; for large values use signed (+1/0/−1) assignments on two halves and look for matching sums."
+  ]
+}

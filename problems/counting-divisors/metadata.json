@@ -1,0 +1,13 @@
+{
+  "id": "counting-divisors",
+  "title": "4. Counting Divisors",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1713",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sieve-style counting up to the maximum query: for each d add one to all of its multiples."
+  ]
+}

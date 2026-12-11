@@ -1,0 +1,11 @@
+{
+  "slug": "missing-coin-sum-queries",
+  "lang": "cpp",
+  "title": "25. Missing Coin Sum Queries",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2184",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

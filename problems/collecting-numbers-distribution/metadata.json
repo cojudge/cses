@@ -1,0 +1,14 @@
+{
+  "id": "collecting-numbers-distribution",
+  "title": "17. Collecting Numbers Distribution",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/3157",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A new round starts exactly when the position of x + 1 is to the left of the position of x.",
+    "So you count permutations by their number of descents (applied to the inverse permutation): these are the Eulerian numbers, which satisfy a simple recurrence obtained by inserting the value n."
+  ]
+}

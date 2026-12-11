@@ -1,0 +1,13 @@
+{
+  "id": "chessboard-and-queens",
+  "title": "17. Chessboard and Queens",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1624",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Backtrack row by row, keeping track of used columns and both diagonal directions (r + c and r − c)."
+  ]
+}

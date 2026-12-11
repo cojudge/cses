@@ -1,0 +1,13 @@
+{
+  "id": "sum-of-four-values",
+  "title": "27. Sum of Four Values",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1642",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Store sums of pairs (i, j) in a hash map. When processing a new pair, look for a stored pair with the complementary sum whose indices are all smaller and different."
+  ]
+}

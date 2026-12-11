@@ -1,0 +1,14 @@
+{
+  "id": "reversals-and-sums",
+  "title": "9. Reversals and Sums",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2074",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use an implicit treap (a treap keyed by position): split out [a, b], operate on that middle tree, and merge back.",
+    "Store subtree sizes, subtree sums and a lazy \"reversed\" flag that swaps the children when pushed down."
+  ]
+}

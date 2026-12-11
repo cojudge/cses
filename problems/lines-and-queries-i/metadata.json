@@ -1,0 +1,14 @@
+{
+  "id": "lines-and-queries-i",
+  "title": "13. Lines and Queries I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/3429",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The query points are integers in a small range, so a Li Chao tree over 0..10^5 works online.",
+    "Each node keeps the line that is best at its midpoint; the other line can only win on one side, so it moves into one child."
+  ]
+}

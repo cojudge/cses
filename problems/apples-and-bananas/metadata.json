@@ -1,0 +1,14 @@
+{
+  "id": "apples-and-bananas",
+  "title": "18. Apples and Bananas",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2111",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Build frequency arrays for the apple weights and the banana weights; the answer array is their convolution.",
+    "Pair counts can reach about 4 * 10^10, beyond one NTT modulus near 10^9, so combine two NTT primes with CRT."
+  ]
+}

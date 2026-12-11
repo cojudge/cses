@@ -1,0 +1,11 @@
+{
+  "slug": "longest-palindrome",
+  "lang": "cpp",
+  "title": "6. Longest Palindrome",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1111",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

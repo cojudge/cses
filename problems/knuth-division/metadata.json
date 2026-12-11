@@ -1,0 +1,14 @@
+{
+  "id": "knuth-division",
+  "title": "17. Knuth Division",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2088",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Interval DP: cost(i, j) = sum(i..j) + min over k of cost(i, k) + cost(k+1, j). That is O(n³) as written.",
+    "Knuth's optimisation: the best split point is monotone, opt(i, j−1) ≤ opt(i, j) ≤ opt(i+1, j), which brings the total work down to O(n²)."
+  ]
+}

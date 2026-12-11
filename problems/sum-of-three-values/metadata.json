@@ -1,0 +1,13 @@
+{
+  "id": "sum-of-three-values",
+  "title": "26. Sum of Three Values",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1641",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Sort the values together with their positions. Fix the smallest element and look for the other two with two pointers."
+  ]
+}

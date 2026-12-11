@@ -1,0 +1,11 @@
+{
+  "slug": "dynamic-range-minimum-queries",
+  "lang": "cpp",
+  "title": "4. Dynamic Range Minimum Queries",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1649",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

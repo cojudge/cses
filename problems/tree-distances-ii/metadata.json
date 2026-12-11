@@ -1,0 +1,13 @@
+{
+  "id": "tree-distances-ii",
+  "title": "5. Tree Distances II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/1133",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Compute subtree sizes and distance sums downward from the root, then reroot: moving the root across an edge changes the answer by (n - 2 * subtree size)."
+  ]
+}

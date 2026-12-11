@@ -1,0 +1,31 @@
+{
+  "slug": "trailing-zeros",
+  "when": "2026-12-09 22:38:02",
+  "java_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 2527.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 1,
+    "cases": 1,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 1692.0,
+    "tle": false
+  },
+  "wrong": [],
+  "ok": true
+}

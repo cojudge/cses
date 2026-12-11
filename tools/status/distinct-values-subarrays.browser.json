@@ -1,0 +1,11 @@
+{
+  "slug": "distinct-values-subarrays",
+  "lang": "python",
+  "title": "16. Distinct Values Subarrays",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3420",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

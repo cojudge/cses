@@ -1,0 +1,37 @@
+{
+  "slug": "letter-pair-move-game",
+  "when": "2026-12-09 21:39:25",
+  "java_run": {
+    "ok": true,
+    "passed": 2,
+    "cases": 2,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 9/9",
+    "timeMs": 1055.0,
+    "tle": false
+  },
+  "editorial_lang": "cpp",
+  "editorial_run": {
+    "ok": true,
+    "passed": 2,
+    "cases": 2,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 9/9",
+    "timeMs": 1066.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.py",
+      "rejected": true,
+      "summary": "Summary: 0/9"
+    }
+  ],
+  "ok": true
+}

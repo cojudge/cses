@@ -1,0 +1,14 @@
+{
+  "id": "tournament-graph-distribution",
+  "title": "16. Tournament Graph Distribution",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/3232",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Contracting the strongly connected components of a tournament gives a transitive tournament: the components are linearly ordered and all edges between two components point the same way.",
+    "Count strongly connected tournaments S(m) by subtracting from 2^(m(m−1)/2) the tournaments whose first component has size i < m. Then build the answer by choosing the first component."
+  ]
+}

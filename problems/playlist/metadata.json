@@ -1,0 +1,13 @@
+{
+  "id": "playlist",
+  "title": "13. Playlist",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1141",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a sliding window; when the new song already occurs inside the window, move the left end just past its previous occurrence."
+  ]
+}

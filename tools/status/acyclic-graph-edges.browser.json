@@ -1,0 +1,11 @@
+{
+  "slug": "acyclic-graph-edges",
+  "lang": "cpp",
+  "title": "5. Acyclic Graph Edges",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1756",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

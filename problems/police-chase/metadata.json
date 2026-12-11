@@ -1,0 +1,14 @@
+{
+  "id": "police-chase",
+  "title": "34. Police Chase",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1695",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "By the max-flow min-cut theorem, the answer equals the maximum number of edge-disjoint routes; give every street capacity 1 in both directions.",
+    "After the maximum flow, the crossings still reachable from 1 in the residual graph form one side of a minimum cut."
+  ]
+}

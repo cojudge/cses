@@ -1,0 +1,14 @@
+{
+  "id": "round-trip",
+  "title": "6. Round Trip",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1669",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "A round trip is a cycle. A graph without cycles is a forest.",
+    "During a DFS, an edge to an already visited vertex other than the parent closes a cycle; walk up the DFS parents to list it."
+  ]
+}

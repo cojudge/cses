@@ -1,0 +1,14 @@
+{
+  "id": "range-update-queries",
+  "title": "6. Range Update Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1651",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a difference (Fenwick) array: a range add is +u at a and -u at b+1, and a point query is the prefix sum up to k.",
+    "A lazy segment tree also supports range adds and point queries."
+  ]
+}

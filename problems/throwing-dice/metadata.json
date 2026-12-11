@@ -1,0 +1,13 @@
+{
+  "id": "throwing-dice",
+  "title": "22. Throwing Dice",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1096",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let f[s] be the number of ways to reach sum s; then f[s] = f[s-1]+...+f[s-6]. Exponentiate the 6x6 companion matrix to reach n in O(log n)."
+  ]
+}

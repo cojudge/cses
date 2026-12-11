@@ -1,0 +1,13 @@
+{
+  "id": "maximum-building-ii",
+  "title": "26. Maximum Building II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/1148",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Process rows as histogram bottoms. For each column as the designated minimum-height bar, intervals where it is the minimum contribute trapezoid-shaped width counts for all heights up to its height; aggregate with difference arrays."
+  ]
+}

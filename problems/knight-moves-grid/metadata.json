@@ -1,0 +1,13 @@
+{
+  "id": "knight-moves-grid",
+  "title": "20. Knight Moves Grid",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/3217",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Run a breadth-first search from the corner over the n² squares. The output is large, so use fast output."
+  ]
+}

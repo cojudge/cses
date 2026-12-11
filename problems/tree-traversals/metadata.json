@@ -1,0 +1,14 @@
+{
+  "id": "tree-traversals",
+  "title": "3. Tree Traversals",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1702",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The root of a segment is its first preorder value; its position in the inorder sequence splits the segment into left and right subtrees.",
+    "Process segments with an explicit stack to link children, then read the postorder from the rebuilt tree iteratively."
+  ]
+}

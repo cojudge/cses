@@ -1,0 +1,14 @@
+{
+  "id": "string-matching",
+  "title": "2. String Matching",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/1753",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The prefix function of the pattern records, for every prefix, its longest proper border, so a mismatch never makes you restart the scan.",
+    "After a full match, fall back through the prefix function so overlapping occurrences are still counted."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "minimum-euclidean-distance",
+  "title": "6. Minimum Euclidean Distance",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/2194",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sweep the points by x. Keep the points whose x is within the current best distance d of the sweep line in a set ordered by y.",
+    "For each new point only points with y in [y − d, y + d] can improve the answer, and there are O(1) of them in the window. Use squared distances and 64-bit integers."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "grid-path-construction",
+  "title": "8. Grid Path Construction",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "construction",
+  "link": "https://cses.fi/problemset/task/2418",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Colour the grid like a chessboard. The path alternates colours, which already rules out many pairs; besides that, only grids of width 1, 2 or 3 have extra impossible configurations.",
+    "Build the path recursively: if a 2-wide strip along a side contains neither endpoint, solve the rest and splice the strip into an edge that runs along it. Otherwise split the grid into two rectangles, one containing each endpoint."
+  ]
+}

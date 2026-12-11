@@ -1,0 +1,14 @@
+{
+  "id": "necessary-roads",
+  "title": "10. Necessary Roads",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/2076",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "A road is necessary exactly when it is a bridge: in a depth-first tree, an edge to a child subtree with no back edge to an ancestor.",
+    "Lowlink values from an iterative DFS (deep graphs overflow recursion) identify those child edges."
+  ]
+}

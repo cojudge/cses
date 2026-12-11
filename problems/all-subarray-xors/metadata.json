@@ -1,0 +1,14 @@
+{
+  "id": "all-subarray-xors",
+  "title": "6. All Subarray Xors",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/3233",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A subarray xor is p[r] xor p[l-1] for two prefix xors; every prefix is below 2^20.",
+    "Count how often each prefix value occurs and compute the xor convolution of that count vector with itself using the Walsh-Hadamard transform. Treat the value 0 separately."
+  ]
+}

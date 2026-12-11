@@ -1,0 +1,14 @@
+{
+  "id": "filling-trominos",
+  "title": "7. Filling Trominos",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "construction",
+  "link": "https://cses.fi/problemset/task/2423",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "A 2x3 (or 3x2) block is tiled by two L-trominoes. The remaining both-odd cases reduce to a few special blocks such as 9x5, 9x7 and 9x9.",
+    "Necessary conditions: the area is divisible by 3, neither side is 1, and the rectangle is not 3 by odd (or odd by 3)."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gray-code",
+  "title": "13. Gray Code",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/2205",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Build it recursively: take the code for n − 1 with a 0 in front, followed by the same code reversed with a 1 in front. Equivalently, the i-th string is i XOR (i >> 1)."
+  ]
+}

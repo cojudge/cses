@@ -1,0 +1,14 @@
+{
+  "id": "giant-pizza",
+  "title": "26. Giant Pizza",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1684",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "This is 2-SAT: the wish pair (p or q) becomes the implications ¬p → q and ¬q → p.",
+    "It is unsatisfiable iff some topping and its negation share a strongly connected component; otherwise pick each value from the topological order of the components."
+  ]
+}

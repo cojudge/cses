@@ -1,0 +1,11 @@
+{
+  "slug": "signal-processing",
+  "lang": "cpp",
+  "title": "20. Signal Processing",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2113",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

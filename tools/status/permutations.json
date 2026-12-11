@@ -1,0 +1,31 @@
+{
+  "slug": "permutations",
+  "when": "2026-12-10 12:04:48",
+  "java_run": {
+    "ok": true,
+    "passed": 2,
+    "cases": 2,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 834.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 2,
+    "cases": 2,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 12/12",
+    "timeMs": 1678.0,
+    "tle": false
+  },
+  "wrong": [],
+  "ok": true
+}

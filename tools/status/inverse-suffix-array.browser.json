@@ -1,0 +1,11 @@
+{
+  "slug": "inverse-suffix-array",
+  "lang": "cpp",
+  "title": "17. Inverse Suffix Array",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3225",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

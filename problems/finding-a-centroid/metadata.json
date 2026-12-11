@@ -1,0 +1,14 @@
+{
+  "id": "finding-a-centroid",
+  "title": "14. Finding a Centroid",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/2079",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Root the tree and compute subtree sizes; a centroid has no side larger than n / 2.",
+    "Start anywhere and repeatedly move to a neighbour whose side contains more than n / 2 nodes."
+  ]
+}

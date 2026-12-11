@@ -1,0 +1,11 @@
+{
+  "slug": "all-palindromes",
+  "lang": "python",
+  "title": "7. All Palindromes",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3138",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

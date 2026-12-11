@@ -1,0 +1,14 @@
+{
+  "id": "letter-pair-move-game",
+  "title": "26. Letter Pair Move Game",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/2427",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Work with the letter sequence plus the gap index: a move extracts an adjacent letter pair and inserts it at the gap; walking the gap by two positions leaves the letter sequence unchanged.",
+    "Fix letters from the left: walk the gap to the target position (flipping gap parity with a dummy extraction in the unfixed suffix when needed), then extract a pair starting with the needed letter into the gap."
+  ]
+}

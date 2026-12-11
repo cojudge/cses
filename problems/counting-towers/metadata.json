@@ -1,0 +1,13 @@
+{
+  "id": "counting-towers",
+  "title": "9. Counting Towers",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/2413",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Look at the top row of the tower: either one block spans both columns, or two separate blocks stand side by side. Track these two situations as two DP states."
+  ]
+}

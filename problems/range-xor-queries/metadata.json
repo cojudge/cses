@@ -1,0 +1,13 @@
+{
+  "id": "range-xor-queries",
+  "title": "5. Range Xor Queries",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1650",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Xor is its own inverse: xoring a prefix twice cancels it, so the interval xor is pref[b] ^ pref[a-1] for prefix xors pref."
+  ]
+}

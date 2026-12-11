@@ -1,0 +1,13 @@
+{
+  "id": "stack-weights",
+  "title": "18. Stack Weights",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/2425",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Write the weight difference via gaps between consecutive coins: the left-minus-right difference is a positive combination of suffix count balances. Maintain those balances under prefix updates with a lazy segment tree storing min and max."
+  ]
+}

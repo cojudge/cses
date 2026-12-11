@@ -1,0 +1,14 @@
+{
+  "id": "meet-in-the-middle",
+  "title": "1. Meet in the Middle",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-techniques",
+  "link": "https://cses.fi/problemset/task/1628",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Split the array into two halves and enumerate all subset sums of each half (at most about 10^6 each).",
+    "Sort one half's sums and, for each sum in the other half, count how many equal the needed complement."
+  ]
+}

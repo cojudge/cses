@@ -1,0 +1,11 @@
+{
+  "slug": "minimal-grid-path",
+  "lang": "cpp",
+  "title": "13. Minimal Grid Path",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3359",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "stair-game",
+  "lang": "python",
+  "title": "35. Stair Game",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1099",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

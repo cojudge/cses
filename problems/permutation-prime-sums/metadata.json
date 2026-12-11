@@ -1,0 +1,14 @@
+{
+  "id": "permutation-prime-sums",
+  "title": "4. Permutation Prime Sums",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "construction",
+  "link": "https://cses.fi/problemset/task/3423",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Take a as the identity permutation. If p is a prime with n < p ≤ 2n, the numbers p−n, ..., n can be paired with each other as i and p−i.",
+    "That leaves the numbers 1, ..., p−n−1, a smaller instance of the same problem."
+  ]
+}

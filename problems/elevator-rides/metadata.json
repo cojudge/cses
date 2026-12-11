@@ -1,0 +1,14 @@
+{
+  "id": "elevator-rides",
+  "title": "20. Elevator Rides",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1653",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a DP over subsets of people: for every subset, store the fewest rides needed and, among those, the smallest weight of the last (partially filled) ride.",
+    "Extend a subset by one more person: they either fit into the last ride or start a new one."
+  ]
+}

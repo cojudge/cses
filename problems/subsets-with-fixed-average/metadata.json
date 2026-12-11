@@ -1,0 +1,14 @@
+{
+  "id": "subsets-with-fixed-average",
+  "title": "20. Subsets with Fixed Average",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3302",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "A subset has average a exactly when the sum of (xi - a) over it is zero.",
+    "DP over subset size and shifted sum of (xi - a) values counts such subsets in O(n^2 · sum)."
+  ]
+}

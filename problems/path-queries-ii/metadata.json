@@ -1,0 +1,14 @@
+{
+  "id": "path-queries-ii",
+  "title": "12. Path Queries II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/2134",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Heavy-light decomposition splits any path into O(log n) contiguous ranges of a single array.",
+    "Store the values in that array order in a segment tree supporting point update and range maximum."
+  ]
+}

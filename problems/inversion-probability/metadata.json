@@ -1,0 +1,13 @@
+{
+  "id": "inversion-probability",
+  "title": "31. Inversion Probability",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1728",
+  "timeLimitMs": 2000,
+  "compare": "float:1e-6",
+  "hints": [
+    "By linearity of expectation, add the inversion probability of each pair (i, j). Count the value pairs (u, v) with u > v directly."
+  ]
+}

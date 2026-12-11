@@ -1,0 +1,14 @@
+{
+  "id": "coin-collector",
+  "title": "27. Coin Collector",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1686",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Inside a strongly connected component you can collect every coin, so contract each component into one node worth its total.",
+    "The contracted graph is a DAG; find its maximum-weight path with DP in topological order."
+  ]
+}

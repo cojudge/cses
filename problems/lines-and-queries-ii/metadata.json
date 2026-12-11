@@ -1,0 +1,14 @@
+{
+  "id": "lines-and-queries-ii",
+  "title": "14. Lines and Queries II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "geometry",
+  "link": "https://cses.fi/problemset/task/3430",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a Li Chao tree over 0..10^5, but insert each line only into the O(log X) nodes that exactly cover [l, r].",
+    "A query takes the maximum over the root-to-leaf path; if no node on the path holds a line, the answer is NO."
+  ]
+}

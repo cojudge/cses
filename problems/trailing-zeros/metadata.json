@@ -1,0 +1,13 @@
+{
+  "id": "trailing-zeros",
+  "title": "10. Trailing Zeros",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/1618",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Every trailing zero comes from a factor 10 = 2·5, and factors of 2 are more plentiful. Count factors of 5: n/5 + n/25 + n/125 + ..."
+  ]
+}

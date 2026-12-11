@@ -1,0 +1,13 @@
+{
+  "id": "distinct-subsequences",
+  "title": "14. Distinct Subsequences",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/1149",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let dp be the number of distinct subsequences (including the empty one) of the processed prefix. Appending a character doubles dp, minus the duplicates created at its previous occurrence."
+  ]
+}

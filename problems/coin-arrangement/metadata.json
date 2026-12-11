@@ -1,0 +1,13 @@
+{
+  "id": "coin-arrangement",
+  "title": "15. Coin Arrangement",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2180",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let a column-prefix surplus be fixed, so only the split of the horizontal flow between the two rows at each cut is free. DP over that split is convex piecewise-linear: use the slope trick with a clamp (inf-convolution) step per column."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "nim-game-i",
+  "title": "33. Nim Game I",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1730",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "This is normal Nim: compute the xor of all heap sizes. The first player wins exactly when the xor is nonzero."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "range-queries-and-copies",
+  "title": "24. Range Queries and Copies",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1737",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Copying an array element by element is too slow. Use a persistent segment tree: every array is just a pointer to a root.",
+    "A copy reuses the same root; a point update creates O(log n) new nodes along one path and leaves the old version intact."
+  ]
+}

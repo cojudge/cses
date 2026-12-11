@@ -1,0 +1,14 @@
+{
+  "id": "maximum-xor-subarray",
+  "title": "2. Maximum Xor Subarray",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/1655",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "The xor of x[l..r] equals p[r] xor p[l-1], where p is the prefix xor array with p[0] = 0.",
+    "Store prefix xors in a binary trie and, for each new prefix, walk the trie choosing the opposite bit whenever possible."
+  ]
+}

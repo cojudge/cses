@@ -1,0 +1,11 @@
+{
+  "slug": "maximum-average-subarrays",
+  "lang": "cpp",
+  "title": "19. Maximum Average Subarrays",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3301",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

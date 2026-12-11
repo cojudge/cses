@@ -1,0 +1,14 @@
+{
+  "id": "sliding-window-advertisement",
+  "title": "11. Sliding Window Advertisement",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "sliding-window",
+  "link": "https://cses.fi/problemset/task/3227",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For board i let [l, r] be the maximal range where it is the lowest board. In a window starting at s the best rectangle of height x[i] has width min(r, s+k−1) − max(l, s) + 1, a piecewise linear function of s.",
+    "Insert these (at most three) linear pieces per board into a Li Chao tree over window starts and query every start. Areas reach 2·10^14."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "all-letter-subgrid-count-i",
+  "title": "3. All Letter Subgrid Count I",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/3415",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For each cell and letter, find the smallest square ending at that cell that contains the letter (a Chebyshev distance to the nearest occurrence up-left). The answer per cell is governed by the maximum of these minima over letters."
+  ]
+}

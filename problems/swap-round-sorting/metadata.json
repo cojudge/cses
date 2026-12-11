@@ -1,0 +1,14 @@
+{
+  "id": "swap-round-sorting",
+  "title": "8. Swap Round Sorting",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/1698",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Decompose the permutation into cycles: a cycle of length 2 needs one round, any longer cycle needs two.",
+    "For a long cycle, round 1 swaps the first element with every other element of the cycle in turn (one buffer position), round 2 swaps it back with each of them in reverse order."
+  ]
+}

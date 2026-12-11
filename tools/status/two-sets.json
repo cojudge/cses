@@ -1,0 +1,31 @@
+{
+  "slug": "two-sets",
+  "when": "2026-12-10 12:06:58",
+  "java_run": {
+    "ok": true,
+    "passed": 2,
+    "cases": 2,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 14/14",
+    "timeMs": 5128.0,
+    "tle": false
+  },
+  "editorial_lang": "py",
+  "editorial_run": {
+    "ok": true,
+    "passed": 2,
+    "cases": 2,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 14/14",
+    "timeMs": 3376.0,
+    "tle": false
+  },
+  "wrong": [],
+  "ok": true
+}

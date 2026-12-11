@@ -1,0 +1,14 @@
+{
+  "id": "planets-queries-i",
+  "title": "19. Planets Queries I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1750",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Precompute where 2^j teleports lead from every planet (binary lifting).",
+    "Answer a query by combining the jumps for the set bits of k."
+  ]
+}

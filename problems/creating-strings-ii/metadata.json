@@ -1,0 +1,13 @@
+{
+  "id": "creating-strings-ii",
+  "title": "12. Creating Strings II",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1715",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "If letter c occurs cnt[c] times, the answer is |s|! divided by the product of cnt[c]! over all letters, computed with factorials and modular inverses."
+  ]
+}

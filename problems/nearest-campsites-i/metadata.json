@@ -1,0 +1,13 @@
+{
+  "id": "nearest-campsites-i",
+  "title": "9. Nearest Campsites I",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3306",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Split reserved points by quadrant relative to a query: in each quadrant the Manhattan distance is a linear form. Sweep by x with a segment tree over compressed y for each of the four sign combinations."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "raab-game-i",
+  "title": "18. Raab Game I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "introductory",
+  "link": "https://cses.fi/problemset/task/3399",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Both players play the same total, so the wins must balance: if exactly one of a and b is zero, or a + b > n, it is impossible. Otherwise use a + b cards for a cyclic shift and let the remaining rounds tie."
+  ]
+}

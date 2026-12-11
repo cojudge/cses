@@ -1,0 +1,11 @@
+{
+  "slug": "counting-divisors",
+  "lang": "cpp",
+  "title": "4. Counting Divisors",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1713",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

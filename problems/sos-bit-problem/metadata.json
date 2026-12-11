@@ -1,0 +1,14 @@
+{
+  "id": "sos-bit-problem",
+  "title": "10. SOS Bit Problem",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "bitwise-operations",
+  "link": "https://cses.fi/problemset/task/1654",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "x | y = x means y is a bitwise subset of x; x & y = x means y is a superset of x.",
+    "Use sum-over-subsets (and over supersets) on a frequency table of size 2^20. For the third count, subtract the number of y that are subsets of the complement of x."
+  ]
+}

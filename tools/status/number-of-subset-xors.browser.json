@@ -1,0 +1,11 @@
+{
+  "slug": "number-of-subset-xors",
+  "lang": "cpp",
+  "title": "4. Number of Subset Xors",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3211",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

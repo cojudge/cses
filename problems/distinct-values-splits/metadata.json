@@ -1,0 +1,13 @@
+{
+  "id": "distinct-values-splits",
+  "title": "3. Distinct Values Splits",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3190",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let dp[i] be the number of valid splits of the first i elements. The last segment must start after the previous occurrence of any repeated value, which a sliding window maintains."
+  ]
+}

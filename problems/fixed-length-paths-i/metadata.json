@@ -1,0 +1,14 @@
+{
+  "id": "fixed-length-paths-i",
+  "title": "15. Fixed-Length Paths I",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/2080",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Pick a centroid and count only the paths that pass through it, then remove it and recurse on the remaining parts.",
+    "For each subtree of the centroid, combine its depth counts with the counts of the subtrees already processed: a node at depth d pairs with earlier nodes at depth k - d."
+  ]
+}

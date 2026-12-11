@@ -1,0 +1,11 @@
+{
+  "slug": "counting-coprime-pairs",
+  "lang": "cpp",
+  "title": "9. Counting Coprime Pairs",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2417",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

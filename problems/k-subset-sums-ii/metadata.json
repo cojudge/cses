@@ -1,0 +1,13 @@
+{
+  "id": "k-subset-sums-ii",
+  "title": "5. K Subset Sums II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3109",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort the array. A subset is described by its m positions; start from the first m and repeatedly increment positions, always the leftmost possible to move first. A heap over (sum, position changed, new index, limit) generates sums in order."
+  ]
+}

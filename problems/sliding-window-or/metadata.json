@@ -1,0 +1,14 @@
+{
+  "id": "sliding-window-or",
+  "title": "4. Sliding Window Or",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sliding-window",
+  "link": "https://cses.fi/problemset/task/3405",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Or cannot be undone, so a plain running value does not work.",
+    "Split the array into blocks of length k: each window is a suffix of one block plus a prefix of the next. Alternatively simulate a queue with two stacks that store running ors."
+  ]
+}

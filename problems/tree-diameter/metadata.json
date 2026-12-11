@@ -1,0 +1,14 @@
+{
+  "id": "tree-diameter",
+  "title": "3. Tree Diameter",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/1131",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Root the tree and combine the two longest downward paths at each node; the best combination over all nodes is the diameter.",
+    "Equivalently, the farthest node from an arbitrary start is one end of a diameter."
+  ]
+}

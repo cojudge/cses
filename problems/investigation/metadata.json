@@ -1,0 +1,14 @@
+{
+  "id": "investigation",
+  "title": "18. Investigation",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1202",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Run Dijkstra and, alongside each distance, maintain the count, the minimum and the maximum number of flights over the shortest routes.",
+    "When a strictly shorter distance is found, reset the three values; when an equal one is found, combine them."
+  ]
+}

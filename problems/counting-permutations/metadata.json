@@ -1,0 +1,13 @@
+{
+  "id": "counting-permutations",
+  "title": "13. Counting Permutations",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/1075",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use inclusion-exclusion over the adjacencies {|i, i+1|} that appear as neighbours. Gluing k chosen adjacencies leaves n-k blocks, each non-singleton block orientable in 2 ways."
+  ]
+}

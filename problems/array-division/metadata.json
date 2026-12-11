@@ -1,0 +1,13 @@
+{
+  "id": "array-division",
+  "title": "33. Array Division",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1085",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Binary search the answer S. For a fixed S, greedily extend each part while its sum stays at most S and count the parts needed."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "required-substring",
+  "title": "8. Required Substring",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "string-algorithms",
+  "link": "https://cses.fi/problemset/task/1112",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Count the complementary strings that avoid the pattern, then subtract from all 26^n strings.",
+    "Track the length of the longest pattern prefix that is a suffix of the string built so far (a KMP automaton with 26 transitions per state)."
+  ]
+}

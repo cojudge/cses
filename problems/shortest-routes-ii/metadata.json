@@ -1,0 +1,14 @@
+{
+  "id": "shortest-routes-ii",
+  "title": "9. Shortest Routes II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1672",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "With n ≤ 500 you can precompute all pairs at once with Floyd–Warshall.",
+    "Keep only the shortest of parallel roads, and remember that the distance from a city to itself is 0."
+  ]
+}

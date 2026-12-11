@@ -1,0 +1,13 @@
+{
+  "id": "knight-moves-queries",
+  "title": "3. Knight Moves Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/3218",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For small coordinates BFS distances on a bounded board (which contains the answer for tiny cases) can be precomputed; for large ones a closed form based on the larger coordinate and color parity works. Watch the exceptional cells next to the corner."
+  ]
+}

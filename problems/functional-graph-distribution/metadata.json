@@ -1,0 +1,14 @@
+{
+  "id": "functional-graph-distribution",
+  "title": "18. Functional Graph Distribution",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/2415",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Every component contains exactly one cycle, and the nodes on cycles form a permutation of themselves; the remaining nodes form trees hanging off the cycle nodes.",
+    "With j cycle nodes, there are C(n, j) · j · n^(n−j−1) ways to attach the other nodes as a forest rooted at them (1 if j = n), and the cycle nodes form a permutation with k cycles in c(j, k) ways (Stirling numbers of the first kind)."
+  ]
+}

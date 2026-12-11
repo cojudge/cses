@@ -1,0 +1,13 @@
+{
+  "id": "multiplication-table",
+  "title": "6. Multiplication Table",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/2422",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Binary search the answer value x: count entries at most x as a sum over rows of min(n, x / i). The middle entry is the smallest x whose count reaches (n^2+1)/2."
+  ]
+}

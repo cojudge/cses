@@ -1,0 +1,13 @@
+{
+  "id": "edit-distance",
+  "title": "10. Edit Distance",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1639",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let d[i][j] be the distance between the first i characters of one string and the first j of the other; look at the last character of each prefix."
+  ]
+}

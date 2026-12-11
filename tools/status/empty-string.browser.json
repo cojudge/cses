@@ -1,0 +1,11 @@
+{
+  "slug": "empty-string",
+  "lang": "cpp",
+  "title": "8. Empty String",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1080",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

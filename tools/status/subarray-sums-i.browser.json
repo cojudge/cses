@@ -1,0 +1,11 @@
+{
+  "slug": "subarray-sums-i",
+  "lang": "python",
+  "title": "29. Subarray Sums I",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1660",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

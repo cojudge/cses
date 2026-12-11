@@ -1,0 +1,13 @@
+{
+  "id": "water-containers-moves",
+  "title": "16. Water Containers Moves",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3213",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "State = (amount in A, amount in B). Run Dijkstra on this graph where edge weights are the transferred amounts, then reconstruct the path."
+  ]
+}

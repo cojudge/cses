@@ -1,0 +1,37 @@
+{
+  "slug": "split-into-two-paths",
+  "when": "2026-12-10 13:36:44",
+  "java_run": {
+    "ok": true,
+    "passed": 2,
+    "cases": 2,
+    "tail": ""
+  },
+  "java_submit": {
+    "accepted": true,
+    "summary": "Summary: 9/9",
+    "timeMs": 787.0,
+    "tle": false
+  },
+  "editorial_lang": "cpp",
+  "editorial_run": {
+    "ok": true,
+    "passed": 2,
+    "cases": 2,
+    "tail": ""
+  },
+  "editorial_submit": {
+    "accepted": true,
+    "summary": "Summary: 9/9",
+    "timeMs": 1382.0,
+    "tle": false
+  },
+  "wrong": [
+    {
+      "file": "Wrong.py",
+      "rejected": true,
+      "summary": "Summary: 0/9"
+    }
+  ],
+  "ok": true
+}

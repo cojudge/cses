@@ -1,0 +1,11 @@
+{
+  "slug": "subsets-with-fixed-average",
+  "lang": "cpp",
+  "title": "20. Subsets with Fixed Average",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3302",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

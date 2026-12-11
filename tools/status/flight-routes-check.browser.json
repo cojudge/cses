@@ -1,0 +1,11 @@
+{
+  "slug": "flight-routes-check",
+  "lang": "python",
+  "title": "24. Flight Routes Check",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1682",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

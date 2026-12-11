@@ -1,0 +1,11 @@
+{
+  "slug": "maximum-xor-subset",
+  "lang": "cpp",
+  "title": "3. Maximum Xor Subset",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3191",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

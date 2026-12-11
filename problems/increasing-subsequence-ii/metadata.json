@@ -1,0 +1,13 @@
+{
+  "id": "increasing-subsequence-ii",
+  "title": "23. Increasing Subsequence II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "dynamic-programming",
+  "link": "https://cses.fi/problemset/task/1748",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "For each element, the subsequences ending with it are itself plus those ending with a smaller earlier element. Coordinate-compress values and query prefix sums with a Fenwick tree."
+  ]
+}

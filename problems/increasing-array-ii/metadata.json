@@ -1,0 +1,13 @@
+{
+  "id": "increasing-array-ii",
+  "title": "6. Increasing Array II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2132",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Maintain the convex piecewise-linear DP for the best cost of a prefix ending with a given value, using the slope trick: each element adds |b - x[i]| after taking the prefix minimum over the previous position."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "bracket-sequences-i",
+  "title": "17. Bracket Sequences I",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/2064",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Odd lengths are impossible. For even length 2k the answer is the Catalan number C(2k, k) / (k+1)."
+  ]
+}

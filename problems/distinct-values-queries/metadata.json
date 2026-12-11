@@ -1,0 +1,14 @@
+{
+  "id": "distinct-values-queries",
+  "title": "17. Distinct Values Queries",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/1734",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Count each value at the position of its first occurrence inside the range: position i counts if the previous occurrence of x[i] is before a.",
+    "Process queries offline sorted by one endpoint and maintain a Fenwick tree over positions."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cycle-finding",
+  "title": "12. Cycle Finding",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1197",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Run Bellman–Ford with every node starting at distance 0, so cycles anywhere are found, not only those reachable from node 1.",
+    "If an edge still relaxes in round n, follow predecessor links n times to land on the cycle, then walk around it."
+  ]
+}

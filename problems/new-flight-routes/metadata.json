@@ -1,0 +1,14 @@
+{
+  "id": "new-flight-routes",
+  "title": "28. New Flight Routes",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/1685",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Contract strongly connected components. With p source components and q sink components in the condensation DAG, at least max(p, q) flights are necessary (and sufficient).",
+    "Match source components to reachable sink components (a flow in the condensation DAG), cycle the matched sinks to the next matched sources, and handle the unmatched remainder cyclically."
+  ]
+}

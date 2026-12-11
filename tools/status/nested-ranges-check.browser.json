@@ -1,0 +1,11 @@
+{
+  "slug": "nested-ranges-check",
+  "lang": "python",
+  "title": "20. Nested Ranges Check",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2168",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

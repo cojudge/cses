@@ -1,0 +1,13 @@
+{
+  "id": "programmers-and-artists",
+  "title": "13. Programmers and Artists",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2426",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort by the difference x − y. For a split point, the best programmers come from one side and the best artists from the other; prefix/suffix top-k sums make every split O(log n) with heaps."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "company-queries-ii",
+  "title": "7. Company Queries II",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/1688",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Binary lifting: lift the deeper employee to the same depth, then lift both together whenever their 2^j ancestors differ."
+  ]
+}

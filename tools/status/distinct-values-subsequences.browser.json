@@ -1,0 +1,11 @@
+{
+  "slug": "distinct-values-subsequences",
+  "lang": "python",
+  "title": "17. Distinct Values Subsequences",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3421",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

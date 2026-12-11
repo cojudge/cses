@@ -1,0 +1,13 @@
+{
+  "id": "advertisement",
+  "title": "11. Advertisement",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/1142",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Use a monotone increasing stack over the heights (with a zero-height sentinel at the end): each board popped determines the widest rectangle of its height."
+  ]
+}

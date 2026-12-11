@@ -1,0 +1,14 @@
+{
+  "id": "maximum-average-subarrays",
+  "title": "19. Maximum Average Subarrays",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-i",
+  "link": "https://cses.fi/problemset/task/3301",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "With prefix sums P, the average of subarray (j+1..i) is (P[i]-P[j])/(i-j): for fixed i we need the point (j, P[j]) minimizing the slope to (i, P[i]).",
+    "Maintain the lower convex hull of prefix points; slopes to the query point move monotonically, pop from the front, and compare candidates by cross-multiplication to get the longest maximizer exactly."
+  ]
+}

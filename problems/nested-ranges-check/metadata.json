@@ -1,0 +1,13 @@
+{
+  "id": "nested-ranges-check",
+  "title": "20. Nested Ranges Check",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/2168",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Sort by start ascending and, for equal starts, by end descending. Then a range contains another iff some later range in this order has a smaller or equal end, and symmetrically for being contained."
+  ]
+}

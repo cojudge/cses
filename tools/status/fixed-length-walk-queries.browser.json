@@ -1,0 +1,11 @@
+{
+  "slug": "fixed-length-walk-queries",
+  "lang": "cpp",
+  "title": "9. Fixed Length Walk Queries",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3357",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

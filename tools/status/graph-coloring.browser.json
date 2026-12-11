@@ -1,0 +1,11 @@
+{
+  "slug": "graph-coloring",
+  "lang": "cpp",
+  "title": "22. Graph Coloring",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3308",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

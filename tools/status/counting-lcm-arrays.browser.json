@@ -1,0 +1,11 @@
+{
+  "slug": "counting-lcm-arrays",
+  "lang": "cpp",
+  "title": "13. Counting LCM Arrays",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/3169",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

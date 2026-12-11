@@ -1,0 +1,14 @@
+{
+  "id": "subtree-queries",
+  "title": "10. Subtree Queries",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "tree-algorithms",
+  "link": "https://cses.fi/problemset/task/1137",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Flatten the tree with a depth-first order: every subtree becomes one contiguous range of positions.",
+    "A Fenwick tree over that order supports changing one node and summing a whole subtree range."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "static-range-minimum-queries",
+  "lang": "cpp",
+  "title": "2. Static Range Minimum Queries",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/1647",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

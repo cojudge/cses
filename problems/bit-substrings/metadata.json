@@ -1,0 +1,13 @@
+{
+  "id": "bit-substrings",
+  "title": "19. Bit Substrings",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/2115",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Look at the gaps of zeros before, between, and after the ones. For k ≥ 1 the answer is a correlation sum over this gap sequence, which a convolution produces for all k at once."
+  ]
+}

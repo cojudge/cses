@@ -1,0 +1,11 @@
+{
+  "slug": "line-segment-intersection",
+  "lang": "cpp",
+  "title": "2. Line Segment Intersection",
+  "examples": 1,
+  "link": "https://cses.fi/problemset/task/2190",
+  "run": "Sample Tests Passed",
+  "submit": "Accepted",
+  "pageErrors": [],
+  "ok": true
+}

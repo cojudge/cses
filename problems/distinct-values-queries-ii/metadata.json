@@ -1,0 +1,14 @@
+{
+  "id": "distinct-values-queries-ii",
+  "title": "18. Distinct Values Queries II",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "range-queries",
+  "link": "https://cses.fi/problemset/task/3356",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Let prev[i] be the previous position holding the same value. The range [a, b] is all distinct iff max(prev[a..b]) < a.",
+    "Keep the positions of every value in a sorted set; an update changes prev for at most three positions, kept in a max segment tree."
+  ]
+}

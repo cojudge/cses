@@ -1,0 +1,13 @@
+{
+  "id": "coin-grid",
+  "title": "11. Coin Grid",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "additional-ii",
+  "link": "https://cses.fi/problemset/task/1709",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Model the grid as a bipartite graph between rows and columns, with an edge for every coin. The task is a minimum vertex cover, which by König's theorem has the same size as a maximum matching."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sum-of-two-values",
+  "title": "7. Sum of Two Values",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "sorting-and-searching",
+  "link": "https://cses.fi/problemset/task/1640",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Scan left to right and remember the positions of values seen so far in a hash map; look up x - a[i] before inserting a[i]."
+  ]
+}

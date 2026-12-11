@@ -1,0 +1,13 @@
+{
+  "id": "fibonacci-numbers",
+  "title": "21. Fibonacci Numbers",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "mathematics",
+  "link": "https://cses.fi/problemset/task/1722",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Fast doubling computes (F[k], F[k+1]) from (F[k/2], F[k/2+1]) in O(log n) steps using F[2k] = F[k]*(2*F[k+1]-F[k]) and F[2k+1] = F[k]^2+F[k+1]^2."
+  ]
+}

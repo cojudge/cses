@@ -1,0 +1,14 @@
+{
+  "id": "building-teams",
+  "title": "5. Building Teams",
+  "mode": "stdio",
+  "difficulty": "Easy",
+  "category": "graph-algorithms",
+  "link": "https://cses.fi/problemset/task/1668",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "This asks whether the friendship graph is bipartite.",
+    "Colour each component with BFS, giving every neighbour the opposite colour; a conflict means IMPOSSIBLE."
+  ]
+}

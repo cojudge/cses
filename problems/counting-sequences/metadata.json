@@ -1,0 +1,13 @@
+{
+  "id": "counting-sequences",
+  "title": "11. Counting Sequences",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "counting",
+  "link": "https://cses.fi/problemset/task/2228",
+  "timeLimitMs": 2000,
+  "compare": "tokens",
+  "hints": [
+    "Inclusion-exclusion over the set of values that are missing: forcing a specific set of j values to be absent leaves (k-j)^n sequences."
+  ]
+}

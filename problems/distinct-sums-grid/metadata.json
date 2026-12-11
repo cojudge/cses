@@ -1,0 +1,14 @@
+{
+  "id": "distinct-sums-grid",
+  "title": "6. Distinct Sums Grid",
+  "mode": "stdio",
+  "difficulty": "Hard",
+  "category": "construction",
+  "link": "https://cses.fi/problemset/task/3424",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "Small cases matter: check by hand (or by brute force) which tiny n have no solution at all.",
+    "Fill the values in increasing order along anti-diagonals. This already separates almost all sums; fix the few remaining collisions by swapping cells while the number of equal sums does not grow."
+  ]
+}

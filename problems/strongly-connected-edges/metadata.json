@@ -1,0 +1,14 @@
+{
+  "id": "strongly-connected-edges",
+  "title": "6. Strongly Connected Edges",
+  "mode": "stdio",
+  "difficulty": "Medium",
+  "category": "advanced-graph",
+  "link": "https://cses.fi/problemset/task/2177",
+  "timeLimitMs": 2000,
+  "compare": "checker",
+  "hints": [
+    "A strongly connected orientation exists exactly when the graph is connected and bridgeless (Robbins' theorem).",
+    "Orient DFS tree edges away from the root and back edges toward their ancestor; a bridge in the DFS tree makes this impossible."
+  ]
+}
