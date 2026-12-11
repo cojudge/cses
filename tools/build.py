@@ -207,7 +207,7 @@ def write_course(rows):
     course = {
         'title': 'CSES Problem Set',
         'description': (
-            'The [CSES Problem Set](https://cses.fi/problemset/) (CC BY-NC-SA 4.0) as standard '
+            'The [CSES Problem Set](https://cses.fi/problemset/) by Antti Laaksonen et al., used with credit (see LICENSE), as standard '
             'input/output problems: write a complete program that reads stdin and prints to stdout. '
             'Interactive problems are not included yet.'
         ),
