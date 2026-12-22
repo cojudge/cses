@@ -1,4 +1,4 @@
-You are given `n` queries. Each query asks for the binomial coefficient `C(a, b) = a! / (b! (a-b)!)` modulo `1\,000\,000\,007`, where `0 ≤ b ≤ a` always holds in the input.
+You are given `n` queries. Each query asks for the binomial coefficient `C(a, b) = a! / (b! (a-b)!)` modulo `1,000,000,007`, where `0 ≤ b ≤ a` always holds in the input.
 
 **Input**
 
@@ -7,7 +7,7 @@ You are given `n` queries. Each query asks for the binomial coefficient `C(a, b)
 
 **Output**
 
-For every query, print `C(a, b)` modulo `1\,000\,000\,007` on its own line.
+For every query, print `C(a, b)` modulo `1,000,000,007` on its own line.
 
 **Constraints:**
 

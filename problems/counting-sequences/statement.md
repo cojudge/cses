@@ -1,4 +1,4 @@
-Count the sequences of length `n` whose elements come from `1, ..., k` (repetition allowed) and in which every value `1, ..., k` appears at least once, modulo `1\,000\,000\,007`.
+Count the sequences of length `n` whose elements come from `1, ..., k` (repetition allowed) and in which every value `1, ..., k` appears at least once, modulo `1,000,000,007`.
 
 **Input**
 
@@ -6,7 +6,7 @@ Count the sequences of length `n` whose elements come from `1, ..., k` (repetiti
 
 **Output**
 
-Print the count modulo `1\,000\,000\,007`.
+Print the count modulo `1,000,000,007`.
 
 **Constraints:**
 

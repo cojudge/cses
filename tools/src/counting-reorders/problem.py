@@ -3,7 +3,7 @@ COMPARE = 'tokens'
 TIME_LIMIT_MS = 2000
 
 STATEMENT = '''
-Count the distinct rearrangements of the characters of the given string (letters `a`–`z`, repetitions allowed) in which no two adjacent characters are the same, modulo `1\\,000\\,000\\,007`. Rearrangements that differ only by swapping equal letters are the same.
+Count the distinct rearrangements of the characters of the given string (letters `a`–`z`, repetitions allowed) in which no two adjacent characters are the same, modulo `1,000,000,007`. Rearrangements that differ only by swapping equal letters are the same.
 
 **Input**
 
@@ -11,7 +11,7 @@ Count the distinct rearrangements of the characters of the given string (letters
 
 **Output**
 
-Print the number of rearrangements with no equal neighbours, modulo `1\\,000\\,000\\,007` (zero if none exist).
+Print the number of rearrangements with no equal neighbours, modulo `1,000,000,007` (zero if none exist).
 
 **Constraints:**
 

@@ -3,7 +3,7 @@ COMPARE = 'tokens'
 TIME_LIMIT_MS = 2000
 
 STATEMENT = '''
-Given an array of `n` integers, count the subsets (including the empty subset) whose elements' product is a perfect square, modulo `1\\,000\\,000\\,007`.
+Given an array of `n` integers, count the subsets (including the empty subset) whose elements' product is a perfect square, modulo `1,000,000,007`.
 
 **Input**
 
@@ -12,7 +12,7 @@ Given an array of `n` integers, count the subsets (including the empty subset) w
 
 **Output**
 
-Print the count modulo `1\\,000\\,000\\,007`.
+Print the count modulo `1,000,000,007`.
 
 **Constraints:**
 

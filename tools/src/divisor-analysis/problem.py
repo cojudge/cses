@@ -2,7 +2,7 @@ DIFFICULTY = 'Medium'
 COMPARE = 'tokens'
 
 STATEMENT = '''
-An integer is given through its prime factorization: `n` distinct primes `x[1], ..., x[n]`, where prime `x[i]` appears with exponent `k[i]`. Find the number of divisors, the sum of the divisors, and the product of the divisors of this integer. Print each of the three values modulo `1\,000\,000\,007`.
+An integer is given through its prime factorization: `n` distinct primes `x[1], ..., x[n]`, where prime `x[i]` appears with exponent `k[i]`. Find the number of divisors, the sum of the divisors, and the product of the divisors of this integer. Print each of the three values modulo `1,000,000,007`.
 
 **Input**
 
@@ -11,7 +11,7 @@ An integer is given through its prime factorization: `n` distinct primes `x[1], 
 
 **Output**
 
-Print three integers modulo `1\,000\,000\,007`: the number of divisors, their sum, and their product.
+Print three integers modulo `1,000,000,007`: the number of divisors, their sum, and their product.
 
 **Constraints:**
 
