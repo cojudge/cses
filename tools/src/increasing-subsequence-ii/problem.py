@@ -3,7 +3,7 @@ COMPARE = 'tokens'
 TIME_LIMIT_MS = 2000
 
 STATEMENT = '''
-Given an array of `n` integers, count its increasing subsequences: subsequences (obtained by deleting elements without changing the order of the rest) in which every element is larger than the previous one. Two subsequences that use different positions are counted separately even if their values are equal. Print the count modulo `1\\,000\\,000\\,007`.
+Given an array of `n` integers, count its increasing subsequences: subsequences (obtained by deleting elements without changing the order of the rest) in which every element is larger than the previous one. Two subsequences that use different positions are counted separately even if their values are equal. Print the count modulo `1,000,000,007`.
 
 **Input**
 
@@ -12,7 +12,7 @@ Given an array of `n` integers, count its increasing subsequences: subsequences 
 
 **Output**
 
-Print the number of increasing subsequences modulo `1\\,000\\,000\\,007`.
+Print the number of increasing subsequences modulo `1,000,000,007`.
 
 **Constraints:**
 

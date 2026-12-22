@@ -2,7 +2,7 @@ DIFFICULTY = 'Easy'
 COMPARE = 'tokens'
 
 STATEMENT = '''
-For each query you are given integers `a` and `b` and must evaluate `a^b` modulo `1\,000\,000\,007`. Note that `0^0` is defined to be `1` for this problem.
+For each query you are given integers `a` and `b` and must evaluate `a^b` modulo `1,000,000,007`. Note that `0^0` is defined to be `1` for this problem.
 
 **Input**
 
@@ -11,7 +11,7 @@ For each query you are given integers `a` and `b` and must evaluate `a^b` modulo
 
 **Output**
 
-For every query, print `a^b` modulo `1\,000\,000\,007` on its own line.
+For every query, print `a^b` modulo `1,000,000,007` on its own line.
 
 **Constraints:**
 

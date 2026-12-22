@@ -3,7 +3,7 @@ COMPARE = 'tokens'
 TIME_LIMIT_MS = 2000
 
 STATEMENT = '''
-An inversion in a permutation is a pair of positions `i < j` whose values are in the wrong order (`p[i] > p[j]`). Count the permutations of `1, ..., n` with exactly `k` inversions, modulo `1\\,000\\,000\\,007`.
+An inversion in a permutation is a pair of positions `i < j` whose values are in the wrong order (`p[i] > p[j]`). Count the permutations of `1, ..., n` with exactly `k` inversions, modulo `1,000,000,007`.
 
 **Input**
 
@@ -11,7 +11,7 @@ An inversion in a permutation is a pair of positions `i < j` whose values are in
 
 **Output**
 
-Print the count modulo `1\\,000\\,000\\,007`.
+Print the count modulo `1,000,000,007`.
 
 **Constraints:**
 

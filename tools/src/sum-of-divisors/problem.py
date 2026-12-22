@@ -2,7 +2,7 @@ DIFFICULTY = 'Medium'
 COMPARE = 'tokens'
 
 STATEMENT = '''
-Let `sigma(i)` denote the sum of the positive divisors of `i`. For example, `sigma(12) = 1+2+3+4+6+12 = 28`. Compute `sigma(1) + sigma(2) + ... + sigma(n)` modulo `1\,000\,000\,007`.
+Let `sigma(i)` denote the sum of the positive divisors of `i`. For example, `sigma(12) = 1+2+3+4+6+12 = 28`. Compute `sigma(1) + sigma(2) + ... + sigma(n)` modulo `1,000,000,007`.
 
 **Input**
 
@@ -10,7 +10,7 @@ Let `sigma(i)` denote the sum of the positive divisors of `i`. For example, `sig
 
 **Output**
 
-Print the required sum modulo `1\,000\,000\,007`.
+Print the required sum modulo `1,000,000,007`.
 
 **Constraints:**
 

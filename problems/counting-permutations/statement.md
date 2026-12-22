@@ -1,4 +1,4 @@
-A permutation of `1, 2, ..., n` is called *beautiful* if no two adjacent elements differ by exactly `1` (in absolute value). Count the beautiful permutations modulo `1\,000\,000\,007`.
+A permutation of `1, 2, ..., n` is called *beautiful* if no two adjacent elements differ by exactly `1` (in absolute value). Count the beautiful permutations modulo `1,000,000,007`.
 
 **Input**
 
@@ -6,7 +6,7 @@ A permutation of `1, 2, ..., n` is called *beautiful* if no two adjacent element
 
 **Output**
 
-Print the number of beautiful permutations modulo `1\,000\,000\,007`.
+Print the number of beautiful permutations modulo `1,000,000,007`.
 
 **Constraints:**
 

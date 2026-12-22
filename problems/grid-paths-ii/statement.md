@@ -1,4 +1,4 @@
-On an `n x n` grid, move from the top-left square `(1, 1)` to the bottom-right square `(n, n)` by steps right or down, never stepping on a trap square. There are `m` traps, none on the start or target square. Count the paths modulo `1\,000\,000\,007`.
+On an `n x n` grid, move from the top-left square `(1, 1)` to the bottom-right square `(n, n)` by steps right or down, never stepping on a trap square. There are `m` traps, none on the start or target square. Count the paths modulo `1,000,000,007`.
 
 **Input**
 
@@ -7,7 +7,7 @@ On an `n x n` grid, move from the top-left square `(1, 1)` to the bottom-right s
 
 **Output**
 
-Print the number of paths modulo `1\,000\,000\,007`.
+Print the number of paths modulo `1,000,000,007`.
 
 **Constraints:**
 

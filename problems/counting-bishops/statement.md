@@ -6,7 +6,7 @@ Count the ways to place `k` bishops on an `n x n` chessboard so that no two bish
 
 **Output**
 
-Print the number of placements modulo `1\,000\,000\,007`.
+Print the number of placements modulo `1,000,000,007`.
 
 **Constraints:**
 

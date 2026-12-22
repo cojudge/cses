@@ -2,7 +2,7 @@ DIFFICULTY = 'Medium'
 COMPARE = 'tokens'
 
 STATEMENT = '''
-For each query you are given integers `a`, `b` and `c` and must evaluate `a^(b^c)` modulo `1\,000\,000\,007`. Here `0^0` is defined to be `1`.
+For each query you are given integers `a`, `b` and `c` and must evaluate `a^(b^c)` modulo `1,000,000,007`. Here `0^0` is defined to be `1`.
 
 **Input**
 
@@ -11,7 +11,7 @@ For each query you are given integers `a`, `b` and `c` and must evaluate `a^(b^c
 
 **Output**
 
-For every query, print `a^(b^c)` modulo `1\,000\,000\,007` on its own line.
+For every query, print `a^(b^c)` modulo `1,000,000,007` on its own line.
 
 **Constraints:**
 

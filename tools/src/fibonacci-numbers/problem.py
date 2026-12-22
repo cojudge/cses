@@ -2,7 +2,7 @@ DIFFICULTY = 'Medium'
 COMPARE = 'tokens'
 
 STATEMENT = '''
-Fibonacci numbers are defined by `F[0] = 0`, `F[1] = 1`, and `F[n] = F[n-1] + F[n-2]` for `n ≥ 2`. Given `n`, compute `F[n]` modulo `1\,000\,000\,007`.
+Fibonacci numbers are defined by `F[0] = 0`, `F[1] = 1`, and `F[n] = F[n-1] + F[n-2]` for `n ≥ 2`. Given `n`, compute `F[n]` modulo `1,000,000,007`.
 
 **Input**
 
@@ -10,7 +10,7 @@ Fibonacci numbers are defined by `F[0] = 0`, `F[1] = 1`, and `F[n] = F[n-1] + F[
 
 **Output**
 
-Print `F[n]` modulo `1\,000\,000\,007`.
+Print `F[n]` modulo `1,000,000,007`.
 
 **Constraints:**
 
